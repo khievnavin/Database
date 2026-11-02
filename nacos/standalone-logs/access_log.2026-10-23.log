@@ -1,0 +1,79 @@
+172.22.0.1 - - [23/Oct/2026:17:08:08 +0800] "POST /nacos/v3/auth/user/login?username=nacos HTTP/1.1" 200 192 531392 Java/25.0.4.1 -
+172.22.0.1 - - [23/Oct/2026:17:08:09 +0800] "POST /nacos/v3/auth/user/login?username=nacos HTTP/1.1" 200 192 71907 Java/25.0.4.1 -
+172.22.0.1 - - [23/Oct/2026:17:08:11 +0800] "POST /nacos/v3/auth/user/login?username=nacos HTTP/1.1" 200 192 79276 Java/25.0.4.1 -
+172.22.0.1 - - [23/Oct/2026:17:08:15 +0800] "POST /nacos/v3/auth/user/login?username=nacos HTTP/1.1" 200 192 64947 Java/25.0.4.1 -
+172.22.0.1 - - [23/Oct/2026:17:08:23 +0800] "POST /nacos/v3/auth/user/login?username=nacos HTTP/1.1" 200 192 79195 Java/25.0.4.1 -
+172.22.0.1 - - [23/Oct/2026:17:08:23 +0800] "POST /nacos/v3/auth/user/login?username=nacos HTTP/1.1" 200 192 69709 Java/25.0.4.1 -
+172.22.0.1 - - [23/Oct/2026:17:08:24 +0800] "POST /nacos/v3/auth/user/login?username=nacos HTTP/1.1" 200 192 67982 Java/25.0.4.1 -
+172.22.0.1 - - [23/Oct/2026:17:08:26 +0800] "POST /nacos/v3/auth/user/login?username=nacos HTTP/1.1" 200 192 65105 Java/25.0.4.1 -
+172.22.0.1 - - [23/Oct/2026:17:08:27 +0800] "POST /nacos/v3/auth/user/login?username=nacos HTTP/1.1" 200 192 74505 Java/25.0.4.1 -
+172.22.0.1 - - [23/Oct/2026:17:24:42 +0800] "POST /nacos/v3/auth/user/login?username=nacos HTTP/1.1" 200 192 59824 Java/25.0.4.1 -
+172.22.0.1 - - [23/Oct/2026:17:24:48 +0800] "POST /nacos/v3/auth/user/login?username=nacos HTTP/1.1" 200 192 54826 Java/25.0.4.1 -
+172.22.0.1 - - [23/Oct/2026:17:28:57 +0800] "POST /nacos/v3/auth/user/login?username=nacos HTTP/1.1" 200 192 57881 Java/25.0.4.1 -
+172.22.0.1 - - [23/Oct/2026:17:36:02 +0800] "POST /nacos/v3/auth/user/login?username=nacos HTTP/1.1" 200 192 58743 Java/25.0.4.1 -
+172.22.0.1 - - [23/Oct/2026:18:33:07 +0800] "POST /nacos/v3/auth/user/login?username=nacos HTTP/1.1" 200 192 83208 Java/25.0.4.1 -
+172.22.0.1 - - [23/Oct/2026:18:33:08 +0800] "POST /nacos/v3/auth/user/login?username=nacos HTTP/1.1" 200 192 55727 Java/25.0.4.1 -
+172.22.0.1 - - [23/Oct/2026:18:33:51 +0800] "GET / HTTP/1.1" 302 - 74903 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/ HTTP/1.1" 200 1136 79218 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/main.js HTTP/1.1" 200 22992 42964 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/rolldown-runtime.js HTTP/1.1" 200 826 41572 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/vendor-icons.js HTTP/1.1" 200 33593 38268 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/css/main3.css HTTP/1.1" 200 145991 39386 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/css/main2.css HTTP/1.1" 200 34024 11433 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/css/main.css HTTP/1.1" 200 156117 12959 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/config.js HTTP/1.1" 200 2603 6500 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/client.js HTTP/1.1" 200 210588 16509 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/auth.js HTTP/1.1" 200 638 8971 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/vendor-react.js HTTP/1.1" 200 346663 27627 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/vendor-markdown.js HTTP/1.1" 200 1675783 80992 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/vendor-monaco.js HTTP/1.1" 200 4199155 98406 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/img/nacos-icon.png HTTP/1.1" 200 1529 8109 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /v3/console/server/state?username=nacos HTTP/1.1" 200 735 56827 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/AppLayout.js HTTP/1.1" 200 19840 6043 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/button.js HTTP/1.1" 200 1371 6019 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/collapsible.js HTTP/1.1" 200 97 5831 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/badge.js HTTP/1.1" 200 855 6626 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/vendor-ui.js HTTP/1.1" 200 196791 7356 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/dropdown-menu.js HTTP/1.1" 200 3900 6064 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/scroll-area.js HTTP/1.1" 200 923 7369 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/dialog.js HTTP/1.1" 200 2122 8367 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/input.js HTTP/1.1" 200 675 8451 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/label.js HTTP/1.1" 200 444 11046 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/select.js HTTP/1.1" 200 3123 7683 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/separator.js HTTP/1.1" 200 477 5937 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/tooltip.js HTTP/1.1" 200 824 5011 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/img/nacos-logo-dark.svg HTTP/1.1" 200 2109 15032 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /v3/console/server/state?username=nacos HTTP/1.1" 200 735 5730 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/checkbox.js HTTP/1.1" 200 739 7971 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/skillManagement.js HTTP/1.1" 200 30856 9731 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/dayjs.min.js HTTP/1.1" 200 7175 9912 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/ImportAiResourceDialog.js HTTP/1.1" 200 10778 9322 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /v3/console/core/namespace/list?username=nacos HTTP/1.1" 403 88 34517 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/toggle-group.js HTTP/1.1" 200 1600 8054 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/McpToolSelector.js HTTP/1.1" 200 7714 8396 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/switch.js HTTP/1.1" 200 933 9787 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/mcp.js HTTP/1.1" 200 401 9600 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/tabs.js HTTP/1.1" 200 1213 6891 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/card.js HTTP/1.1" 200 1061 7820 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/skeleton.js HTTP/1.1" 200 234 8001 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/skill.js HTTP/1.1" 200 295 7481 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/textarea.js HTTP/1.1" 200 604 9549 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/js/login.js HTTP/1.1" 200 7852 7801 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /next/img/nacos-logo.svg HTTP/1.1" 200 2106 5308 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:52 +0800] "GET /v3/console/server/guide?username=nacos HTTP/1.1" 200 343 490743 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:53 +0800] "GET /v3/console/server/guide HTTP/1.1" 200 343 3547 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:33:53 +0800] "GET /v3/console/server/state HTTP/1.1" 200 735 3554 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:34:03 +0800] "POST /v3/auth/user/login HTTP/1.1" 200 192 55993 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:34:03 +0800] "GET /v3/console/server/state?username=nacos HTTP/1.1" 200 735 3166 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:34:03 +0800] "GET /v3/console/core/namespace/list?username=nacos HTTP/1.1" 200 428 30020 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:34:03 +0800] "GET /v3/console/ai/skills/list?namespaceId=public&pageNo=1&pageSize=12&username=nacos HTTP/1.1" 200 6288 147860 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:34:06 +0800] "GET /v3/console/ai/skills/list?namespaceId=dev&pageNo=1&pageSize=12&username=nacos HTTP/1.1" 200 114 6703 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:34:08 +0800] "GET /next/js/configurationManagement.js HTTP/1.1" 200 17596 4437 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:34:08 +0800] "GET /next/js/table.js HTTP/1.1" 200 1712 4445 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:34:08 +0800] "GET /next/js/config2.js HTTP/1.1" 200 331 4541 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:34:08 +0800] "GET /next/js/config-store.js HTTP/1.1" 200 1888 4377 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:34:09 +0800] "GET /v3/console/cs/config/list?search=blur&pageNo=1&pageSize=10&namespaceId=dev&username=nacos HTTP/1.1" 200 1034 227573 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:34:11 +0800] "GET /next/js/service.js HTTP/1.1" 200 711 5313 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:34:11 +0800] "GET /next/js/service-store.js HTTP/1.1" 200 1758 5352 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:34:11 +0800] "GET /next/js/serviceManagement.js HTTP/1.1" 200 10736 10831 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -
+172.22.0.1 - - [23/Oct/2026:18:34:11 +0800] "GET /v3/console/ns/service/list?namespaceId=dev&ignoreEmptyService=true&pageNo=1&pageSize=10&username=nacos HTTP/1.1" 200 897 27988 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 -

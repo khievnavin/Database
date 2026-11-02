@@ -1,22 +1,12 @@
-2026-10-16 17:14:42,282 INFO Connection transportReady,connectionId = 1792142082280_172.22.0.1_53982 
+2026-11-02 10:37:21,349 INFO Connection transportReady,connectionId = 1793587041347_172.22.0.1_40376 
 
-2026-10-16 17:14:42,282 INFO Connection transportReady,connectionId = 1792142082279_172.22.0.1_53966 
+2026-11-02 10:37:27,325 INFO Connection transportReady,connectionId = 1793587047325_172.22.0.1_40382 
 
-2026-10-16 17:14:42,282 INFO Connection transportReady,connectionId = 1792142082279_172.22.0.1_53968 
+2026-11-02 10:37:32,179 INFO Connection transportReady,connectionId = 1793587052179_172.22.0.1_60352 
 
-2026-10-16 17:14:45,538 INFO Connection transportReady,connectionId = 1792142085538_172.22.0.1_53990 
+2026-11-02 11:01:53,607 INFO Connection transportTerminated,connectionId = 1793587052179_172.22.0.1_60352 
 
-2026-10-16 17:14:49,699 INFO Connection transportReady,connectionId = 1792142089699_172.22.0.1_45070 
-
-2026-10-16 17:14:49,983 INFO Connection transportReady,connectionId = 1792142089983_172.22.0.1_45072 
-
-2026-10-16 17:14:50,775 INFO Connection transportReady,connectionId = 1792142090775_172.22.0.1_45080 
-
-2026-10-16 17:14:51,641 INFO Connection transportReady,connectionId = 1792142091641_172.22.0.1_45094 
-
-2026-10-16 17:16:50,551 INFO Connection transportTerminated,connectionId = 1792142091641_172.22.0.1_45094 
-
-2026-10-16 17:16:50,551 WARN [1792142091641_172.22.0.1_45094] connection  close bi stream exception  : {}
+2026-11-02 11:01:53,608 WARN [1793587052179_172.22.0.1_60352] connection  close bi stream exception  : {}
 
 java.lang.IllegalStateException: call already closed
 	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
@@ -52,51 +42,21 @@ java.lang.IllegalStateException: call already closed
 	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
 	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
 	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 17:16:50,555 INFO [1792142091641_172.22.0.1_45094]client disconnected,clear config listen context
+2026-11-02 11:01:53,611 INFO [1793587052179_172.22.0.1_60352]client disconnected,clear config listen context
 
-2026-10-16 17:16:50,560 INFO Connection transportTerminated,connectionId = 1792142089699_172.22.0.1_45070 
+2026-11-02 11:02:04,824 INFO Connection transportTerminated,connectionId = 1793587047325_172.22.0.1_40382 
 
-2026-10-16 17:16:50,560 WARN [1792142089699_172.22.0.1_45070] connection  close bi stream exception  : {}
+2026-11-02 11:02:04,824 INFO [1793587047325_172.22.0.1_40382]client disconnected,clear config listen context
 
-java.lang.IllegalStateException: call already closed
-	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
-	at io.grpc.internal.ServerCallImpl.closeInternal(ServerCallImpl.java:218)
-	at io.grpc.internal.ServerCallImpl.close(ServerCallImpl.java:213)
-	at io.grpc.stub.ServerCalls$ServerCallStreamObserverImpl.onCompleted(ServerCalls.java:396)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.closeBiStream(GrpcConnection.java:221)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.close(GrpcConnection.java:204)
-	at com.alibaba.nacos.core.remote.ConnectionManager.unregister(ConnectionManager.java:164)
-	at com.alibaba.nacos.core.remote.grpc.AddressTransportFilter.transportTerminated(AddressTransportFilter.java:78)
-	at io.grpc.internal.ServerImpl$ServerTransportListenerImpl.transportTerminated(ServerImpl.java:456)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.notifyTerminated(NettyServerTransport.java:216)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.access$100(NettyServerTransport.java:51)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:150)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:143)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:603)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners0(DefaultPromise.java:596)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:572)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:505)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:649)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setSuccess0(DefaultPromise.java:638)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.trySuccess(DefaultPromise.java:118)
-	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPromise.trySuccess(DefaultChannelPromise.java:84)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$CloseFuture.setClosed(AbstractChannel.java:1161)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.doClose0(AbstractChannel.java:753)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:729)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:619)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.shutdownInput(AbstractEpollChannel.java:522)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:822)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:501)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:399)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
-	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 17:16:50,561 INFO [1792142089699_172.22.0.1_45070]client disconnected,clear config listen context
+2026-11-02 11:02:18,076 INFO Connection transportReady,connectionId = 1793588538076_172.22.0.1_41668 
 
-2026-10-16 17:16:50,572 INFO Connection transportTerminated,connectionId = 1792142085538_172.22.0.1_53990 
+2026-11-02 11:02:23,205 INFO Connection transportReady,connectionId = 1793588543205_172.22.0.1_41672 
 
-2026-10-16 17:16:50,572 WARN [1792142085538_172.22.0.1_53990] connection  close bi stream exception  : {}
+2026-11-02 11:05:54,040 INFO Connection transportTerminated,connectionId = 1793587041347_172.22.0.1_40376 
+
+2026-11-02 11:05:54,042 INFO Connection transportTerminated,connectionId = 1793588543205_172.22.0.1_41672 
+
+2026-11-02 11:05:54,040 WARN [1793587041347_172.22.0.1_40376] connection  close bi stream exception  : {}
 
 java.lang.IllegalStateException: call already closed
 	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
@@ -132,11 +92,9 @@ java.lang.IllegalStateException: call already closed
 	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
 	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
 	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 17:16:50,573 INFO [1792142085538_172.22.0.1_53990]client disconnected,clear config listen context
+2026-11-02 11:05:54,044 INFO [1793587041347_172.22.0.1_40376]client disconnected,clear config listen context
 
-2026-10-16 17:16:50,584 INFO Connection transportTerminated,connectionId = 1792142089983_172.22.0.1_45072 
-
-2026-10-16 17:16:50,584 WARN [1792142089983_172.22.0.1_45072] connection  close bi stream exception  : {}
+2026-11-02 11:05:54,044 WARN [1793588543205_172.22.0.1_41672] connection  close bi stream exception  : {}
 
 java.lang.IllegalStateException: call already closed
 	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
@@ -172,39 +130,23 @@ java.lang.IllegalStateException: call already closed
 	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
 	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
 	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 17:16:50,584 INFO [1792142089983_172.22.0.1_45072]client disconnected,clear config listen context
+2026-11-02 11:05:54,045 INFO [1793588543205_172.22.0.1_41672]client disconnected,clear config listen context
 
-2026-10-16 17:17:02,150 INFO Connection transportTerminated,connectionId = 1792142082280_172.22.0.1_53982 
+2026-11-02 11:06:02,885 INFO Connection transportTerminated,connectionId = 1793588538076_172.22.0.1_41668 
 
-2026-10-16 17:17:02,150 INFO [1792142082280_172.22.0.1_53982]client disconnected,clear config listen context
+2026-11-02 11:06:02,886 INFO [1793588538076_172.22.0.1_41668]client disconnected,clear config listen context
 
-2026-10-16 17:17:02,151 INFO Connection transportTerminated,connectionId = 1792142082279_172.22.0.1_53968 
+2026-11-02 17:13:51,634 INFO Connection transportReady,connectionId = 1793610831632_172.22.0.1_54044 
 
-2026-10-16 17:17:02,151 INFO [1792142082279_172.22.0.1_53968]client disconnected,clear config listen context
+2026-11-02 17:13:56,595 INFO Connection transportReady,connectionId = 1793610836595_172.22.0.1_54056 
 
-2026-10-16 17:17:02,151 INFO Connection transportTerminated,connectionId = 1792142082279_172.22.0.1_53966 
+2026-11-02 17:13:59,275 INFO Connection transportReady,connectionId = 1793610839275_172.22.0.1_38006 
 
-2026-10-16 17:17:02,151 INFO [1792142082279_172.22.0.1_53966]client disconnected,clear config listen context
+2026-11-02 17:26:32,872 INFO Connection transportTerminated,connectionId = 1793610839275_172.22.0.1_38006 
 
-2026-10-16 17:17:05,341 INFO Connection transportReady,connectionId = 1792142225341_172.22.0.1_44698 
+2026-11-02 17:26:32,873 INFO Connection transportTerminated,connectionId = 1793610836595_172.22.0.1_54056 
 
-2026-10-16 17:17:05,673 INFO Connection transportReady,connectionId = 1792142225673_172.22.0.1_44702 
-
-2026-10-16 17:17:07,324 INFO Connection transportReady,connectionId = 1792142227324_172.22.0.1_57620 
-
-2026-10-16 17:17:09,882 INFO Connection transportReady,connectionId = 1792142229882_172.22.0.1_57634 
-
-2026-10-16 17:17:11,507 INFO Connection transportReady,connectionId = 1792142231507_172.22.0.1_57640 
-
-2026-10-16 17:17:12,896 INFO Connection transportReady,connectionId = 1792142232896_172.22.0.1_57644 
-
-2026-10-16 17:17:14,946 INFO Connection transportReady,connectionId = 1792142234946_172.22.0.1_57654 
-
-2026-10-16 17:17:16,394 INFO Connection transportReady,connectionId = 1792142236394_172.22.0.1_57666 
-
-2026-10-16 17:17:23,604 INFO Connection transportTerminated,connectionId = 1792142090775_172.22.0.1_45080 
-
-2026-10-16 17:17:23,604 WARN [1792142090775_172.22.0.1_45080] connection  close bi stream exception  : {}
+2026-11-02 17:26:32,873 WARN [1793610839275_172.22.0.1_38006] connection  close bi stream exception  : {}
 
 java.lang.IllegalStateException: call already closed
 	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
@@ -240,11 +182,9 @@ java.lang.IllegalStateException: call already closed
 	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
 	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
 	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 17:17:23,604 INFO [1792142090775_172.22.0.1_45080]client disconnected,clear config listen context
+2026-11-02 17:26:32,878 INFO [1793610839275_172.22.0.1_38006]client disconnected,clear config listen context
 
-2026-10-16 17:23:19,216 INFO Connection transportTerminated,connectionId = 1792142234946_172.22.0.1_57654 
-
-2026-10-16 17:23:19,216 WARN [1792142234946_172.22.0.1_57654] connection  close bi stream exception  : {}
+2026-11-02 17:26:32,880 WARN [1793610836595_172.22.0.1_54056] connection  close bi stream exception  : {}
 
 java.lang.IllegalStateException: call already closed
 	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
@@ -280,683 +220,31 @@ java.lang.IllegalStateException: call already closed
 	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
 	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
 	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 17:23:19,217 INFO [1792142234946_172.22.0.1_57654]client disconnected,clear config listen context
+2026-11-02 17:26:32,881 INFO [1793610836595_172.22.0.1_54056]client disconnected,clear config listen context
 
-2026-10-16 17:23:29,065 INFO Connection transportTerminated,connectionId = 1792142229882_172.22.0.1_57634 
+2026-11-02 17:26:41,270 INFO Connection transportReady,connectionId = 1793611601270_172.22.0.1_51776 
 
-2026-10-16 17:23:29,065 INFO [1792142229882_172.22.0.1_57634]client disconnected,clear config listen context
+2026-11-02 17:26:41,434 INFO Connection transportReady,connectionId = 1793611601434_172.22.0.1_51790 
 
-2026-10-16 17:23:36,345 INFO Connection transportReady,connectionId = 1792142616345_172.22.0.1_48854 
+2026-11-02 17:26:42,668 INFO Connection transportTerminated,connectionId = 1793610831632_172.22.0.1_54044 
 
-2026-10-16 17:23:41,153 INFO Connection transportReady,connectionId = 1792142621153_172.22.0.1_37942 
+2026-11-02 17:26:42,668 INFO [1793610831632_172.22.0.1_54044]client disconnected,clear config listen context
 
-2026-10-16 17:41:13,995 INFO Connection transportTerminated,connectionId = 1792142232896_172.22.0.1_57644 
+2026-11-02 17:26:46,190 INFO Connection transportReady,connectionId = 1793611606190_172.22.0.1_51806 
 
-2026-10-16 17:41:13,996 WARN [1792142232896_172.22.0.1_57644] connection  close bi stream exception  : {}
+2026-11-02 17:26:46,445 INFO Connection transportReady,connectionId = 1793611606445_172.22.0.1_51814 
 
-java.lang.IllegalStateException: call already closed
-	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
-	at io.grpc.internal.ServerCallImpl.closeInternal(ServerCallImpl.java:218)
-	at io.grpc.internal.ServerCallImpl.close(ServerCallImpl.java:213)
-	at io.grpc.stub.ServerCalls$ServerCallStreamObserverImpl.onCompleted(ServerCalls.java:396)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.closeBiStream(GrpcConnection.java:221)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.close(GrpcConnection.java:204)
-	at com.alibaba.nacos.core.remote.ConnectionManager.unregister(ConnectionManager.java:164)
-	at com.alibaba.nacos.core.remote.grpc.AddressTransportFilter.transportTerminated(AddressTransportFilter.java:78)
-	at io.grpc.internal.ServerImpl$ServerTransportListenerImpl.transportTerminated(ServerImpl.java:456)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.notifyTerminated(NettyServerTransport.java:216)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.access$100(NettyServerTransport.java:51)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:150)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:143)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:603)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners0(DefaultPromise.java:596)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:572)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:505)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:649)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setSuccess0(DefaultPromise.java:638)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.trySuccess(DefaultPromise.java:118)
-	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPromise.trySuccess(DefaultChannelPromise.java:84)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$CloseFuture.setClosed(AbstractChannel.java:1161)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.doClose0(AbstractChannel.java:753)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:729)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:619)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.shutdownInput(AbstractEpollChannel.java:522)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:822)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:501)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:399)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
-	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 17:41:13,998 INFO [1792142232896_172.22.0.1_57644]client disconnected,clear config listen context
+2026-11-02 17:26:50,329 INFO Connection transportReady,connectionId = 1793611610329_172.22.0.1_47318 
 
-2026-10-16 17:41:14,005 INFO Connection transportTerminated,connectionId = 1792142236394_172.22.0.1_57666 
+2026-11-02 17:26:51,905 INFO Connection transportReady,connectionId = 1793611611904_172.22.0.1_47330 
 
-2026-10-16 17:41:14,006 WARN [1792142236394_172.22.0.1_57666] connection  close bi stream exception  : {}
+2026-11-02 17:26:51,922 INFO Connection transportReady,connectionId = 1793611611922_172.22.0.1_47334 
 
-java.lang.IllegalStateException: call already closed
-	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
-	at io.grpc.internal.ServerCallImpl.closeInternal(ServerCallImpl.java:218)
-	at io.grpc.internal.ServerCallImpl.close(ServerCallImpl.java:213)
-	at io.grpc.stub.ServerCalls$ServerCallStreamObserverImpl.onCompleted(ServerCalls.java:396)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.closeBiStream(GrpcConnection.java:221)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.close(GrpcConnection.java:204)
-	at com.alibaba.nacos.core.remote.ConnectionManager.unregister(ConnectionManager.java:164)
-	at com.alibaba.nacos.core.remote.grpc.AddressTransportFilter.transportTerminated(AddressTransportFilter.java:78)
-	at io.grpc.internal.ServerImpl$ServerTransportListenerImpl.transportTerminated(ServerImpl.java:456)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.notifyTerminated(NettyServerTransport.java:216)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.access$100(NettyServerTransport.java:51)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:150)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:143)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:603)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners0(DefaultPromise.java:596)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:572)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:505)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:649)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setSuccess0(DefaultPromise.java:638)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.trySuccess(DefaultPromise.java:118)
-	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPromise.trySuccess(DefaultChannelPromise.java:84)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$CloseFuture.setClosed(AbstractChannel.java:1161)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.doClose0(AbstractChannel.java:753)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:729)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:619)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.shutdownInput(AbstractEpollChannel.java:522)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:822)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:501)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:399)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
-	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 17:41:14,006 INFO [1792142236394_172.22.0.1_57666]client disconnected,clear config listen context
+2026-11-02 17:26:52,744 INFO Connection transportReady,connectionId = 1793611612744_172.22.0.1_47348 
 
-2026-10-16 17:41:14,014 INFO Connection transportTerminated,connectionId = 1792142231507_172.22.0.1_57640 
+2026-11-02 17:26:54,165 INFO Connection transportReady,connectionId = 1793611614165_172.22.0.1_47350 
 
-2026-10-16 17:41:14,014 WARN [1792142231507_172.22.0.1_57640] connection  close bi stream exception  : {}
+2026-11-02 17:26:55,997 INFO Connection transportReady,connectionId = 1793611615996_172.22.0.1_47354 
 
-java.lang.IllegalStateException: call already closed
-	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
-	at io.grpc.internal.ServerCallImpl.closeInternal(ServerCallImpl.java:218)
-	at io.grpc.internal.ServerCallImpl.close(ServerCallImpl.java:213)
-	at io.grpc.stub.ServerCalls$ServerCallStreamObserverImpl.onCompleted(ServerCalls.java:396)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.closeBiStream(GrpcConnection.java:221)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.close(GrpcConnection.java:204)
-	at com.alibaba.nacos.core.remote.ConnectionManager.unregister(ConnectionManager.java:164)
-	at com.alibaba.nacos.core.remote.grpc.AddressTransportFilter.transportTerminated(AddressTransportFilter.java:78)
-	at io.grpc.internal.ServerImpl$ServerTransportListenerImpl.transportTerminated(ServerImpl.java:456)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.notifyTerminated(NettyServerTransport.java:216)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.access$100(NettyServerTransport.java:51)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:150)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:143)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:603)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners0(DefaultPromise.java:596)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:572)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:505)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:649)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setSuccess0(DefaultPromise.java:638)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.trySuccess(DefaultPromise.java:118)
-	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPromise.trySuccess(DefaultChannelPromise.java:84)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$CloseFuture.setClosed(AbstractChannel.java:1161)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.doClose0(AbstractChannel.java:753)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:729)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:619)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.shutdownInput(AbstractEpollChannel.java:522)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:822)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:501)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:399)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
-	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 17:41:14,015 INFO [1792142231507_172.22.0.1_57640]client disconnected,clear config listen context
-
-2026-10-16 17:41:14,023 INFO Connection transportTerminated,connectionId = 1792142621153_172.22.0.1_37942 
-
-2026-10-16 17:41:14,023 WARN [1792142621153_172.22.0.1_37942] connection  close bi stream exception  : {}
-
-java.lang.IllegalStateException: call already closed
-	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
-	at io.grpc.internal.ServerCallImpl.closeInternal(ServerCallImpl.java:218)
-	at io.grpc.internal.ServerCallImpl.close(ServerCallImpl.java:213)
-	at io.grpc.stub.ServerCalls$ServerCallStreamObserverImpl.onCompleted(ServerCalls.java:396)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.closeBiStream(GrpcConnection.java:221)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.close(GrpcConnection.java:204)
-	at com.alibaba.nacos.core.remote.ConnectionManager.unregister(ConnectionManager.java:164)
-	at com.alibaba.nacos.core.remote.grpc.AddressTransportFilter.transportTerminated(AddressTransportFilter.java:78)
-	at io.grpc.internal.ServerImpl$ServerTransportListenerImpl.transportTerminated(ServerImpl.java:456)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.notifyTerminated(NettyServerTransport.java:216)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.access$100(NettyServerTransport.java:51)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:150)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:143)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:603)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners0(DefaultPromise.java:596)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:572)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:505)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:649)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setSuccess0(DefaultPromise.java:638)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.trySuccess(DefaultPromise.java:118)
-	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPromise.trySuccess(DefaultChannelPromise.java:84)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$CloseFuture.setClosed(AbstractChannel.java:1161)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.doClose0(AbstractChannel.java:753)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:729)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:619)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.shutdownInput(AbstractEpollChannel.java:522)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:822)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:501)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:399)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
-	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 17:41:14,024 INFO [1792142621153_172.22.0.1_37942]client disconnected,clear config listen context
-
-2026-10-16 17:41:14,025 INFO Connection transportTerminated,connectionId = 1792142225341_172.22.0.1_44698 
-
-2026-10-16 17:41:14,025 WARN [1792142225341_172.22.0.1_44698] connection  close bi stream exception  : {}
-
-java.lang.IllegalStateException: call already closed
-	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
-	at io.grpc.internal.ServerCallImpl.closeInternal(ServerCallImpl.java:218)
-	at io.grpc.internal.ServerCallImpl.close(ServerCallImpl.java:213)
-	at io.grpc.stub.ServerCalls$ServerCallStreamObserverImpl.onCompleted(ServerCalls.java:396)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.closeBiStream(GrpcConnection.java:221)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.close(GrpcConnection.java:204)
-	at com.alibaba.nacos.core.remote.ConnectionManager.unregister(ConnectionManager.java:164)
-	at com.alibaba.nacos.core.remote.grpc.AddressTransportFilter.transportTerminated(AddressTransportFilter.java:78)
-	at io.grpc.internal.ServerImpl$ServerTransportListenerImpl.transportTerminated(ServerImpl.java:456)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.notifyTerminated(NettyServerTransport.java:216)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.access$100(NettyServerTransport.java:51)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:150)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:143)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:603)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners0(DefaultPromise.java:596)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:572)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:505)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:649)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setSuccess0(DefaultPromise.java:638)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.trySuccess(DefaultPromise.java:118)
-	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPromise.trySuccess(DefaultChannelPromise.java:84)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$CloseFuture.setClosed(AbstractChannel.java:1161)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.doClose0(AbstractChannel.java:753)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:729)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:619)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.shutdownInput(AbstractEpollChannel.java:522)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:822)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:501)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:399)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
-	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 17:41:14,026 INFO [1792142225341_172.22.0.1_44698]client disconnected,clear config listen context
-
-2026-10-16 17:41:17,062 INFO Connection transportReady,connectionId = 1792143677062_172.22.0.1_34522 
-
-2026-10-16 17:41:23,446 INFO Connection transportTerminated,connectionId = 1792142227324_172.22.0.1_57620 
-
-2026-10-16 17:41:23,446 INFO [1792142227324_172.22.0.1_57620]client disconnected,clear config listen context
-
-2026-10-16 17:41:23,475 INFO Connection transportTerminated,connectionId = 1792142616345_172.22.0.1_48854 
-
-2026-10-16 17:41:23,475 INFO [1792142616345_172.22.0.1_48854]client disconnected,clear config listen context
-
-2026-10-16 17:41:23,485 INFO Connection transportTerminated,connectionId = 1792142225673_172.22.0.1_44702 
-
-2026-10-16 17:41:23,485 INFO [1792142225673_172.22.0.1_44702]client disconnected,clear config listen context
-
-2026-10-16 17:41:23,583 INFO Connection transportTerminated,connectionId = 1792143677062_172.22.0.1_34522 
-
-2026-10-16 17:41:23,583 INFO [1792143677062_172.22.0.1_34522]client disconnected,clear config listen context
-
-2026-10-16 17:41:32,603 INFO Connection transportReady,connectionId = 1792143692603_172.22.0.1_58466 
-
-2026-10-16 17:41:38,391 INFO Connection transportReady,connectionId = 1792143698391_172.22.0.1_58468 
-
-2026-10-16 17:41:43,463 INFO Connection transportReady,connectionId = 1792143703463_172.22.0.1_57852 
-
-2026-10-16 17:41:44,351 INFO Connection transportReady,connectionId = 1792143704351_172.22.0.1_57868 
-
-2026-10-16 17:41:46,281 INFO Connection transportReady,connectionId = 1792143706281_172.22.0.1_57874 
-
-2026-10-16 17:41:47,096 INFO Connection transportReady,connectionId = 1792143707096_172.22.0.1_57878 
-
-2026-10-16 17:41:53,618 INFO Connection transportReady,connectionId = 1792143713618_172.22.0.1_55308 
-
-2026-10-16 17:41:53,864 INFO Connection transportReady,connectionId = 1792143713864_172.22.0.1_55316 
-
-2026-10-16 17:55:05,417 INFO Connection transportTerminated,connectionId = 1792143713618_172.22.0.1_55308 
-
-2026-10-16 17:55:05,417 WARN [1792143713618_172.22.0.1_55308] connection  close bi stream exception  : {}
-
-java.lang.IllegalStateException: call already closed
-	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
-	at io.grpc.internal.ServerCallImpl.closeInternal(ServerCallImpl.java:218)
-	at io.grpc.internal.ServerCallImpl.close(ServerCallImpl.java:213)
-	at io.grpc.stub.ServerCalls$ServerCallStreamObserverImpl.onCompleted(ServerCalls.java:396)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.closeBiStream(GrpcConnection.java:221)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.close(GrpcConnection.java:204)
-	at com.alibaba.nacos.core.remote.ConnectionManager.unregister(ConnectionManager.java:164)
-	at com.alibaba.nacos.core.remote.grpc.AddressTransportFilter.transportTerminated(AddressTransportFilter.java:78)
-	at io.grpc.internal.ServerImpl$ServerTransportListenerImpl.transportTerminated(ServerImpl.java:456)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.notifyTerminated(NettyServerTransport.java:216)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.access$100(NettyServerTransport.java:51)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:150)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:143)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:603)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners0(DefaultPromise.java:596)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:572)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:505)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:649)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setSuccess0(DefaultPromise.java:638)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.trySuccess(DefaultPromise.java:118)
-	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPromise.trySuccess(DefaultChannelPromise.java:84)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$CloseFuture.setClosed(AbstractChannel.java:1161)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.doClose0(AbstractChannel.java:753)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:729)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:619)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.shutdownInput(AbstractEpollChannel.java:522)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:822)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:501)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:399)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
-	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 17:55:05,418 INFO [1792143713618_172.22.0.1_55308]client disconnected,clear config listen context
-
-2026-10-16 17:55:17,140 INFO Connection transportTerminated,connectionId = 1792143704351_172.22.0.1_57868 
-
-2026-10-16 17:55:17,140 INFO [1792143704351_172.22.0.1_57868]client disconnected,clear config listen context
-
-2026-10-16 17:55:35,064 INFO Connection transportReady,connectionId = 1792144535064_172.22.0.1_52378 
-
-2026-10-16 17:55:46,935 INFO Connection transportReady,connectionId = 1792144546935_172.22.0.1_59818 
-
-2026-10-16 17:59:48,127 INFO Connection transportTerminated,connectionId = 1792144546935_172.22.0.1_59818 
-
-2026-10-16 17:59:48,127 WARN [1792144546935_172.22.0.1_59818] connection  close bi stream exception  : {}
-
-java.lang.IllegalStateException: call already closed
-	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
-	at io.grpc.internal.ServerCallImpl.closeInternal(ServerCallImpl.java:218)
-	at io.grpc.internal.ServerCallImpl.close(ServerCallImpl.java:213)
-	at io.grpc.stub.ServerCalls$ServerCallStreamObserverImpl.onCompleted(ServerCalls.java:396)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.closeBiStream(GrpcConnection.java:221)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.close(GrpcConnection.java:204)
-	at com.alibaba.nacos.core.remote.ConnectionManager.unregister(ConnectionManager.java:164)
-	at com.alibaba.nacos.core.remote.grpc.AddressTransportFilter.transportTerminated(AddressTransportFilter.java:78)
-	at io.grpc.internal.ServerImpl$ServerTransportListenerImpl.transportTerminated(ServerImpl.java:456)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.notifyTerminated(NettyServerTransport.java:216)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.access$100(NettyServerTransport.java:51)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:150)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:143)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:603)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners0(DefaultPromise.java:596)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:572)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:505)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:649)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setSuccess0(DefaultPromise.java:638)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.trySuccess(DefaultPromise.java:118)
-	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPromise.trySuccess(DefaultChannelPromise.java:84)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$CloseFuture.setClosed(AbstractChannel.java:1161)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.doClose0(AbstractChannel.java:753)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:729)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:619)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.shutdownInput(AbstractEpollChannel.java:522)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:822)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:501)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:399)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
-	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 17:59:48,129 INFO [1792144546935_172.22.0.1_59818]client disconnected,clear config listen context
-
-2026-10-16 17:59:59,802 INFO Connection transportTerminated,connectionId = 1792144535064_172.22.0.1_52378 
-
-2026-10-16 17:59:59,803 INFO [1792144535064_172.22.0.1_52378]client disconnected,clear config listen context
-
-2026-10-16 18:00:05,161 INFO Connection transportReady,connectionId = 1792144805161_172.22.0.1_40174 
-
-2026-10-16 18:00:13,024 INFO Connection transportReady,connectionId = 1792144813024_172.22.0.1_53634 
-
-2026-10-16 18:04:50,168 INFO Connection transportTerminated,connectionId = 1792143706281_172.22.0.1_57874 
-
-2026-10-16 18:04:50,169 WARN [1792143706281_172.22.0.1_57874] connection  close bi stream exception  : {}
-
-java.lang.IllegalStateException: call already closed
-	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
-	at io.grpc.internal.ServerCallImpl.closeInternal(ServerCallImpl.java:218)
-	at io.grpc.internal.ServerCallImpl.close(ServerCallImpl.java:213)
-	at io.grpc.stub.ServerCalls$ServerCallStreamObserverImpl.onCompleted(ServerCalls.java:396)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.closeBiStream(GrpcConnection.java:221)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.close(GrpcConnection.java:204)
-	at com.alibaba.nacos.core.remote.ConnectionManager.unregister(ConnectionManager.java:164)
-	at com.alibaba.nacos.core.remote.grpc.AddressTransportFilter.transportTerminated(AddressTransportFilter.java:78)
-	at io.grpc.internal.ServerImpl$ServerTransportListenerImpl.transportTerminated(ServerImpl.java:456)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.notifyTerminated(NettyServerTransport.java:216)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.access$100(NettyServerTransport.java:51)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:150)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:143)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:603)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners0(DefaultPromise.java:596)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:572)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:505)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:649)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setSuccess0(DefaultPromise.java:638)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.trySuccess(DefaultPromise.java:118)
-	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPromise.trySuccess(DefaultChannelPromise.java:84)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$CloseFuture.setClosed(AbstractChannel.java:1161)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.doClose0(AbstractChannel.java:753)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:729)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:619)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.shutdownInput(AbstractEpollChannel.java:522)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:822)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:501)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:399)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
-	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 18:04:50,169 INFO [1792143706281_172.22.0.1_57874]client disconnected,clear config listen context
-
-2026-10-16 18:05:17,488 INFO Connection transportReady,connectionId = 1792145117488_172.22.0.1_48836 
-
-2026-10-16 18:15:40,378 INFO Connection transportTerminated,connectionId = 1792145117488_172.22.0.1_48836 
-
-2026-10-16 18:15:40,379 WARN [1792145117488_172.22.0.1_48836] connection  close bi stream exception  : {}
-
-java.lang.IllegalStateException: call already closed
-	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
-	at io.grpc.internal.ServerCallImpl.closeInternal(ServerCallImpl.java:218)
-	at io.grpc.internal.ServerCallImpl.close(ServerCallImpl.java:213)
-	at io.grpc.stub.ServerCalls$ServerCallStreamObserverImpl.onCompleted(ServerCalls.java:396)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.closeBiStream(GrpcConnection.java:221)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.close(GrpcConnection.java:204)
-	at com.alibaba.nacos.core.remote.ConnectionManager.unregister(ConnectionManager.java:164)
-	at com.alibaba.nacos.core.remote.grpc.AddressTransportFilter.transportTerminated(AddressTransportFilter.java:78)
-	at io.grpc.internal.ServerImpl$ServerTransportListenerImpl.transportTerminated(ServerImpl.java:456)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.notifyTerminated(NettyServerTransport.java:216)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.access$100(NettyServerTransport.java:51)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:150)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:143)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:603)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners0(DefaultPromise.java:596)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:572)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:505)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:649)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setSuccess0(DefaultPromise.java:638)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.trySuccess(DefaultPromise.java:118)
-	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPromise.trySuccess(DefaultChannelPromise.java:84)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$CloseFuture.setClosed(AbstractChannel.java:1161)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.doClose0(AbstractChannel.java:753)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:729)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:619)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.shutdownInput(AbstractEpollChannel.java:522)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:822)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:501)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:399)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
-	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 18:15:40,379 INFO [1792145117488_172.22.0.1_48836]client disconnected,clear config listen context
-
-2026-10-16 18:15:46,406 INFO Connection transportReady,connectionId = 1792145746406_172.22.0.1_48970 
-
-2026-10-16 18:15:46,992 WARN Ack receive on a outdated request ,connection id=1792145746406_172.22.0.1_48970,requestId=39 
-
-2026-10-16 18:15:46,996 WARN Ack receive on a outdated request ,connection id=1792145746406_172.22.0.1_48970,requestId=40 
-
-2026-10-16 18:15:53,667 INFO Connection transportTerminated,connectionId = 1792145746406_172.22.0.1_48970 
-
-2026-10-16 18:15:53,667 WARN [1792145746406_172.22.0.1_48970] connection  close bi stream exception  : {}
-
-java.lang.IllegalStateException: call already closed
-	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
-	at io.grpc.internal.ServerCallImpl.closeInternal(ServerCallImpl.java:218)
-	at io.grpc.internal.ServerCallImpl.close(ServerCallImpl.java:213)
-	at io.grpc.stub.ServerCalls$ServerCallStreamObserverImpl.onCompleted(ServerCalls.java:396)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.closeBiStream(GrpcConnection.java:221)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.close(GrpcConnection.java:204)
-	at com.alibaba.nacos.core.remote.ConnectionManager.unregister(ConnectionManager.java:164)
-	at com.alibaba.nacos.core.remote.grpc.AddressTransportFilter.transportTerminated(AddressTransportFilter.java:78)
-	at io.grpc.internal.ServerImpl$ServerTransportListenerImpl.transportTerminated(ServerImpl.java:456)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.notifyTerminated(NettyServerTransport.java:216)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.access$100(NettyServerTransport.java:51)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:150)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:143)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:603)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners0(DefaultPromise.java:596)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:572)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:505)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:649)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setSuccess0(DefaultPromise.java:638)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.trySuccess(DefaultPromise.java:118)
-	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPromise.trySuccess(DefaultChannelPromise.java:84)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$CloseFuture.setClosed(AbstractChannel.java:1161)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.doClose0(AbstractChannel.java:753)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:729)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:619)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.shutdownInput(AbstractEpollChannel.java:522)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:822)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:501)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:399)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
-	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 18:15:53,668 INFO [1792145746406_172.22.0.1_48970]client disconnected,clear config listen context
-
-2026-10-16 18:15:58,614 INFO Connection transportReady,connectionId = 1792145758614_172.22.0.1_52984 
-
-2026-10-16 18:18:24,925 INFO Connection transportTerminated,connectionId = 1792145758614_172.22.0.1_52984 
-
-2026-10-16 18:18:24,925 WARN [1792145758614_172.22.0.1_52984] connection  close bi stream exception  : {}
-
-java.lang.IllegalStateException: call already closed
-	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
-	at io.grpc.internal.ServerCallImpl.closeInternal(ServerCallImpl.java:218)
-	at io.grpc.internal.ServerCallImpl.close(ServerCallImpl.java:213)
-	at io.grpc.stub.ServerCalls$ServerCallStreamObserverImpl.onCompleted(ServerCalls.java:396)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.closeBiStream(GrpcConnection.java:221)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.close(GrpcConnection.java:204)
-	at com.alibaba.nacos.core.remote.ConnectionManager.unregister(ConnectionManager.java:164)
-	at com.alibaba.nacos.core.remote.grpc.AddressTransportFilter.transportTerminated(AddressTransportFilter.java:78)
-	at io.grpc.internal.ServerImpl$ServerTransportListenerImpl.transportTerminated(ServerImpl.java:456)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.notifyTerminated(NettyServerTransport.java:216)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.access$100(NettyServerTransport.java:51)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:150)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:143)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:603)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners0(DefaultPromise.java:596)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:572)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:505)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:649)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setSuccess0(DefaultPromise.java:638)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.trySuccess(DefaultPromise.java:118)
-	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPromise.trySuccess(DefaultChannelPromise.java:84)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$CloseFuture.setClosed(AbstractChannel.java:1161)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.doClose0(AbstractChannel.java:753)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:729)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:619)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.shutdownInput(AbstractEpollChannel.java:522)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:822)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:501)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:399)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
-	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 18:18:24,926 INFO [1792145758614_172.22.0.1_52984]client disconnected,clear config listen context
-
-2026-10-16 18:18:27,433 INFO Connection transportReady,connectionId = 1792145907432_172.22.0.1_35598 
-
-2026-10-16 18:18:38,216 INFO Connection transportTerminated,connectionId = 1792145907432_172.22.0.1_35598 
-
-2026-10-16 18:18:38,216 WARN [1792145907432_172.22.0.1_35598] connection  close bi stream exception  : {}
-
-java.lang.IllegalStateException: call already closed
-	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
-	at io.grpc.internal.ServerCallImpl.closeInternal(ServerCallImpl.java:218)
-	at io.grpc.internal.ServerCallImpl.close(ServerCallImpl.java:213)
-	at io.grpc.stub.ServerCalls$ServerCallStreamObserverImpl.onCompleted(ServerCalls.java:396)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.closeBiStream(GrpcConnection.java:221)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.close(GrpcConnection.java:204)
-	at com.alibaba.nacos.core.remote.ConnectionManager.unregister(ConnectionManager.java:164)
-	at com.alibaba.nacos.core.remote.grpc.AddressTransportFilter.transportTerminated(AddressTransportFilter.java:78)
-	at io.grpc.internal.ServerImpl$ServerTransportListenerImpl.transportTerminated(ServerImpl.java:456)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.notifyTerminated(NettyServerTransport.java:216)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.access$100(NettyServerTransport.java:51)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:150)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:143)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:603)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners0(DefaultPromise.java:596)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:572)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:505)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:649)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setSuccess0(DefaultPromise.java:638)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.trySuccess(DefaultPromise.java:118)
-	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPromise.trySuccess(DefaultChannelPromise.java:84)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$CloseFuture.setClosed(AbstractChannel.java:1161)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.doClose0(AbstractChannel.java:753)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:729)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:619)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.shutdownInput(AbstractEpollChannel.java:522)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:822)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:501)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:399)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
-	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 18:18:38,216 INFO [1792145907432_172.22.0.1_35598]client disconnected,clear config listen context
-
-2026-10-16 18:18:43,221 INFO Connection transportReady,connectionId = 1792145923221_172.22.0.1_40260 
-
-2026-10-16 18:26:28,806 INFO Connection transportTerminated,connectionId = 1792145923221_172.22.0.1_40260 
-
-2026-10-16 18:26:28,806 WARN [1792145923221_172.22.0.1_40260] connection  close bi stream exception  : {}
-
-java.lang.IllegalStateException: call already closed
-	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
-	at io.grpc.internal.ServerCallImpl.closeInternal(ServerCallImpl.java:218)
-	at io.grpc.internal.ServerCallImpl.close(ServerCallImpl.java:213)
-	at io.grpc.stub.ServerCalls$ServerCallStreamObserverImpl.onCompleted(ServerCalls.java:396)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.closeBiStream(GrpcConnection.java:221)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.close(GrpcConnection.java:204)
-	at com.alibaba.nacos.core.remote.ConnectionManager.unregister(ConnectionManager.java:164)
-	at com.alibaba.nacos.core.remote.grpc.AddressTransportFilter.transportTerminated(AddressTransportFilter.java:78)
-	at io.grpc.internal.ServerImpl$ServerTransportListenerImpl.transportTerminated(ServerImpl.java:456)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.notifyTerminated(NettyServerTransport.java:216)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.access$100(NettyServerTransport.java:51)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:150)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:143)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:603)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners0(DefaultPromise.java:596)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:572)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:505)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:649)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setSuccess0(DefaultPromise.java:638)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.trySuccess(DefaultPromise.java:118)
-	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPromise.trySuccess(DefaultChannelPromise.java:84)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$CloseFuture.setClosed(AbstractChannel.java:1161)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.doClose0(AbstractChannel.java:753)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:729)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:619)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.shutdownInput(AbstractEpollChannel.java:522)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:822)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:501)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:399)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
-	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 18:26:28,807 INFO [1792145923221_172.22.0.1_40260]client disconnected,clear config listen context
-
-2026-10-16 18:30:08,083 INFO Connection transportReady,connectionId = 1792146608083_172.22.0.1_43116 
-
-2026-10-16 18:30:08,740 WARN Ack receive on a outdated request ,connection id=1792146608083_172.22.0.1_43116,requestId=57 
-
-2026-10-16 18:30:08,745 WARN Ack receive on a outdated request ,connection id=1792146608083_172.22.0.1_43116,requestId=58 
-
-2026-10-16 18:30:08,755 WARN Ack receive on a outdated request ,connection id=1792146608083_172.22.0.1_43116,requestId=60 
-
-2026-10-16 18:30:08,760 WARN Ack receive on a outdated request ,connection id=1792146608083_172.22.0.1_43116,requestId=59 
-
-2026-10-16 18:32:11,557 INFO Connection transportTerminated,connectionId = 1792146608083_172.22.0.1_43116 
-
-2026-10-16 18:32:11,557 WARN [1792146608083_172.22.0.1_43116] connection  close bi stream exception  : {}
-
-java.lang.IllegalStateException: call already closed
-	at com.google.common.base.Preconditions.checkState(Preconditions.java:513)
-	at io.grpc.internal.ServerCallImpl.closeInternal(ServerCallImpl.java:218)
-	at io.grpc.internal.ServerCallImpl.close(ServerCallImpl.java:213)
-	at io.grpc.stub.ServerCalls$ServerCallStreamObserverImpl.onCompleted(ServerCalls.java:396)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.closeBiStream(GrpcConnection.java:221)
-	at com.alibaba.nacos.core.remote.grpc.GrpcConnection.close(GrpcConnection.java:204)
-	at com.alibaba.nacos.core.remote.ConnectionManager.unregister(ConnectionManager.java:164)
-	at com.alibaba.nacos.core.remote.grpc.AddressTransportFilter.transportTerminated(AddressTransportFilter.java:78)
-	at io.grpc.internal.ServerImpl$ServerTransportListenerImpl.transportTerminated(ServerImpl.java:456)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.notifyTerminated(NettyServerTransport.java:216)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport.access$100(NettyServerTransport.java:51)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:150)
-	at io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport$1TerminationNotifier.operationComplete(NettyServerTransport.java:143)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:603)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners0(DefaultPromise.java:596)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:572)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:505)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:649)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.setSuccess0(DefaultPromise.java:638)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.DefaultPromise.trySuccess(DefaultPromise.java:118)
-	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPromise.trySuccess(DefaultChannelPromise.java:84)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$CloseFuture.setClosed(AbstractChannel.java:1161)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.doClose0(AbstractChannel.java:753)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:729)
-	at io.grpc.netty.shaded.io.netty.channel.AbstractChannel$AbstractUnsafe.close(AbstractChannel.java:619)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.shutdownInput(AbstractEpollChannel.java:522)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:822)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:501)
-	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:399)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
-	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
-	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-2026-10-16 18:32:11,558 INFO [1792146608083_172.22.0.1_43116]client disconnected,clear config listen context
-
-2026-10-16 18:32:47,895 INFO Connection transportReady,connectionId = 1792146767895_172.22.0.1_37692 
-
-2026-10-16 18:32:48,576 WARN Ack receive on a outdated request ,connection id=1792146767895_172.22.0.1_37692,requestId=67 
-
-2026-10-16 18:47:10,922 INFO Connection transportTerminated,connectionId = 1792143698391_172.22.0.1_58468 
-
-2026-10-16 18:47:10,924 INFO Connection transportTerminated,connectionId = 1792144805161_172.22.0.1_40174 
-
-2026-10-16 18:47:10,927 INFO Connection transportTerminated,connectionId = 1792143713864_172.22.0.1_55316 
-
-2026-10-16 18:47:10,931 INFO [1792143698391_172.22.0.1_58468]client disconnected,clear config listen context
-
-2026-10-16 18:47:10,932 INFO [1792143713864_172.22.0.1_55316]client disconnected,clear config listen context
-
-2026-10-16 18:47:10,935 INFO [1792144805161_172.22.0.1_40174]client disconnected,clear config listen context
-
-2026-10-16 18:47:10,936 INFO Connection transportTerminated,connectionId = 1792143707096_172.22.0.1_57878 
-
-2026-10-16 18:47:10,938 INFO Connection transportTerminated,connectionId = 1792146767895_172.22.0.1_37692 
-
-2026-10-16 18:47:10,938 INFO [1792143707096_172.22.0.1_57878]client disconnected,clear config listen context
-
-2026-10-16 18:47:10,939 INFO [1792146767895_172.22.0.1_37692]client disconnected,clear config listen context
-
-2026-10-16 18:47:10,951 INFO Connection transportTerminated,connectionId = 1792144813024_172.22.0.1_53634 
-
-2026-10-16 18:47:10,952 INFO [1792144813024_172.22.0.1_53634]client disconnected,clear config listen context
-
-2026-10-16 18:47:10,986 INFO Connection transportTerminated,connectionId = 1792143692603_172.22.0.1_58466 
-
-2026-10-16 18:47:10,986 INFO [1792143692603_172.22.0.1_58466]client disconnected,clear config listen context
-
-2026-10-16 18:47:10,988 INFO Connection transportTerminated,connectionId = 1792143703463_172.22.0.1_57852 
-
-2026-10-16 18:47:10,989 INFO [1792143703463_172.22.0.1_57852]client disconnected,clear config listen context
+2026-11-02 17:26:56,780 INFO Connection transportReady,connectionId = 1793611616780_172.22.0.1_47364 
 

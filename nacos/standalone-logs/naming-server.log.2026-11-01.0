@@ -1,0 +1,12 @@
+2026-11-01 19:35:10,311 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.CmdbSelectorContextBuilder) contextType(CMDB) successfully.
+
+2026-11-01 19:35:10,311 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.NoneSelectorContextBuilder) contextType(NONE) successfully.
+
+2026-11-01 19:35:10,312 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.LabelSelector) type(label) contextType(CMDB) successfully.
+
+2026-11-01 19:35:10,312 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.NoneSelector) type(none) contextType(NONE) successfully.
+
+2026-11-01 20:33:59,037 INFO [NamingServerHttpClientManager] Start destroying HTTP-Client
+
+2026-11-01 20:33:59,043 INFO [NamingServerHttpClientManager] Completed destruction of HTTP-Client
+

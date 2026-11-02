@@ -1,0 +1,388 @@
+2026-10-26 17:07:46,502 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.CmdbSelectorContextBuilder) contextType(CMDB) successfully.
+
+2026-10-26 17:07:46,502 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.NoneSelectorContextBuilder) contextType(NONE) successfully.
+
+2026-10-26 17:07:46,504 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.LabelSelector) type(label) contextType(CMDB) successfully.
+
+2026-10-26 17:07:46,504 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.NoneSelector) type(none) contextType(NONE) successfully.
+
+2026-10-26 17:08:02,609 INFO Client connection 1793005682587_172.22.0.1_56610 connect
+
+2026-10-26 17:08:02,658 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=0}, 1793005682587_172.22.0.1_56610
+
+2026-10-26 17:08:02,667 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-10-26 17:08:11,481 INFO Client connection 1793005691470_172.22.0.1_57922 connect
+
+2026-10-26 17:08:11,499 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='business-service', ephemeral=true, revision=0}, 1793005691470_172.22.0.1_57922
+
+2026-10-26 17:08:11,499 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@business-service,changed type ADD_SERVICE 
+
+2026-10-26 17:08:12,853 INFO Client connection 1793005692844_172.22.0.1_57934 connect
+
+2026-10-26 17:08:12,870 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=0}, 1793005692844_172.22.0.1_57934
+
+2026-10-26 17:08:12,870 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@order-service,changed type ADD_SERVICE 
+
+2026-10-26 17:08:12,909 INFO Client connection 1793005692894_172.22.0.1_57938 connect
+
+2026-10-26 17:08:12,929 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='customer-service', ephemeral=true, revision=0}, 1793005692894_172.22.0.1_57938
+
+2026-10-26 17:08:12,929 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@customer-service,changed type ADD_SERVICE 
+
+2026-10-26 17:08:13,136 INFO Client connection 1793005693061_172.22.0.1_57940 connect
+
+2026-10-26 17:08:13,158 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=0}, 1793005693061_172.22.0.1_57940
+
+2026-10-26 17:08:13,159 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type ADD_SERVICE 
+
+2026-10-26 17:08:14,882 INFO Client connection 1793005694873_172.22.0.1_57956 connect
+
+2026-10-26 17:08:14,897 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=0}, 1793005694873_172.22.0.1_57956
+
+2026-10-26 17:08:14,897 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@payment-service,changed type ADD_SERVICE 
+
+2026-10-26 17:37:19,823 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='business-service', ephemeral=true, revision=1}, 1793005691470_172.22.0.1_57922
+
+2026-10-26 17:37:19,823 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}, 1793005693061_172.22.0.1_57940
+
+2026-10-26 17:37:19,825 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type DELETE_SERVICE 
+
+2026-10-26 17:37:19,825 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@business-service,changed type DELETE_SERVICE 
+
+2026-10-26 17:37:19,832 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='customer-service', ephemeral=true, revision=1}, 1793005692894_172.22.0.1_57938
+
+2026-10-26 17:37:19,832 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@customer-service,changed type DELETE_SERVICE 
+
+2026-10-26 17:37:19,834 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=1}, 1793005694873_172.22.0.1_57956
+
+2026-10-26 17:37:19,835 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@payment-service,changed type DELETE_SERVICE 
+
+2026-10-26 17:37:19,852 INFO Client connection 1793005691470_172.22.0.1_57922 disconnect, remove instances and subscribers
+
+2026-10-26 17:37:19,855 INFO Client connection 1793005694873_172.22.0.1_57956 disconnect, remove instances and subscribers
+
+2026-10-26 17:37:19,855 INFO Client connection 1793005692894_172.22.0.1_57938 disconnect, remove instances and subscribers
+
+2026-10-26 17:37:19,856 INFO Client connection 1793005693061_172.22.0.1_57940 disconnect, remove instances and subscribers
+
+2026-10-26 17:37:19,856 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=1}, 1793005692844_172.22.0.1_57934
+
+2026-10-26 17:37:19,857 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@order-service,changed type DELETE_SERVICE 
+
+2026-10-26 17:37:19,857 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=1}, 1793005682587_172.22.0.1_56610
+
+2026-10-26 17:37:19,858 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-10-26 17:37:19,865 INFO Client connection 1793005682587_172.22.0.1_56610 disconnect, remove instances and subscribers
+
+2026-10-26 17:37:19,867 INFO Client connection 1793005692844_172.22.0.1_57934 disconnect, remove instances and subscribers
+
+2026-10-26 17:38:48,111 WARN namespace : dev, [DEFAULT_GROUP@@business-service] services are automatically cleaned
+
+2026-10-26 17:38:48,111 WARN namespace : dev, [DEFAULT_GROUP@@customer-service] services are automatically cleaned
+
+2026-10-26 17:38:48,111 WARN namespace : dev, [DEFAULT_GROUP@@payment-service] services are automatically cleaned
+
+2026-10-26 17:38:48,111 WARN namespace : dev, [DEFAULT_GROUP@@user-service] services are automatically cleaned
+
+2026-10-26 17:38:48,111 WARN namespace : dev, [DEFAULT_GROUP@@order-service] services are automatically cleaned
+
+2026-10-26 17:38:48,111 WARN namespace : dev, [DEFAULT_GROUP@@gateway-service] services are automatically cleaned
+
+2026-10-26 17:43:10,809 INFO Client connection 1793007790710_172.22.0.1_49222 connect
+
+2026-10-26 17:43:10,838 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=0}, 1793007790710_172.22.0.1_49222
+
+2026-10-26 17:43:10,838 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type ADD_SERVICE 
+
+2026-10-26 17:46:02,533 INFO Client connection 1793007962520_172.22.0.1_47644 connect
+
+2026-10-26 17:46:02,551 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='customer-service', ephemeral=true, revision=0}, 1793007962520_172.22.0.1_47644
+
+2026-10-26 17:46:02,552 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@customer-service,changed type ADD_SERVICE 
+
+2026-10-26 18:01:01,923 INFO Client connection 1793008861915_172.22.0.1_45750 connect
+
+2026-10-26 18:01:01,936 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=0}, 1793008861915_172.22.0.1_45750
+
+2026-10-26 18:01:01,936 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-10-26 18:30:35,708 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=1}, 1793008861915_172.22.0.1_45750
+
+2026-10-26 18:30:35,709 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-10-26 18:30:35,721 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='customer-service', ephemeral=true, revision=1}, 1793007962520_172.22.0.1_47644
+
+2026-10-26 18:30:35,722 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@customer-service,changed type DELETE_SERVICE 
+
+2026-10-26 18:30:35,731 INFO Client connection 1793008861915_172.22.0.1_45750 disconnect, remove instances and subscribers
+
+2026-10-26 18:30:35,743 INFO Client connection 1793007962520_172.22.0.1_47644 disconnect, remove instances and subscribers
+
+2026-10-26 18:30:35,777 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}, 1793007790710_172.22.0.1_49222
+
+2026-10-26 18:30:35,777 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type DELETE_SERVICE 
+
+2026-10-26 18:30:35,788 INFO Client connection 1793007790710_172.22.0.1_49222 disconnect, remove instances and subscribers
+
+2026-10-26 18:31:58,390 WARN namespace : dev, [DEFAULT_GROUP@@customer-service] services are automatically cleaned
+
+2026-10-26 18:31:58,390 WARN namespace : dev, [DEFAULT_GROUP@@user-service] services are automatically cleaned
+
+2026-10-26 18:31:58,390 WARN namespace : dev, [DEFAULT_GROUP@@gateway-service] services are automatically cleaned
+
+2026-10-26 18:34:38,867 INFO Client connection 1793010878744_172.22.0.1_51540 connect
+
+2026-10-26 18:34:38,918 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=0}, 1793010878744_172.22.0.1_51540
+
+2026-10-26 18:34:38,919 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type ADD_SERVICE 
+
+2026-10-26 18:34:48,113 INFO Client connection 1793010888099_172.22.0.1_37528 connect
+
+2026-10-26 18:34:48,138 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='business-service', ephemeral=true, revision=0}, 1793010888099_172.22.0.1_37528
+
+2026-10-26 18:34:48,138 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@business-service,changed type ADD_SERVICE 
+
+2026-10-26 18:34:48,477 INFO Client connection 1793010888465_172.22.0.1_37530 connect
+
+2026-10-26 18:34:48,501 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=0}, 1793010888465_172.22.0.1_37530
+
+2026-10-26 18:34:48,501 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@payment-service,changed type ADD_SERVICE 
+
+2026-10-26 18:34:49,652 INFO Client connection 1793010889641_172.22.0.1_40766 connect
+
+2026-10-26 18:34:49,675 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=0}, 1793010889641_172.22.0.1_40766
+
+2026-10-26 18:34:49,675 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-10-26 18:35:00,988 INFO Client connection 1793010900973_172.22.0.1_57906 connect
+
+2026-10-26 18:35:01,013 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=0}, 1793010900973_172.22.0.1_57906
+
+2026-10-26 18:35:01,013 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@order-service,changed type ADD_SERVICE 
+
+2026-10-26 18:35:07,116 INFO Client connection 1793010907098_172.22.0.1_57914 connect
+
+2026-10-26 18:35:07,149 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='customer-service', ephemeral=true, revision=0}, 1793010907098_172.22.0.1_57914
+
+2026-10-26 18:35:07,149 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@customer-service,changed type ADD_SERVICE 
+
+2026-10-26 18:42:40,469 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=1}, 1793010888465_172.22.0.1_37530
+
+2026-10-26 18:42:40,470 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@payment-service,changed type DELETE_SERVICE 
+
+2026-10-26 18:42:40,486 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='business-service', ephemeral=true, revision=1}, 1793010888099_172.22.0.1_37528
+
+2026-10-26 18:42:40,487 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@business-service,changed type DELETE_SERVICE 
+
+2026-10-26 18:42:40,489 INFO Client connection 1793010888465_172.22.0.1_37530 disconnect, remove instances and subscribers
+
+2026-10-26 18:42:40,492 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=1}, 1793010900973_172.22.0.1_57906
+
+2026-10-26 18:42:40,493 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@order-service,changed type DELETE_SERVICE 
+
+2026-10-26 18:42:40,505 INFO Client connection 1793010888099_172.22.0.1_37528 disconnect, remove instances and subscribers
+
+2026-10-26 18:42:40,511 INFO Client connection 1793010900973_172.22.0.1_57906 disconnect, remove instances and subscribers
+
+2026-10-26 18:42:40,514 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}, 1793010878744_172.22.0.1_51540
+
+2026-10-26 18:42:40,515 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type DELETE_SERVICE 
+
+2026-10-26 18:42:40,537 INFO Client connection 1793010878744_172.22.0.1_51540 disconnect, remove instances and subscribers
+
+2026-10-26 18:42:40,542 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=1}, 1793010889641_172.22.0.1_40766
+
+2026-10-26 18:42:40,542 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-10-26 18:42:40,562 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='customer-service', ephemeral=true, revision=1}, 1793010907098_172.22.0.1_57914
+
+2026-10-26 18:42:40,562 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@customer-service,changed type DELETE_SERVICE 
+
+2026-10-26 18:42:40,570 INFO Client connection 1793010889641_172.22.0.1_40766 disconnect, remove instances and subscribers
+
+2026-10-26 18:42:40,579 INFO Client connection 1793010907098_172.22.0.1_57914 disconnect, remove instances and subscribers
+
+2026-10-26 18:43:41,701 WARN namespace : dev, [DEFAULT_GROUP@@business-service] services are automatically cleaned
+
+2026-10-26 18:43:41,702 WARN namespace : dev, [DEFAULT_GROUP@@customer-service] services are automatically cleaned
+
+2026-10-26 18:43:41,702 WARN namespace : dev, [DEFAULT_GROUP@@payment-service] services are automatically cleaned
+
+2026-10-26 18:43:41,702 WARN namespace : dev, [DEFAULT_GROUP@@user-service] services are automatically cleaned
+
+2026-10-26 18:43:41,702 WARN namespace : dev, [DEFAULT_GROUP@@order-service] services are automatically cleaned
+
+2026-10-26 18:43:41,702 WARN namespace : dev, [DEFAULT_GROUP@@gateway-service] services are automatically cleaned
+
+2026-10-26 18:44:49,773 INFO Client connection 1793011489651_172.22.0.1_36354 connect
+
+2026-10-26 18:44:49,816 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=0}, 1793011489651_172.22.0.1_36354
+
+2026-10-26 18:44:49,816 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type ADD_SERVICE 
+
+2026-10-26 18:45:00,718 INFO Client connection 1793011500704_172.22.0.1_40518 connect
+
+2026-10-26 18:45:00,740 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=0}, 1793011500704_172.22.0.1_40518
+
+2026-10-26 18:45:00,740 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-10-26 18:45:47,402 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}, 1793011489651_172.22.0.1_36354
+
+2026-10-26 18:45:47,403 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type DELETE_SERVICE 
+
+2026-10-26 18:45:47,422 INFO Client connection 1793011489651_172.22.0.1_36354 disconnect, remove instances and subscribers
+
+2026-10-26 18:45:50,404 INFO Client connection 1793011550395_172.22.0.1_57770 connect
+
+2026-10-26 18:45:58,639 INFO Client connection 1793011550395_172.22.0.1_57770 disconnect, remove instances and subscribers
+
+2026-10-26 18:46:11,828 INFO Client connection 1793011571632_172.22.0.1_38408 connect
+
+2026-10-26 18:46:11,885 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=2}, 1793011571632_172.22.0.1_38408
+
+2026-10-26 18:46:11,886 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type ADD_SERVICE 
+
+2026-10-26 18:50:01,651 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=3}, 1793011571632_172.22.0.1_38408
+
+2026-10-26 18:50:01,653 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type DELETE_SERVICE 
+
+2026-10-26 18:50:01,670 INFO Client connection 1793011571632_172.22.0.1_38408 disconnect, remove instances and subscribers
+
+2026-10-26 18:50:24,384 INFO Client connection 1793011824246_172.22.0.1_41634 connect
+
+2026-10-26 18:50:24,424 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=4}, 1793011824246_172.22.0.1_41634
+
+2026-10-26 18:50:24,424 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type ADD_SERVICE 
+
+2026-10-26 18:53:11,541 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=5}, 1793011824246_172.22.0.1_41634
+
+2026-10-26 18:53:11,541 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type DELETE_SERVICE 
+
+2026-10-26 18:53:11,556 INFO Client connection 1793011824246_172.22.0.1_41634 disconnect, remove instances and subscribers
+
+2026-10-26 18:54:02,296 INFO Client connection 1793012042168_172.22.0.1_40818 connect
+
+2026-10-26 18:54:02,335 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=6}, 1793012042168_172.22.0.1_40818
+
+2026-10-26 18:54:02,335 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type ADD_SERVICE 
+
+2026-10-26 18:55:07,713 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=1}, 1793011500704_172.22.0.1_40518
+
+2026-10-26 18:55:07,713 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-10-26 18:55:07,728 INFO Client connection 1793011500704_172.22.0.1_40518 disconnect, remove instances and subscribers
+
+2026-10-26 18:55:29,883 INFO Client connection 1793012129864_172.22.0.1_49600 connect
+
+2026-10-26 18:55:29,927 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=2}, 1793012129864_172.22.0.1_49600
+
+2026-10-26 18:55:29,927 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-10-26 19:00:07,051 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=7}, 1793012042168_172.22.0.1_40818
+
+2026-10-26 19:00:07,052 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type DELETE_SERVICE 
+
+2026-10-26 19:00:07,065 INFO Client connection 1793012042168_172.22.0.1_40818 disconnect, remove instances and subscribers
+
+2026-10-26 19:00:30,126 INFO Client connection 1793012429980_172.22.0.1_43516 connect
+
+2026-10-26 19:00:30,181 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=8}, 1793012429980_172.22.0.1_43516
+
+2026-10-26 19:00:30,181 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type ADD_SERVICE 
+
+2026-10-26 19:01:32,871 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=3}, 1793012129864_172.22.0.1_49600
+
+2026-10-26 19:01:32,872 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-10-26 19:01:32,885 INFO Client connection 1793012129864_172.22.0.1_49600 disconnect, remove instances and subscribers
+
+2026-10-26 19:01:56,922 INFO Client connection 1793012516906_172.22.0.1_41136 connect
+
+2026-10-26 19:01:56,948 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=4}, 1793012516906_172.22.0.1_41136
+
+2026-10-26 19:01:56,948 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-10-26 19:04:36,842 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=5}, 1793012516906_172.22.0.1_41136
+
+2026-10-26 19:04:36,843 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-10-26 19:04:36,859 INFO Client connection 1793012516906_172.22.0.1_41136 disconnect, remove instances and subscribers
+
+2026-10-26 19:06:04,462 WARN namespace : dev, [DEFAULT_GROUP@@user-service] services are automatically cleaned
+
+2026-10-26 19:13:37,035 INFO Client connection 1793013217025_172.22.0.1_52638 connect
+
+2026-10-26 19:13:37,051 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=0}, 1793013217025_172.22.0.1_52638
+
+2026-10-26 19:13:37,051 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-10-26 19:18:16,758 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=1}, 1793013217025_172.22.0.1_52638
+
+2026-10-26 19:18:16,758 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-10-26 19:18:16,769 INFO Client connection 1793013217025_172.22.0.1_52638 disconnect, remove instances and subscribers
+
+2026-10-26 19:18:46,607 INFO Client connection 1793013526598_172.22.0.1_33980 connect
+
+2026-10-26 19:18:46,625 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=2}, 1793013526598_172.22.0.1_33980
+
+2026-10-26 19:18:46,626 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-10-26 19:19:25,289 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=3}, 1793013526598_172.22.0.1_33980
+
+2026-10-26 19:19:25,289 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-10-26 19:19:25,301 INFO Client connection 1793013526598_172.22.0.1_33980 disconnect, remove instances and subscribers
+
+2026-10-26 19:19:43,365 INFO Client connection 1793013583356_172.22.0.1_50252 connect
+
+2026-10-26 19:19:43,380 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=4}, 1793013583356_172.22.0.1_50252
+
+2026-10-26 19:19:43,380 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-10-26 19:20:16,578 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=5}, 1793013583356_172.22.0.1_50252
+
+2026-10-26 19:20:16,578 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-10-26 19:20:16,586 INFO Client connection 1793013583356_172.22.0.1_50252 disconnect, remove instances and subscribers
+
+2026-10-26 19:20:35,595 INFO Client connection 1793013635585_172.22.0.1_36226 connect
+
+2026-10-26 19:20:35,615 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=6}, 1793013635585_172.22.0.1_36226
+
+2026-10-26 19:20:35,615 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-10-26 19:31:19,920 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=7}, 1793013635585_172.22.0.1_36226
+
+2026-10-26 19:31:19,921 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-10-26 19:31:19,944 INFO Client connection 1793013635585_172.22.0.1_36226 disconnect, remove instances and subscribers
+
+2026-10-26 19:31:42,595 INFO Client connection 1793014302587_172.22.0.1_48680 connect
+
+2026-10-26 19:31:42,609 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=8}, 1793014302587_172.22.0.1_48680
+
+2026-10-26 19:31:42,609 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-10-26 19:40:25,665 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=9}, 1793012429980_172.22.0.1_43516
+
+2026-10-26 19:40:25,665 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type DELETE_SERVICE 
+
+2026-10-26 19:40:25,672 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=9}, 1793014302587_172.22.0.1_48680
+
+2026-10-26 19:40:25,673 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-10-26 19:40:25,674 INFO Client connection 1793012429980_172.22.0.1_43516 disconnect, remove instances and subscribers
+
+2026-10-26 19:40:25,685 INFO Client connection 1793014302587_172.22.0.1_48680 disconnect, remove instances and subscribers
+
+2026-10-26 19:42:20,366 WARN namespace : dev, [DEFAULT_GROUP@@user-service] services are automatically cleaned
+
+2026-10-26 19:42:20,367 WARN namespace : dev, [DEFAULT_GROUP@@gateway-service] services are automatically cleaned
+
+2026-10-26 19:43:21,894 INFO [NamingServerHttpClientManager] Start destroying HTTP-Client
+
+2026-10-26 19:43:21,909 INFO [NamingServerHttpClientManager] Completed destruction of HTTP-Client
+

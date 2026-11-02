@@ -1,24 +1,24 @@
-2026-10-16 17:07:22,222 DEBUG auth start, request: GET /v3/console/core/namespace/list
+2026-10-23 18:33:52,909 DEBUG auth start, request: GET /v3/console/core/namespace/list
 
-2026-10-16 17:07:22,231 DEBUG access denied, request: GET /v3/console/core/namespace/list, reason: Code: 401, Message: token expired!.
+2026-10-23 18:33:52,922 DEBUG access denied, request: GET /v3/console/core/namespace/list, reason: Code: 401, Message: Invalid signature.
 
-2026-10-16 17:07:27,160 DEBUG auth start, request: GET /v3/console/core/namespace/list
+2026-10-23 18:34:03,100 DEBUG auth start, request: GET /v3/console/core/namespace/list
 
-2026-10-16 17:07:27,160 DEBUG API is identity only, skip validate authority, request: GET /v3/console/core/namespace/list
+2026-10-23 18:34:03,103 DEBUG API is identity only, skip validate authority, request: GET /v3/console/core/namespace/list
 
-2026-10-16 17:07:27,188 DEBUG auth start, request: GET /v3/console/ai/skills/list
+2026-10-23 18:34:03,121 DEBUG auth start, request: GET /v3/console/ai/skills/list
 
-2026-10-16 17:07:27,188 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='DEFAULT_GROUP', name='', type='ai', properties={aiType=skill, action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5MjE1OTY0N30.owdBY5YSy3UOCpVCD45iY1YvA2idoGjM3Ta2M8lYOKA', globalAdmin=false}
+2026-10-23 18:34:03,121 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='DEFAULT_GROUP', name='', type='ai', properties={aiType=skill, action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5Mjc2OTY0M30.kSMmEVqx8pvVX_48xEDoIZc6_Hun1BnSw3pLvdXkZl0', globalAdmin=false}
 
-2026-10-16 17:07:34,657 DEBUG auth start, request: GET /v3/console/ai/skills/list
+2026-10-23 18:34:06,123 DEBUG auth start, request: GET /v3/console/ai/skills/list
 
-2026-10-16 17:07:34,658 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='DEFAULT_GROUP', name='', type='ai', properties={aiType=skill, action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5MjE1OTY0N30.owdBY5YSy3UOCpVCD45iY1YvA2idoGjM3Ta2M8lYOKA', globalAdmin=false}
+2026-10-23 18:34:06,124 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='DEFAULT_GROUP', name='', type='ai', properties={aiType=skill, action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5Mjc2OTY0M30.kSMmEVqx8pvVX_48xEDoIZc6_Hun1BnSw3pLvdXkZl0', globalAdmin=false}
 
-2026-10-16 17:07:36,895 DEBUG auth start, request: GET /v3/console/cs/config/list
+2026-10-23 18:34:08,921 DEBUG auth start, request: GET /v3/console/cs/config/list
 
-2026-10-16 17:07:36,896 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5MjE1OTY0N30.owdBY5YSy3UOCpVCD45iY1YvA2idoGjM3Ta2M8lYOKA', globalAdmin=false}
+2026-10-23 18:34:08,924 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5Mjc2OTY0M30.kSMmEVqx8pvVX_48xEDoIZc6_Hun1BnSw3pLvdXkZl0', globalAdmin=false}
 
-2026-10-16 17:25:21,883 DEBUG auth start, request: GET /v3/console/core/namespace/list
+2026-10-23 18:34:11,092 DEBUG auth start, request: GET /v3/console/ns/service/list
 
-2026-10-16 17:25:21,885 DEBUG access denied, request: GET /v3/console/core/namespace/list, reason: Code: 401, Message: token expired!.
+2026-10-23 18:34:11,092 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='', name='', type='naming', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5Mjc2OTY0M30.kSMmEVqx8pvVX_48xEDoIZc6_Hun1BnSw3pLvdXkZl0', globalAdmin=false}
 

@@ -1,0 +1,924 @@
+2026-10-28 00:02:38,563 INFO [capacityManagement] start correct usage
+
+2026-10-28 00:02:38,835 INFO [capacityManagement] end correct usage, cost: 0.266067822s
+
+2026-10-28 00:02:41,964 WARN clearHistoryConfig get scheduled
+
+2026-10-28 00:02:41,964 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2026-10-28 00:02:41,965 WARN clearConfigHistory, getBeforeStamp:2026-09-28 00:02:41.0, pageSize:1000
+
+2026-10-28 00:02:41,990 WARN history config cleaner successfully
+
+2026-10-28 00:13:09,350 INFO [capacityManagement] start correct usage
+
+2026-10-28 00:13:09,653 INFO [capacityManagement] end correct usage, cost: 0.271446416s
+
+2026-10-28 00:13:12,512 WARN clearHistoryConfig get scheduled
+
+2026-10-28 00:13:12,512 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2026-10-28 00:13:12,512 WARN clearConfigHistory, getBeforeStamp:2026-09-28 00:13:12.0, pageSize:1000
+
+2026-10-28 00:13:12,551 WARN history config cleaner successfully
+
+2026-10-28 00:13:17,318 INFO [PluginStateSnapshotOperation] Snapshot saved: 0 states, 0 configs, success=true
+
+2026-10-28 17:09:25,049 INFO Starting NacosBootstrap v3.2.4 using Java 17.0.20 with PID 1 (/home/nacos/target/nacos-server.jar started by root in /home/nacos)
+
+2026-10-28 17:09:25,053 INFO The following 1 profile is active: "standalone"
+
+2026-10-28 17:09:25,477 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.plugin.auth.impl, filter com.alibaba.nacos.plugin.auth.impl.config.AuthImplPackageExcludeFilter
+
+2026-10-28 17:09:25,478 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.console, filter com.alibaba.nacos.console.config.ConsolePackageExcludeFilter
+
+2026-10-28 17:09:25,479 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.config.server, filter com.alibaba.nacos.config.server.filter.ConfigEnabledFilter
+
+2026-10-28 17:09:25,480 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.naming, filter com.alibaba.nacos.naming.config.NamingEnabledFilter
+
+2026-10-28 17:09:25,480 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.ai, filter com.alibaba.nacos.ai.config.AiEnabledFilter
+
+2026-10-28 17:09:25,483 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.istio, filter com.alibaba.nacos.istio.config.IstioEnabledFilter
+
+2026-10-28 17:09:25,483 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.k8s.sync, filter com.alibaba.nacos.k8s.sync.K8sSyncEnabledFilter
+
+2026-10-28 17:09:25,484 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.airegistry, filter com.alibaba.nacos.airegistry.config.AiRegistryPackageExcludeFilter
+
+2026-10-28 17:09:26,045 INFO Nacos Server is starting...
+
+2026-10-28 17:09:26,381 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.bootstrap.NacosBootstrap to avoid duplicate scan
+
+2026-10-28 17:09:26,389 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.Nacos to avoid duplicate scan
+
+2026-10-28 17:09:26,390 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.console.NacosConsole to avoid duplicate scan
+
+2026-10-28 17:09:26,482 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.config.server.Config to avoid duplicate scan
+
+2026-10-28 17:09:26,583 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.naming.NamingApp to avoid duplicate scan
+
+2026-10-28 17:09:26,615 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.cmdb.CmdbApp to avoid duplicate scan
+
+2026-10-28 17:09:26,798 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.istio.IstioApp to avoid duplicate scan
+
+2026-10-28 17:09:26,799 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,800 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,801 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,801 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,802 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,802 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,802 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,803 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,803 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,804 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,804 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,805 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,805 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,805 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,806 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,806 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,806 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,807 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,807 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,808 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,808 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,808 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,809 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,809 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,809 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,810 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,810 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,810 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,810 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,811 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,811 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,811 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,811 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,811 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,812 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,812 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,813 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,813 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,813 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,813 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,813 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,814 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,814 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,814 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,814 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,815 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,815 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,815 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,815 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,816 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,816 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,816 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,816 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,816 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,817 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,817 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,817 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,818 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,818 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,818 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,819 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,819 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,819 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2026-10-28 17:09:26,837 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.prometheus.PrometheusApp to avoid duplicate scan
+
+2026-10-28 17:09:26,839 WARN K8s Sync module disabled because set nacos.k8s.sync.enabled as false
+
+2026-10-28 17:09:26,840 WARN K8s Sync module disabled because set nacos.k8s.sync.enabled as false
+
+2026-10-28 17:09:26,840 WARN K8s Sync module disabled because set nacos.k8s.sync.enabled as false
+
+2026-10-28 17:09:26,840 WARN K8s Sync module disabled because set nacos.k8s.sync.enabled as false
+
+2026-10-28 17:09:26,840 WARN K8s Sync module disabled because set nacos.k8s.sync.enabled as false
+
+2026-10-28 17:09:26,842 WARN K8s Sync module disabled because set nacos.k8s.sync.enabled as false
+
+2026-10-28 17:09:26,842 WARN K8s Sync module disabled because set nacos.k8s.sync.enabled as false
+
+2026-10-28 17:09:26,912 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.NacosServerWebApplication to avoid duplicate scan
+
+2026-10-28 17:09:26,912 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.airegistry.NacosAiRegistry to avoid duplicate scan
+
+2026-10-28 17:09:27,046 INFO Nacos Server is starting...
+
+2026-10-28 17:09:28,047 INFO Nacos Server is starting...
+
+2026-10-28 17:09:29,048 INFO Nacos Server is starting...
+
+2026-10-28 17:09:30,048 INFO Nacos Server is starting...
+
+2026-10-28 17:09:31,049 INFO Nacos Server is starting...
+
+2026-10-28 17:09:32,050 INFO Nacos Server is starting...
+
+2026-10-28 17:09:33,051 INFO Nacos Server is starting...
+
+2026-10-28 17:09:33,174 INFO HikariPool-1 - Starting...
+
+2026-10-28 17:09:33,211 WARN Registered driver with driverClassName=org.apache.derby.jdbc.EmbeddedDriver was not found, trying direct instantiation.
+
+2026-10-28 17:09:33,831 INFO HikariPool-1 - Driver does not support get/set network timeout for connections. (Feature not implemented: No details.)
+
+2026-10-28 17:09:33,836 INFO HikariPool-1 - Start completed.
+
+2026-10-28 17:09:34,052 INFO Nacos Server is starting...
+
+2026-10-28 17:09:34,934 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.ConfigInfoBetaMapperByDerby) datasource(derby) tableName(config_info_beta) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.ConfigInfoMapperByDerby) datasource(derby) tableName(config_info) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.ConfigInfoTagMapperByDerby) datasource(derby) tableName(config_info_tag) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.ConfigInfoGrayMapperByDerby) datasource(derby) tableName(config_info_gray) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.ConfigInfoTagsRelationMapperByDerby) datasource(derby) tableName(config_tags_relation) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.HistoryConfigInfoMapperByDerby) datasource(derby) tableName(his_config_info) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.TenantInfoMapperByDerby) datasource(derby) tableName(tenant_info) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.TenantCapacityMapperByDerby) datasource(derby) tableName(tenant_capacity) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.GroupCapacityMapperByDerby) datasource(derby) tableName(group_capacity) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.ConfigMigrateMapperByDerby) datasource(derby) tableName(migrate_config) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.AiResourceMapperByDerby) datasource(derby) tableName(ai_resource) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.AiResourceVersionMapperByDerby) datasource(derby) tableName(ai_resource_version) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.ConfigInfoBetaMapperByMySql) datasource(mysql) tableName(config_info_beta) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.ConfigInfoMapperByMySql) datasource(mysql) tableName(config_info) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.ConfigInfoTagMapperByMySql) datasource(mysql) tableName(config_info_tag) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.ConfigInfoGrayMapperByMySql) datasource(mysql) tableName(config_info_gray) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.ConfigTagsRelationMapperByMySql) datasource(mysql) tableName(config_tags_relation) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.HistoryConfigInfoMapperByMySql) datasource(mysql) tableName(his_config_info) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.TenantInfoMapperByMySql) datasource(mysql) tableName(tenant_info) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.TenantCapacityMapperByMySql) datasource(mysql) tableName(tenant_capacity) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.GroupCapacityMapperByMysql) datasource(mysql) tableName(group_capacity) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.ConfigMigrateMapperByMysql) datasource(mysql) tableName(migrate_config) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.AiResourceMapperByMySql) datasource(mysql) tableName(ai_resource) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.AiResourceVersionMapperByMySql) datasource(mysql) tableName(ai_resource_version) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.oracle.ConfigInfoBetaMapperByOracle) datasource(oracle) tableName(config_info_beta) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.oracle.ConfigInfoMapperByOracle) datasource(oracle) tableName(config_info) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.oracle.ConfigInfoTagMapperByOracle) datasource(oracle) tableName(config_info_tag) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.oracle.ConfigInfoGrayMapperByOracle) datasource(oracle) tableName(config_info_gray) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.oracle.ConfigTagsRelationMapperByOracle) datasource(oracle) tableName(config_tags_relation) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.oracle.HistoryConfigInfoMapperByOracle) datasource(oracle) tableName(his_config_info) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.oracle.TenantInfoMapperByOracle) datasource(oracle) tableName(tenant_info) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.oracle.TenantCapacityMapperByOracle) datasource(oracle) tableName(tenant_capacity) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.oracle.GroupCapacityMapperByOracle) datasource(oracle) tableName(group_capacity) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.oracle.ConfigMigrateMapperByOracle) datasource(oracle) tableName(migrate_config) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.oracle.AiResourceMapperByOracle) datasource(oracle) tableName(ai_resource) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.oracle.AiResourceVersionMapperByOracle) datasource(oracle) tableName(ai_resource_version) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.postgresql.ConfigInfoBetaMapperByPostgresql) datasource(postgresql) tableName(config_info_beta) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.postgresql.ConfigInfoMapperByPostgresql) datasource(postgresql) tableName(config_info) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.postgresql.ConfigInfoTagMapperByPostgresql) datasource(postgresql) tableName(config_info_tag) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.postgresql.ConfigInfoGrayMapperByPostgresql) datasource(postgresql) tableName(config_info_gray) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.postgresql.ConfigTagsRelationMapperByPostgresql) datasource(postgresql) tableName(config_tags_relation) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.postgresql.GroupCapacityMapperByPostgresql) datasource(postgresql) tableName(group_capacity) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.postgresql.HistoryConfigInfoMapperByPostgresql) datasource(postgresql) tableName(his_config_info) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.postgresql.TenantCapacityMapperByPostgresql) datasource(postgresql) tableName(tenant_capacity) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.postgresql.TenantInfoMapperByPostgresql) datasource(postgresql) tableName(tenant_info) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.postgresql.ConfigMigrateMapperByPostgresql) datasource(postgresql) tableName(migrate_config) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.postgresql.AiResourceMapperByPostgresql) datasource(postgresql) tableName(ai_resource) successfully.
+
+2026-10-28 17:09:34,935 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.postgresql.AiResourceVersionMapperByPostgresql) datasource(postgresql) tableName(ai_resource_version) successfully.
+
+2026-10-28 17:09:35,052 INFO Nacos Server is starting...
+
+2026-10-28 17:09:35,098 INFO ConfigQueryHandlerChain has been initialized successfully with chain: nacos
+
+2026-10-28 17:09:35,620 INFO Nacos-related cluster resource initialization
+
+2026-10-28 17:09:35,634 INFO Load com.alibaba.nacos.naming.ability.NamingAbilityInitializer for ServerAbilityInitializer
+
+2026-10-28 17:09:35,635 INFO Load com.alibaba.nacos.core.ability.RemoteAbilityInitializer for ServerAbilityInitializer
+
+2026-10-28 17:09:35,644 INFO The cluster resource is initialized
+
+2026-10-28 17:09:35,895 INFO Get configCompatible config from env, ConfigCompatibleConfig{namespaceCompatibleMode=true}
+
+2026-10-28 17:09:36,053 INFO Nacos Server is starting...
+
+2026-10-28 17:09:36,308 INFO [migrate] start migrate config namespace
+
+2026-10-28 17:09:36,443 INFO [migrate] migrating config namespace from empty to public, finished:0
+
+2026-10-28 17:09:36,538 INFO [migrate] syncing config namespace from empty to public, finished:0
+
+2026-10-28 17:09:36,671 INFO [migrate] syncing config namespace from public to empty, finished:0
+
+2026-10-28 17:09:36,688 INFO [migrate] migrating config gray namespace from empty to public, finished:0
+
+2026-10-28 17:09:36,707 INFO [migrate] syncing config gray namespace from empty to public, finished:0
+
+2026-10-28 17:09:36,709 INFO [migrate] syncing config gray namespace from public to empty, finished:0
+
+2026-10-28 17:09:36,709 INFO [migrate] finish migrate config namespacetotal time taken: 813 ms
+
+2026-10-28 17:09:37,054 INFO Nacos Server is starting...
+
+2026-10-28 17:09:37,461 INFO [ConfigCacheFactoryDelegate] Matched ConfigCacheFactory not found, Load Default NacosConfigCacheFactory successfully.
+
+2026-10-28 17:09:37,592 INFO [ConfigCachePostProcessorDelegate] Matched ConfigCachePostProcessor not found, load Default NacosConfigCachePostProcessor successfully
+
+2026-10-28 17:09:38,055 INFO Nacos Server is starting...
+
+2026-10-28 17:09:39,056 INFO Nacos Server is starting...
+
+2026-10-28 17:09:39,463 INFO Get historyConfigCleaner config from env, activeHistoryConfigCleaner{ activeHistoryConfigCleaner=nacos}
+
+2026-10-28 17:09:40,056 INFO Nacos Server is starting...
+
+2026-10-28 17:09:41,057 INFO Nacos Server is starting...
+
+2026-10-28 17:09:41,085 INFO Get NacosConsoleAuth config from env, NacosConsoleAuthConfig{authEnabled=true, nacosAuthSystemType='nacos'}
+
+2026-10-28 17:09:41,095 INFO Get NacosServerAdminAuth config from env, NacosServerAdminAuthConfig{authEnabled=true, nacosAuthSystemType='nacos', serverIdentityKey='serverIdentity', serverIdentityValue='serverIdentityValue'}
+
+2026-10-28 17:09:41,111 INFO Get NacosServerAuth config from env, NacosServerAuthConfig{authEnabled=false, nacosAuthSystemType='nacos', serverIdentityKey='serverIdentity', serverIdentityValue='serverIdentityValue', authPluginProperties={nacos={token.expire.seconds=18000, token.secret.key=yeGwejq9+yqQWkBwH9xaxKFEkakCd5oGhI2o8Hs1T+s=, token.cache.enable=false}}}
+
+2026-10-28 17:09:41,114 INFO Not found ServerIdentityChecker implementation from SPI, use default.
+
+2026-10-28 17:09:42,058 INFO Nacos Server is starting...
+
+2026-10-28 17:09:42,188 INFO Creating new channel to: 51ed86cddfef:7848.
+
+2026-10-28 17:09:42,205 INFO The channel 51ed86cddfef:7848 is in state: CONNECTING.
+
+2026-10-28 17:09:42,420 INFO The channel 51ed86cddfef:7848 is in state: READY.
+
+2026-10-28 17:09:42,420 INFO The channel 51ed86cddfef:7848 has successfully established.
+
+2026-10-28 17:09:43,058 INFO Nacos Server is starting...
+
+2026-10-28 17:09:43,243 INFO [TracePluginManager] Load NacosTraceSubscriber(class com.alibaba.nacos.plugin.trace.ai.AiResourceTraceLogSubscriber) name(ai-resource-trace-log) successfully.
+
+2026-10-28 17:09:43,326 INFO [settings] [maintainer-http-client] connect timeout:2000
+
+2026-10-28 17:09:43,327 INFO [settings] [maintainer-http-client] read timeout:5000
+
+2026-10-28 17:09:43,327 INFO [settings] [maintainer-http-client] max retry times:3
+
+2026-10-28 17:09:43,327 INFO [settings] [maintainer-http-client] auth refresh interval mills:5000
+
+2026-10-28 17:09:43,331 INFO [settings] [req-serv] nacos-server port:8848
+
+2026-10-28 17:09:43,331 INFO Load and match ServerListProvider com.alibaba.nacos.client.address.EndpointServerListProvider, match result: false
+
+2026-10-28 17:09:43,332 INFO Load and match ServerListProvider com.alibaba.nacos.client.address.PropertiesListProvider, match result: true
+
+2026-10-28 17:09:43,332 INFO Will use com.alibaba.nacos.client.address.PropertiesListProvider as ServerListProvider
+
+2026-10-28 17:09:43,338 INFO [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.console.handler.impl.remote.ConsoleMaintainerClientAuthPlugin success.
+
+2026-10-28 17:09:43,338 INFO [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+
+2026-10-28 17:09:43,338 INFO [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+
+2026-10-28 17:09:43,338 INFO [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.oidc.OidcClientAuthServiceImpl success.
+
+2026-10-28 17:09:43,342 INFO null No credential found
+
+2026-10-28 17:09:43,345 INFO Copilot config storage initialized with default serverAddr: 127.0.0.1:8848
+
+2026-10-28 17:09:43,362 ERROR [NACOS Exception] Server address: 127.0.0.1:8848, Error: Connection refused
+
+2026-10-28 17:09:43,463 ERROR [NACOS Exception] Server address: 127.0.0.1:8848, Error: Connection refused
+
+2026-10-28 17:09:43,564 ERROR [NACOS Exception] Server address: 127.0.0.1:8848, Error: Connection refused
+
+2026-10-28 17:09:43,665 ERROR [NACOS Exception] Server address: 127.0.0.1:8848, Error: Connection refused
+
+2026-10-28 17:09:43,766 INFO Copilot configuration refreshed
+
+2026-10-28 17:09:43,799 INFO Get PipelineConfig config from env, PipelineConfig{enabled=true, nodes=[skill-scanner]}
+
+2026-10-28 17:09:43,805 INFO [SkillScannerPipeline] skill-scanner 已就绪，插件已加载（静态扫描），command=/home/nacos/.venv/bin/skill-scanner
+
+2026-10-28 17:09:43,806 INFO Loaded pipeline plugin: skill-scanner
+
+2026-10-28 17:09:43,981 INFO Creating McpCacheIndex bean with maxSize=10000, expireTime=3600s, cleanupInterval=300s
+
+2026-10-28 17:09:43,987 INFO Creating ScheduledExecutorService for MCP cache with syncInterval=300s
+
+2026-10-28 17:09:43,988 INFO Creating CachedMcpServerIndex bean with cache enabled
+
+2026-10-28 17:09:43,991 INFO Cache sync task started with interval: 300s
+
+2026-10-28 17:09:43,991 INFO CachedMcpServerIndex initialized with cacheEnabled=true, syncInterval=300s
+
+2026-10-28 17:09:44,059 INFO Nacos Server is starting...
+
+2026-10-28 17:09:44,293 INFO Ready to get current node abilities...
+
+2026-10-28 17:09:44,296 INFO Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+
+2026-10-28 17:09:44,298 INFO Initialize current abilities finish...
+
+2026-10-28 17:09:44,300 INFO Ready to get current node abilities...
+
+2026-10-28 17:09:44,309 INFO Ready to initialize current node abilities, support modes: [CLUSTER_CLIENT, SERVER, SDK_CLIENT]
+
+2026-10-28 17:09:44,310 INFO Initialize current abilities finish...
+
+2026-10-28 17:09:44,311 INFO [AbilityControlManager] Successfully initialize AbilityControlManager
+
+2026-10-28 17:09:44,557 INFO [PluginStateSnapshotOperation] Snapshot loaded: 0 states, 0 configs
+
+2026-10-28 17:09:44,578 INFO [StandalonePluginStateSynchronizer] Initialized in standalone mode
+
+2026-10-28 17:09:44,786 INFO [ANONYMOUS-INIT] AI anonymous access is disabled, skip initialization.
+
+2026-10-28 17:09:45,059 INFO Nacos Server is starting...
+
+2026-10-28 17:09:45,379 WARN The meter (MeterId{name='nacos_monitor', tags=[tag(module=core),tag(name=longConnection)]}) registration has failed: Prometheus requires that all meters with the same name have the same set of tag keys. There is already an existing meter named 'nacos_monitor' containing tag keys [group, module, name]. The meter you are attempting to register has keys [module, name]. Note that subsequent logs will be logged at debug level.
+
+2026-10-28 17:09:45,489 WARN Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+
+2026-10-28 17:09:46,060 INFO Nacos Server is starting...
+
+2026-10-28 17:09:47,060 INFO Nacos Server is starting...
+
+2026-10-28 17:09:47,270 INFO Registered AiResourceStorage: nacos_config
+
+2026-10-28 17:09:47,293 INFO Started NacosBootstrap in 24.276 seconds (process running for 26.36)
+
+2026-10-28 17:09:47,295 INFO Nacos started successfully in stand alone mode with embedded storage in 24244 ms
+
+2026-10-28 17:09:47,317 INFO Using PromptLegacyDataReader: nacos
+
+2026-10-28 17:09:47,348 INFO [PluginManager] Discovered 1 ai-pipeline plugins
+
+2026-10-28 17:09:47,349 INFO [PluginManager] Discovered 1 ai-storage plugins
+
+2026-10-28 17:09:47,354 INFO [VisibilityPluginManager] Loaded VisibilityService(class com.alibaba.nacos.plugin.auth.impl.DefaultAiVisibilityService:nacos) successfully.
+
+2026-10-28 17:09:47,356 INFO [PluginManager] Discovered 1 visibility plugins
+
+2026-10-28 17:09:47,373 INFO [AuthPluginManager] Load AuthPluginService(class com.alibaba.nacos.plugin.auth.impl.NacosAuthPluginService) AuthServiceName(nacos) successfully.
+
+2026-10-28 17:09:47,373 INFO [AuthPluginManager] Load AuthPluginService(class com.alibaba.nacos.plugin.auth.impl.LdapAuthPluginService) AuthServiceName(ldap) successfully.
+
+2026-10-28 17:09:47,373 INFO [AuthPluginManager] Load AuthPluginService(class com.alibaba.nacos.plugin.auth.impl.oidc.OidcAuthPluginService) AuthServiceName(oidc) successfully.
+
+2026-10-28 17:09:47,374 INFO [PluginManager] Discovered 3 auth plugins
+
+2026-10-28 17:09:47,374 INFO [PluginManager] Discovered 1 trace plugins
+
+2026-10-28 17:09:47,382 INFO [PluginManager] Discovered 1 control plugins
+
+2026-10-28 17:09:47,396 INFO [PluginManager] No plugins found for type: config-change
+
+2026-10-28 17:09:47,402 INFO [PluginManager] No plugins found for type: encryption
+
+2026-10-28 17:09:47,403 INFO [PluginManager] Discovered 4 datasource-dialect plugins
+
+2026-10-28 17:09:47,405 INFO [PluginManager] No plugins found for type: environment
+
+2026-10-28 17:09:47,407 INFO [PluginManager] Initialized, 12 plugins discovered
+
+2026-10-28 17:09:47,445 INFO Spring Environment's active profiles : [standalone] in standalone mode : true
+
+2026-10-28 17:09:47,473 INFO No legacy prompt data found by reader 'nacos', skip migration
+
+2026-10-28 17:09:47,554 INFO The following 1 profile is active: "standalone"
+
+2026-10-28 17:09:47,626 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.plugin.auth.impl, filter com.alibaba.nacos.plugin.auth.impl.config.AuthImplPackageExcludeFilter
+
+2026-10-28 17:09:47,626 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.console, filter com.alibaba.nacos.console.config.ConsolePackageExcludeFilter
+
+2026-10-28 17:09:47,626 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.config.server, filter com.alibaba.nacos.config.server.filter.ConfigEnabledFilter
+
+2026-10-28 17:09:47,626 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.naming, filter com.alibaba.nacos.naming.config.NamingEnabledFilter
+
+2026-10-28 17:09:47,626 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.ai, filter com.alibaba.nacos.ai.config.AiEnabledFilter
+
+2026-10-28 17:09:47,626 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.istio, filter com.alibaba.nacos.istio.config.IstioEnabledFilter
+
+2026-10-28 17:09:47,626 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.k8s.sync, filter com.alibaba.nacos.k8s.sync.K8sSyncEnabledFilter
+
+2026-10-28 17:09:47,626 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.airegistry, filter com.alibaba.nacos.airegistry.config.AiRegistryPackageExcludeFilter
+
+2026-10-28 17:09:48,554 INFO Nacos Server API is starting...
+
+2026-10-28 17:09:49,273 WARN Skip duplicate built-in skill name `frontend-design` from archive path `github.com/pbakaus/impeccable/frontend-design`
+
+2026-10-28 17:09:49,386 INFO [CapacityManagement] Intercepting publishConfig operation for dataId: nacos.ai.skills.bootstrap, group: nacos_internal, namespaceId: public
+
+2026-10-28 17:09:49,399 INFO [CapacityManagement] Handling insert operation for group: nacos_internal, namespaceId: public
+
+2026-10-28 17:09:49,514 WARN Use unknown config change pointcut due to unknown source type: null, requestProtocol: null, requestTarget: null
+
+2026-10-28 17:09:49,555 INFO Nacos Server API is starting...
+
+2026-10-28 17:09:49,683 INFO Get topN config from env, TopNConfig{enabled=true, topNCount=10, internalMs=0}
+
+2026-10-28 17:09:49,697 INFO Start built-in skill bootstrap in namespace `public`, total 180, missing 6, existing 174, concurrency 4
+
+2026-10-28 17:09:49,705 INFO Import built-in skill `ckm:banner-design` from `github.com/nextlevelbuilder/ui-ux-pro-max-skill/ckm-banner-design`
+
+2026-10-28 17:09:49,707 INFO Import built-in skill `ckm:brand` from `github.com/nextlevelbuilder/ui-ux-pro-max-skill/ckm-brand`
+
+2026-10-28 17:09:49,707 INFO Import built-in skill `ckm:design` from `github.com/nextlevelbuilder/ui-ux-pro-max-skill/ckm-design`
+
+2026-10-28 17:09:49,708 INFO Import built-in skill `ckm:design-system` from `github.com/nextlevelbuilder/ui-ux-pro-max-skill/ckm-design-system`
+
+2026-10-28 17:09:49,730 INFO Get ParamCheck config from env, ParamCheckConfig{paramCheckEnabled=true, activeParamChecker=default}
+
+2026-10-28 17:09:49,752 ERROR Failed to bootstrap built-in skill `ckm:design-system` from `github.com/nextlevelbuilder/ui-ux-pro-max-skill/ckm-design-system`
+
+ErrCode:400, ErrMsg:Skill name may only contain lowercase letters, numbers, and hyphens, and must not start or end with a hyphen
+	at com.alibaba.nacos.ai.service.skills.SkillOperationServiceImpl.validateSkillNameByParamChecker(SkillOperationServiceImpl.java:1289)
+	at com.alibaba.nacos.ai.service.skills.SkillOperationServiceImpl.bootstrapSkillFromZip(SkillOperationServiceImpl.java:263)
+	at com.alibaba.nacos.ai.config.SkillDataBootstrapInitializer.importBuiltInSkill(SkillDataBootstrapInitializer.java:208)
+	at com.alibaba.nacos.ai.config.SkillDataBootstrapInitializer.lambda$bootstrapBuiltInSkills$0(SkillDataBootstrapInitializer.java:166)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-10-28 17:09:49,752 ERROR Failed to bootstrap built-in skill `ckm:design` from `github.com/nextlevelbuilder/ui-ux-pro-max-skill/ckm-design`
+
+ErrCode:400, ErrMsg:Skill name may only contain lowercase letters, numbers, and hyphens, and must not start or end with a hyphen
+	at com.alibaba.nacos.ai.service.skills.SkillOperationServiceImpl.validateSkillNameByParamChecker(SkillOperationServiceImpl.java:1289)
+	at com.alibaba.nacos.ai.service.skills.SkillOperationServiceImpl.bootstrapSkillFromZip(SkillOperationServiceImpl.java:263)
+	at com.alibaba.nacos.ai.config.SkillDataBootstrapInitializer.importBuiltInSkill(SkillDataBootstrapInitializer.java:208)
+	at com.alibaba.nacos.ai.config.SkillDataBootstrapInitializer.lambda$bootstrapBuiltInSkills$0(SkillDataBootstrapInitializer.java:166)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-10-28 17:09:49,753 ERROR Failed to bootstrap built-in skill `ckm:banner-design` from `github.com/nextlevelbuilder/ui-ux-pro-max-skill/ckm-banner-design`
+
+ErrCode:400, ErrMsg:Skill name may only contain lowercase letters, numbers, and hyphens, and must not start or end with a hyphen
+	at com.alibaba.nacos.ai.service.skills.SkillOperationServiceImpl.validateSkillNameByParamChecker(SkillOperationServiceImpl.java:1289)
+	at com.alibaba.nacos.ai.service.skills.SkillOperationServiceImpl.bootstrapSkillFromZip(SkillOperationServiceImpl.java:263)
+	at com.alibaba.nacos.ai.config.SkillDataBootstrapInitializer.importBuiltInSkill(SkillDataBootstrapInitializer.java:208)
+	at com.alibaba.nacos.ai.config.SkillDataBootstrapInitializer.lambda$bootstrapBuiltInSkills$0(SkillDataBootstrapInitializer.java:166)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-10-28 17:09:49,753 ERROR Failed to bootstrap built-in skill `ckm:brand` from `github.com/nextlevelbuilder/ui-ux-pro-max-skill/ckm-brand`
+
+ErrCode:400, ErrMsg:Skill name may only contain lowercase letters, numbers, and hyphens, and must not start or end with a hyphen
+	at com.alibaba.nacos.ai.service.skills.SkillOperationServiceImpl.validateSkillNameByParamChecker(SkillOperationServiceImpl.java:1289)
+	at com.alibaba.nacos.ai.service.skills.SkillOperationServiceImpl.bootstrapSkillFromZip(SkillOperationServiceImpl.java:263)
+	at com.alibaba.nacos.ai.config.SkillDataBootstrapInitializer.importBuiltInSkill(SkillDataBootstrapInitializer.java:208)
+	at com.alibaba.nacos.ai.config.SkillDataBootstrapInitializer.lambda$bootstrapBuiltInSkills$0(SkillDataBootstrapInitializer.java:166)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-10-28 17:09:49,759 INFO Import built-in skill `ckm:ui-styling` from `github.com/nextlevelbuilder/ui-ux-pro-max-skill/ckm-ui-styling`
+
+2026-10-28 17:09:49,759 INFO Import built-in skill `ckm:slides` from `github.com/nextlevelbuilder/ui-ux-pro-max-skill/ckm-slides`
+
+2026-10-28 17:09:49,761 ERROR Failed to bootstrap built-in skill `ckm:slides` from `github.com/nextlevelbuilder/ui-ux-pro-max-skill/ckm-slides`
+
+ErrCode:400, ErrMsg:Skill name may only contain lowercase letters, numbers, and hyphens, and must not start or end with a hyphen
+	at com.alibaba.nacos.ai.service.skills.SkillOperationServiceImpl.validateSkillNameByParamChecker(SkillOperationServiceImpl.java:1289)
+	at com.alibaba.nacos.ai.service.skills.SkillOperationServiceImpl.bootstrapSkillFromZip(SkillOperationServiceImpl.java:263)
+	at com.alibaba.nacos.ai.config.SkillDataBootstrapInitializer.importBuiltInSkill(SkillDataBootstrapInitializer.java:208)
+	at com.alibaba.nacos.ai.config.SkillDataBootstrapInitializer.lambda$bootstrapBuiltInSkills$0(SkillDataBootstrapInitializer.java:166)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-10-28 17:09:49,897 ERROR Failed to bootstrap built-in skill `ckm:ui-styling` from `github.com/nextlevelbuilder/ui-ux-pro-max-skill/ckm-ui-styling`
+
+ErrCode:400, ErrMsg:Skill name may only contain lowercase letters, numbers, and hyphens, and must not start or end with a hyphen
+	at com.alibaba.nacos.ai.service.skills.SkillOperationServiceImpl.validateSkillNameByParamChecker(SkillOperationServiceImpl.java:1289)
+	at com.alibaba.nacos.ai.service.skills.SkillOperationServiceImpl.bootstrapSkillFromZip(SkillOperationServiceImpl.java:263)
+	at com.alibaba.nacos.ai.config.SkillDataBootstrapInitializer.importBuiltInSkill(SkillDataBootstrapInitializer.java:208)
+	at com.alibaba.nacos.ai.config.SkillDataBootstrapInitializer.lambda$bootstrapBuiltInSkills$0(SkillDataBootstrapInitializer.java:166)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-10-28 17:09:49,897 INFO Built-in skill bootstrap completed, imported 0, skipped 174, failed 6
+
+2026-10-28 17:09:49,897 WARN Built-in skill bootstrap still missing 6 skills: [ckm:banner-design, ckm:brand, ckm:design, ckm:design-system, ckm:slides, ckm:ui-styling]
+
+2026-10-28 17:09:49,897 INFO [CapacityManagement] Intercepting deleteConfig operation for dataId: nacos.ai.skills.bootstrap, group: nacos_internal, namespaceId: public
+
+2026-10-28 17:09:49,961 WARN Use unknown config change pointcut due to unknown source type: null, requestProtocol: null, requestTarget: null
+
+2026-10-28 17:09:50,556 INFO Nacos Server API is starting...
+
+2026-10-28 17:09:50,974 INFO Skip built-in agentspec bootstrap because all bundled agentspecs already exist
+
+2026-10-28 17:09:50,992 WARN Bean 'nacosWebBeanPostProcessorConfiguration' of type [com.alibaba.nacos.server.NacosWebBeanPostProcessorConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [nacosDuplicateSpringBeanPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+
+2026-10-28 17:09:51,556 INFO Nacos Server API is starting...
+
+2026-10-28 17:09:51,626 INFO Tomcat initialized with port 8848 (http)
+
+2026-10-28 17:09:51,663 INFO Starting service [Tomcat]
+
+2026-10-28 17:09:51,663 INFO Starting Servlet engine: [Apache Tomcat/10.1.54]
+
+2026-10-28 17:09:51,790 INFO Initializing Spring embedded WebApplicationContext
+
+2026-10-28 17:09:51,791 INFO Root WebApplicationContext: initialization completed in 4206 ms
+
+2026-10-28 17:09:52,563 INFO Nacos Server API is starting...
+
+2026-10-28 17:09:52,790 INFO Exposing 1 endpoint beneath base path '/actuator'
+
+2026-10-28 17:09:52,852 INFO Tomcat started on port 8848 (http) with context path '/nacos'
+
+2026-10-28 17:09:52,876 INFO Started NacosBootstrap in 5.453 seconds (process running for 31.936)
+
+2026-10-28 17:09:52,876 INFO Nacos Server API started successfully in 5453 ms
+
+2026-10-28 17:09:52,887 WARN This Gauge has been already registered (MeterId{name='application.started.time', tags=[tag(main.application.class=com.alibaba.nacos.bootstrap.NacosBootstrap)]}), the registration will be ignored. Note that subsequent logs will be logged at debug level.
+
+2026-10-28 17:09:52,889 INFO [PluginManager] Discovered 1 ai-pipeline plugins
+
+2026-10-28 17:09:52,889 INFO [PluginManager] Discovered 1 ai-storage plugins
+
+2026-10-28 17:09:52,889 INFO [PluginManager] Discovered 1 visibility plugins
+
+2026-10-28 17:09:52,889 INFO [PluginManager] Discovered 3 auth plugins
+
+2026-10-28 17:09:52,889 INFO [PluginManager] Discovered 1 trace plugins
+
+2026-10-28 17:09:52,889 INFO [PluginManager] Discovered 1 control plugins
+
+2026-10-28 17:09:52,889 INFO [PluginManager] No plugins found for type: config-change
+
+2026-10-28 17:09:52,889 INFO [PluginManager] No plugins found for type: encryption
+
+2026-10-28 17:09:52,890 INFO [PluginManager] Discovered 4 datasource-dialect plugins
+
+2026-10-28 17:09:52,890 INFO [PluginManager] No plugins found for type: environment
+
+2026-10-28 17:09:52,890 INFO [PluginManager] Initialized, 12 plugins discovered
+
+2026-10-28 17:09:52,911 INFO Spring Environment's active profiles : [standalone] in standalone mode : true
+
+2026-10-28 17:09:52,941 INFO The following 1 profile is active: "standalone"
+
+2026-10-28 17:09:53,229 INFO Get NamespaceValidation config from env, NamespaceValidationConfig{namespaceValidationEnabled=false}
+
+2026-10-28 17:09:53,235 INFO ConfigQueryRequestExtractor has been initialized successfully with extractor: nacos
+
+2026-10-28 17:09:53,463 WARN Bean 'nacosConsoleBeanPostProcessorConfiguration' of type [com.alibaba.nacos.console.config.NacosConsoleBeanPostProcessorConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [nacosDuplicateSpringBeanPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+
+2026-10-28 17:09:53,503 INFO Tomcat initialized with port 8080 (http)
+
+2026-10-28 17:09:53,504 INFO Starting service [Tomcat]
+
+2026-10-28 17:09:53,504 INFO Starting Servlet engine: [Apache Tomcat/10.1.54]
+
+2026-10-28 17:09:53,511 INFO Initializing Spring embedded WebApplicationContext
+
+2026-10-28 17:09:53,511 INFO Root WebApplicationContext: initialization completed in 565 ms
+
+2026-10-28 17:09:53,918 INFO Exposing 1 endpoint beneath base path '/actuator'
+
+2026-10-28 17:09:53,937 INFO Tomcat started on port 8080 (http) with context path '/'
+
+2026-10-28 17:09:53,941 INFO Nacos Console is starting...
+
+2026-10-28 17:09:53,957 INFO Started NacosBootstrap in 1.047 seconds (process running for 33.017)
+
+2026-10-28 17:09:53,957 INFO Nacos Console started successfully in 1047 ms
+
+2026-10-28 17:09:53,959 INFO [PluginManager] Discovered 1 ai-pipeline plugins
+
+2026-10-28 17:09:53,959 INFO [PluginManager] Discovered 1 ai-storage plugins
+
+2026-10-28 17:09:53,959 INFO [PluginManager] Discovered 1 visibility plugins
+
+2026-10-28 17:09:53,959 INFO [PluginManager] Discovered 3 auth plugins
+
+2026-10-28 17:09:53,959 INFO [PluginManager] Discovered 1 trace plugins
+
+2026-10-28 17:09:53,959 INFO [PluginManager] Discovered 1 control plugins
+
+2026-10-28 17:09:53,959 INFO [PluginManager] No plugins found for type: config-change
+
+2026-10-28 17:09:53,959 INFO [PluginManager] No plugins found for type: encryption
+
+2026-10-28 17:09:53,960 INFO [PluginManager] Discovered 4 datasource-dialect plugins
+
+2026-10-28 17:09:53,962 INFO [PluginManager] No plugins found for type: environment
+
+2026-10-28 17:09:53,962 INFO [PluginManager] Initialized, 12 plugins discovered
+
+2026-10-28 17:09:55,993 INFO Initializing Spring DispatcherServlet 'dispatcherServlet'
+
+2026-10-28 17:09:55,993 INFO Initializing Servlet 'dispatcherServlet'
+
+2026-10-28 17:09:55,995 INFO Completed initialization in 1 ms
+
+2026-10-28 17:10:01,781 INFO Get Push config from env, PushConfig{pushTaskDelay=500, pushTaskTimeout=5000, pushTaskRetryDelay=1000}
+
+2026-10-28 17:19:35,577 INFO [capacityManagement] start correct usage
+
+2026-10-28 17:19:35,864 INFO [capacityManagement] end correct usage, cost: 0.279896982s
+
+2026-10-28 17:19:39,995 WARN clearHistoryConfig get scheduled
+
+2026-10-28 17:19:39,996 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2026-10-28 17:19:39,998 WARN clearConfigHistory, getBeforeStamp:2026-09-28 17:19:39.0, pageSize:1000
+
+2026-10-28 17:19:40,043 WARN history config cleaner successfully
+
+2026-10-28 17:29:36,441 INFO [capacityManagement] start correct usage
+
+2026-10-28 17:29:36,697 INFO [capacityManagement] end correct usage, cost: 0.255312137s
+
+2026-10-28 17:29:40,620 WARN clearHistoryConfig get scheduled
+
+2026-10-28 17:29:40,621 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2026-10-28 17:29:40,622 WARN clearConfigHistory, getBeforeStamp:2026-09-28 17:29:40.0, pageSize:1000
+
+2026-10-28 17:29:40,627 WARN history config cleaner successfully
+
+2026-10-28 17:35:40,467 INFO [PluginStateSnapshotOperation] Snapshot saved: 0 states, 0 configs, success=true
+
+2026-10-28 17:39:37,327 INFO [capacityManagement] start correct usage
+
+2026-10-28 17:39:37,558 INFO [capacityManagement] end correct usage, cost: 0.230661193s
+
+2026-10-28 17:39:41,256 WARN clearHistoryConfig get scheduled
+
+2026-10-28 17:39:41,256 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2026-10-28 17:39:41,257 WARN clearConfigHistory, getBeforeStamp:2026-09-28 17:39:41.0, pageSize:1000
+
+2026-10-28 17:39:41,266 WARN history config cleaner successfully
+
+2026-10-28 17:49:38,340 INFO [capacityManagement] start correct usage
+
+2026-10-28 17:49:38,578 INFO [capacityManagement] end correct usage, cost: 0.237289359s
+
+2026-10-28 17:49:42,049 WARN clearHistoryConfig get scheduled
+
+2026-10-28 17:49:42,049 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2026-10-28 17:49:42,049 WARN clearConfigHistory, getBeforeStamp:2026-09-28 17:49:42.0, pageSize:1000
+
+2026-10-28 17:49:42,051 WARN history config cleaner successfully
+
+2026-10-28 17:59:39,356 INFO [capacityManagement] start correct usage
+
+2026-10-28 17:59:39,589 INFO [capacityManagement] end correct usage, cost: 0.232740564s
+
+2026-10-28 17:59:42,830 WARN clearHistoryConfig get scheduled
+
+2026-10-28 17:59:42,830 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2026-10-28 17:59:42,831 WARN clearConfigHistory, getBeforeStamp:2026-09-28 17:59:42.0, pageSize:1000
+
+2026-10-28 17:59:42,834 WARN history config cleaner successfully
+
+2026-10-28 18:09:40,306 INFO [capacityManagement] start correct usage
+
+2026-10-28 18:09:40,543 INFO [capacityManagement] end correct usage, cost: 0.236566199s
+
+2026-10-28 18:09:43,551 WARN clearHistoryConfig get scheduled
+
+2026-10-28 18:09:43,551 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2026-10-28 18:09:43,551 WARN clearConfigHistory, getBeforeStamp:2026-09-28 18:09:43.0, pageSize:1000
+
+2026-10-28 18:09:43,555 WARN history config cleaner successfully
+
+2026-10-28 18:19:41,397 INFO [capacityManagement] start correct usage
+
+2026-10-28 18:19:41,627 INFO [capacityManagement] end correct usage, cost: 0.229919483s
+
+2026-10-28 18:19:44,409 WARN clearHistoryConfig get scheduled
+
+2026-10-28 18:19:44,409 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2026-10-28 18:19:44,409 WARN clearConfigHistory, getBeforeStamp:2026-09-28 18:19:44.0, pageSize:1000
+
+2026-10-28 18:19:44,412 WARN history config cleaner successfully
+
+2026-10-28 18:29:42,503 INFO [capacityManagement] start correct usage
+
+2026-10-28 18:29:42,749 INFO [capacityManagement] end correct usage, cost: 0.245724709s
+
+2026-10-28 18:29:45,288 WARN clearHistoryConfig get scheduled
+
+2026-10-28 18:29:45,288 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2026-10-28 18:29:45,288 WARN clearConfigHistory, getBeforeStamp:2026-09-28 18:29:45.0, pageSize:1000
+
+2026-10-28 18:29:45,292 WARN history config cleaner successfully
+
+2026-10-28 18:39:43,648 INFO [capacityManagement] start correct usage
+
+2026-10-28 18:39:43,892 INFO [capacityManagement] end correct usage, cost: 0.244035235s
+
+2026-10-28 18:39:46,190 WARN clearHistoryConfig get scheduled
+
+2026-10-28 18:39:46,191 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2026-10-28 18:39:46,191 WARN clearConfigHistory, getBeforeStamp:2026-09-28 18:39:46.0, pageSize:1000
+
+2026-10-28 18:39:46,193 WARN history config cleaner successfully
+
+2026-10-28 18:49:44,822 INFO [capacityManagement] start correct usage
+
+2026-10-28 18:49:45,059 INFO [capacityManagement] end correct usage, cost: 0.236331417s
+
+2026-10-28 18:49:47,123 WARN clearHistoryConfig get scheduled
+
+2026-10-28 18:49:47,124 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2026-10-28 18:49:47,124 WARN clearConfigHistory, getBeforeStamp:2026-09-28 18:49:47.0, pageSize:1000
+
+2026-10-28 18:49:47,143 WARN history config cleaner successfully
+
+2026-10-28 18:59:46,247 INFO [capacityManagement] start correct usage
+
+2026-10-28 18:59:46,550 INFO [capacityManagement] end correct usage, cost: 0.263709235s
+
+2026-10-28 18:59:48,331 WARN clearHistoryConfig get scheduled
+
+2026-10-28 18:59:48,331 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2026-10-28 18:59:48,332 WARN clearConfigHistory, getBeforeStamp:2026-09-28 18:59:48.0, pageSize:1000
+
+2026-10-28 18:59:48,337 WARN history config cleaner successfully
+
+2026-10-28 19:04:40,125 INFO [HttpClientBeanHolder] Start destroying common HttpClient
+
+2026-10-28 19:04:40,126 INFO [ThreadPoolManager] Start destroying ThreadPool
+
+2026-10-28 19:04:40,127 WARN [WatchFileCenter] start close
+
+2026-10-28 19:04:40,125 INFO [NotifyCenter] Start destroying Publisher
+
+2026-10-28 19:04:40,132 INFO [NotifyCenter] Completed destruction of Publisher
+
+2026-10-28 19:04:40,136 WARN [WatchFileCenter] start to shutdown this watcher which is watch : /home/nacos/conf
+
+2026-10-28 19:04:40,149 WARN [WatchFileCenter] already closed
+
+2026-10-28 19:04:40,155 INFO [HttpClientBeanHolder] Completed destruction of HttpClient
+
+2026-10-28 19:04:40,197 INFO Commencing graceful shutdown. Waiting for active requests to complete
+
+2026-10-28 19:04:40,217 INFO Graceful shutdown complete
+
+2026-10-28 19:04:40,308 INFO Commencing graceful shutdown. Waiting for active requests to complete
+
+2026-10-28 19:04:40,311 INFO Graceful shutdown complete
+
+2026-10-28 19:04:40,482 INFO Shutdown managed channel: 51ed86cddfef:7848, ManagedChannelOrphanWrapper{delegate=ManagedChannelImpl{logId=4, target=51ed86cddfef:7848}}.
+
+2026-10-28 19:04:40,495 INFO The channel 51ed86cddfef:7848 is in state: SHUTDOWN.
+
+2026-10-28 19:04:40,495 WARN This channel 51ed86cddfef:7848 has started shutting down. Any new RPCs should fail immediately.
+

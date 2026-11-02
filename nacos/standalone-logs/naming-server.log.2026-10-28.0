@@ -1,0 +1,66 @@
+2026-10-28 00:21:18,784 INFO Client connection 1793116515436_172.22.0.1_49876 disconnect, remove instances and subscribers
+
+2026-10-28 00:21:18,788 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-10-28 00:21:19,461 INFO Client connection 1793116543994_172.22.0.1_46412 disconnect, remove instances and subscribers
+
+2026-10-28 00:21:19,462 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type DELETE_SERVICE 
+
+2026-10-28 17:09:43,284 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.CmdbSelectorContextBuilder) contextType(CMDB) successfully.
+
+2026-10-28 17:09:43,284 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.NoneSelectorContextBuilder) contextType(NONE) successfully.
+
+2026-10-28 17:09:43,285 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.LabelSelector) type(label) contextType(CMDB) successfully.
+
+2026-10-28 17:09:43,285 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.NoneSelector) type(none) contextType(NONE) successfully.
+
+2026-10-28 17:10:01,735 INFO Client connection 1793178601717_172.22.0.1_36942 connect
+
+2026-10-28 17:10:01,776 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=0}, 1793178601717_172.22.0.1_36942
+
+2026-10-28 17:10:01,781 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-10-28 17:10:04,819 INFO Client connection 1793178604719_172.22.0.1_36956 connect
+
+2026-10-28 17:10:04,864 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=0}, 1793178604719_172.22.0.1_36956
+
+2026-10-28 17:10:04,865 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type ADD_SERVICE 
+
+2026-10-28 17:10:52,460 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=1}, 1793178601717_172.22.0.1_36942
+
+2026-10-28 17:10:52,462 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-10-28 17:10:52,481 INFO Client connection 1793178601717_172.22.0.1_36942 disconnect, remove instances and subscribers
+
+2026-10-28 17:10:54,936 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}, 1793178604719_172.22.0.1_36956
+
+2026-10-28 17:10:54,937 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type DELETE_SERVICE 
+
+2026-10-28 17:10:54,949 INFO Client connection 1793178604719_172.22.0.1_36956 disconnect, remove instances and subscribers
+
+2026-10-28 17:11:04,754 INFO Client connection 1793178664741_172.22.0.1_52974 connect
+
+2026-10-28 17:11:06,235 INFO Client connection 1793178666220_172.22.0.1_52976 connect
+
+2026-10-28 17:11:06,253 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=2}, 1793178666220_172.22.0.1_52976
+
+2026-10-28 17:11:06,254 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-10-28 17:11:07,078 INFO Client connection 1793178664741_172.22.0.1_52974 disconnect, remove instances and subscribers
+
+2026-10-28 17:11:12,881 INFO Client connection 1793178672808_172.22.0.1_54258 connect
+
+2026-10-28 17:11:12,906 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=2}, 1793178672808_172.22.0.1_54258
+
+2026-10-28 17:11:12,906 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type ADD_SERVICE 
+
+2026-10-28 19:04:40,127 INFO [NamingServerHttpClientManager] Start destroying HTTP-Client
+
+2026-10-28 19:04:40,157 INFO [NamingServerHttpClientManager] Completed destruction of HTTP-Client
+
+2026-10-28 19:04:40,204 INFO Client connection 1793178666220_172.22.0.1_52976 disconnect, remove instances and subscribers
+
+2026-10-28 19:04:40,205 INFO Client connection 1793178672808_172.22.0.1_54258 disconnect, remove instances and subscribers
+
+2026-10-28 19:04:40,209 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+

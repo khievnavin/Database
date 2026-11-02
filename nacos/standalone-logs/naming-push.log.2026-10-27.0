@@ -1,0 +1,6 @@
+2026-10-27 23:55:44,488 INFO [PUSH] Task merge for Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}
+
+2026-10-27 23:55:44,860 INFO [PUSH-SUCC] 28ms, all delay time 553ms, SLA 553ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}, originalSize=1, DataSize=1, target=172.21.208.1
+
+2026-10-27 23:55:45,046 INFO [PUSH-SUCC] 16ms, all delay time 557ms for subscriber 172.21.208.1, Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=1}, originalSize=1, DataSize=1
+

@@ -1,0 +1,18 @@
+2026-10-28 17:10:04,982 INFO [PUSH] Task merge for Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}
+
+2026-10-28 17:10:05,442 INFO [PUSH-SUCC] 19ms, all delay time 578ms, SLA 578ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}, originalSize=1, DataSize=1, target=172.21.208.1
+
+2026-10-28 17:10:05,554 INFO [PUSH-SUCC] 32ms, all delay time 572ms for subscriber 172.21.208.1, Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=1}, originalSize=1, DataSize=1
+
+2026-10-28 17:10:53,042 INFO [PUSH-SUCC] 31ms, all delay time 580ms, SLA 581ms, Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=2}, originalSize=0, DataSize=0, target=172.21.208.1
+
+2026-10-28 17:11:05,344 INFO [PUSH-SUCC] 9ms, all delay time 583ms for subscriber 172.21.208.1, Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=2}, originalSize=0, DataSize=0
+
+2026-10-28 17:11:06,875 INFO [PUSH-SUCC] 37ms, all delay time 621ms, SLA 621ms, Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=3}, originalSize=1, DataSize=1, target=172.21.208.1
+
+2026-10-28 17:11:12,957 INFO [PUSH] Task merge for Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=3}
+
+2026-10-28 17:11:13,503 INFO [PUSH-SUCC] 44ms, all delay time 597ms, SLA 597ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=3}, originalSize=1, DataSize=1, target=172.21.208.1
+
+2026-10-28 17:11:13,559 INFO [PUSH-SUCC] 8ms, all delay time 601ms for subscriber 172.21.208.1, Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=3}, originalSize=1, DataSize=1
+

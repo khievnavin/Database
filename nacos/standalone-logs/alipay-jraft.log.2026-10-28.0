@@ -1,0 +1,530 @@
+2026-10-28 00:08:01,486 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/snapshot_9.
+
+2026-10-28 00:08:01,490 INFO Renaming /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/temp to /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/snapshot_9.
+
+2026-10-28 00:08:01,493 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/snapshot_8.
+
+2026-10-28 00:08:01,510 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 9 to 9, cost 1 ms.
+
+2026-10-28 00:13:17,335 INFO Deleting snapshot /home/nacos/data/protocol/raft/plugin_state/snapshot/snapshot_9.
+
+2026-10-28 00:13:17,337 INFO Renaming /home/nacos/data/protocol/raft/plugin_state/snapshot/temp to /home/nacos/data/protocol/raft/plugin_state/snapshot/snapshot_9.
+
+2026-10-28 00:13:17,341 INFO Deleting snapshot /home/nacos/data/protocol/raft/plugin_state/snapshot/snapshot_8.
+
+2026-10-28 00:13:17,351 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 9 to 9, cost 1 ms.
+
+2026-10-28 00:15:07,001 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/snapshot_9.
+
+2026-10-28 00:15:07,003 INFO Renaming /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/temp to /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/snapshot_9.
+
+2026-10-28 00:15:07,007 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/snapshot_8.
+
+2026-10-28 00:15:07,017 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 9 to 9, cost 0 ms.
+
+2026-10-28 00:20:20,487 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_9.
+
+2026-10-28 00:20:20,487 INFO Renaming /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/temp to /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_9.
+
+2026-10-28 00:20:20,495 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_8.
+
+2026-10-28 00:20:20,506 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 9 to 9, cost 0 ms.
+
+2026-10-28 00:21:00,452 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/snapshot_9.
+
+2026-10-28 00:21:00,452 INFO Renaming /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/temp to /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/snapshot_9.
+
+2026-10-28 00:21:00,458 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/snapshot_8.
+
+2026-10-28 00:21:00,467 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 9 to 9, cost 0 ms.
+
+2026-10-28 17:09:40,221 INFO SPI service [com.alipay.sofa.jraft.JRaftServiceFactory - com.alipay.sofa.jraft.core.DefaultJRaftServiceFactory] loading.
+
+2026-10-28 17:09:40,411 INFO SPI service [com.alipay.sofa.jraft.rpc.RaftRpcFactory - com.alibaba.nacos.core.distributed.raft.grpc.NacosGrpcRaftRpcFactory] loading.
+
+2026-10-28 17:09:41,390 INFO SPI service [com.alipay.sofa.jraft.util.JRaftSignalHandler - com.alipay.sofa.jraft.NodeDescribeSignalHandler] loading.
+
+2026-10-28 17:09:41,393 INFO SPI service [com.alipay.sofa.jraft.util.JRaftSignalHandler - com.alipay.sofa.jraft.NodeMetricsSignalHandler] loading.
+
+2026-10-28 17:09:41,394 INFO SPI service [com.alipay.sofa.jraft.util.JRaftSignalHandler - com.alipay.sofa.jraft.ThreadPoolMetricsSignalHandler] loading.
+
+2026-10-28 17:09:41,399 INFO SPI service [com.alipay.sofa.jraft.util.timer.RaftTimerFactory - com.alipay.sofa.jraft.util.timer.DefaultRaftTimerFactory] loading.
+
+2026-10-28 17:09:41,408 INFO The number of active nodes increment to 1.
+
+2026-10-28 17:09:41,860 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 0 to 9, cost 2 ms.
+
+2026-10-28 17:09:41,866 INFO Starts FSMCaller successfully.
+
+2026-10-28 17:09:41,888 INFO Loading snapshot, meta=last_included_index: 9
+last_included_term: 9
+peers: "51ed86cddfef:7848"
+.
+
+2026-10-28 17:09:41,976 INFO Node <naming_persistent_service_v2/51ed86cddfef:7848> onSnapshotLoadDone, last_included_index: 9
+last_included_term: 9
+peers: "51ed86cddfef:7848"
+
+
+2026-10-28 17:09:41,976 INFO Node <naming_persistent_service_v2/51ed86cddfef:7848> target priority value has changed from: 0, to: -1.
+
+2026-10-28 17:09:41,979 INFO Node <naming_persistent_service_v2/51ed86cddfef:7848> init ballot box's lastCommittedIndex=9.
+
+2026-10-28 17:09:41,995 INFO Node <naming_persistent_service_v2/51ed86cddfef:7848> init, term=9, lastLogId=LogId [index=9, term=9], conf=51ed86cddfef:7848, oldConf=.
+
+2026-10-28 17:09:41,999 INFO Node <naming_persistent_service_v2/51ed86cddfef:7848> start vote and grant vote self, term=9.
+
+2026-10-28 17:09:42,029 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_persistent_service_v2/meta-data, term=10, votedFor=51ed86cddfef:7848, cost time=27 ms
+
+2026-10-28 17:09:42,030 INFO Node <naming_persistent_service_v2/51ed86cddfef:7848> become leader of group, term=10, conf=51ed86cddfef:7848, oldConf=.
+
+2026-10-28 17:09:42,036 INFO -Djraft.recyclers.maxCapacityPerThread: 4096.
+
+2026-10-28 17:09:42,043 INFO Start the RaftGroupService successfully.
+
+2026-10-28 17:09:42,067 INFO The number of active nodes increment to 2.
+
+2026-10-28 17:09:42,089 INFO onLeaderStart: term=10.
+
+2026-10-28 17:09:42,171 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 0 to 9, cost 2 ms.
+
+2026-10-28 17:09:42,174 INFO Starts FSMCaller successfully.
+
+2026-10-28 17:09:42,176 INFO Loading snapshot, meta=last_included_index: 9
+last_included_term: 9
+peers: "51ed86cddfef:7848"
+.
+
+2026-10-28 17:09:42,179 INFO Node <naming_persistent_service/51ed86cddfef:7848> onSnapshotLoadDone, last_included_index: 9
+last_included_term: 9
+peers: "51ed86cddfef:7848"
+
+
+2026-10-28 17:09:42,179 INFO Node <naming_persistent_service/51ed86cddfef:7848> target priority value has changed from: 0, to: -1.
+
+2026-10-28 17:09:42,179 INFO Node <naming_persistent_service/51ed86cddfef:7848> init ballot box's lastCommittedIndex=9.
+
+2026-10-28 17:09:42,182 INFO Node <naming_persistent_service/51ed86cddfef:7848> init, term=9, lastLogId=LogId [index=9, term=9], conf=51ed86cddfef:7848, oldConf=.
+
+2026-10-28 17:09:42,184 INFO Node <naming_persistent_service/51ed86cddfef:7848> start vote and grant vote self, term=9.
+
+2026-10-28 17:09:42,197 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_persistent_service/meta-data, term=10, votedFor=51ed86cddfef:7848, cost time=12 ms
+
+2026-10-28 17:09:42,197 INFO Node <naming_persistent_service/51ed86cddfef:7848> become leader of group, term=10, conf=51ed86cddfef:7848, oldConf=.
+
+2026-10-28 17:09:42,198 INFO Start the RaftGroupService successfully.
+
+2026-10-28 17:09:42,204 INFO onLeaderStart: term=10.
+
+2026-10-28 17:09:42,221 INFO The number of active nodes increment to 3.
+
+2026-10-28 17:09:42,330 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 0 to 9, cost 1 ms.
+
+2026-10-28 17:09:42,331 INFO Starts FSMCaller successfully.
+
+2026-10-28 17:09:42,334 INFO Loading snapshot, meta=last_included_index: 9
+last_included_term: 9
+peers: "51ed86cddfef:7848"
+.
+
+2026-10-28 17:09:42,336 INFO Node <naming_instance_metadata/51ed86cddfef:7848> onSnapshotLoadDone, last_included_index: 9
+last_included_term: 9
+peers: "51ed86cddfef:7848"
+
+
+2026-10-28 17:09:42,336 INFO Node <naming_instance_metadata/51ed86cddfef:7848> target priority value has changed from: 0, to: -1.
+
+2026-10-28 17:09:42,336 INFO Node <naming_instance_metadata/51ed86cddfef:7848> init ballot box's lastCommittedIndex=9.
+
+2026-10-28 17:09:42,338 INFO Node <naming_instance_metadata/51ed86cddfef:7848> init, term=9, lastLogId=LogId [index=9, term=9], conf=51ed86cddfef:7848, oldConf=.
+
+2026-10-28 17:09:42,339 INFO Node <naming_instance_metadata/51ed86cddfef:7848> start vote and grant vote self, term=9.
+
+2026-10-28 17:09:42,352 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_instance_metadata/meta-data, term=10, votedFor=51ed86cddfef:7848, cost time=13 ms
+
+2026-10-28 17:09:42,353 INFO Node <naming_instance_metadata/51ed86cddfef:7848> become leader of group, term=10, conf=51ed86cddfef:7848, oldConf=.
+
+2026-10-28 17:09:42,354 INFO Start the RaftGroupService successfully.
+
+2026-10-28 17:09:42,357 INFO The number of active nodes increment to 4.
+
+2026-10-28 17:09:42,359 INFO onLeaderStart: term=10.
+
+2026-10-28 17:09:43,140 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 0 to 9, cost 2 ms.
+
+2026-10-28 17:09:43,141 INFO Starts FSMCaller successfully.
+
+2026-10-28 17:09:43,142 INFO Loading snapshot, meta=last_included_index: 9
+last_included_term: 9
+peers: "51ed86cddfef:7848"
+.
+
+2026-10-28 17:09:43,145 INFO Node <naming_service_metadata/51ed86cddfef:7848> onSnapshotLoadDone, last_included_index: 9
+last_included_term: 9
+peers: "51ed86cddfef:7848"
+
+
+2026-10-28 17:09:43,145 INFO Node <naming_service_metadata/51ed86cddfef:7848> target priority value has changed from: 0, to: -1.
+
+2026-10-28 17:09:43,145 INFO Node <naming_service_metadata/51ed86cddfef:7848> init ballot box's lastCommittedIndex=9.
+
+2026-10-28 17:09:43,146 INFO Node <naming_service_metadata/51ed86cddfef:7848> init, term=9, lastLogId=LogId [index=9, term=9], conf=51ed86cddfef:7848, oldConf=.
+
+2026-10-28 17:09:43,146 INFO Node <naming_service_metadata/51ed86cddfef:7848> start vote and grant vote self, term=9.
+
+2026-10-28 17:09:43,161 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_service_metadata/meta-data, term=10, votedFor=51ed86cddfef:7848, cost time=15 ms
+
+2026-10-28 17:09:43,162 INFO Node <naming_service_metadata/51ed86cddfef:7848> become leader of group, term=10, conf=51ed86cddfef:7848, oldConf=.
+
+2026-10-28 17:09:43,162 INFO Start the RaftGroupService successfully.
+
+2026-10-28 17:09:43,168 INFO onLeaderStart: term=10.
+
+2026-10-28 17:09:44,129 INFO The number of active nodes increment to 5.
+
+2026-10-28 17:09:44,243 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 0 to 9, cost 1 ms.
+
+2026-10-28 17:09:44,244 INFO Starts FSMCaller successfully.
+
+2026-10-28 17:09:44,246 INFO Loading snapshot, meta=last_included_index: 8
+last_included_term: 8
+peers: "51ed86cddfef:7848"
+.
+
+2026-10-28 17:09:44,250 INFO Node <lock_acquire_service_v2/51ed86cddfef:7848> onSnapshotLoadDone, last_included_index: 8
+last_included_term: 8
+peers: "51ed86cddfef:7848"
+
+
+2026-10-28 17:09:44,250 INFO Node <lock_acquire_service_v2/51ed86cddfef:7848> target priority value has changed from: 0, to: -1.
+
+2026-10-28 17:09:44,251 INFO Node <lock_acquire_service_v2/51ed86cddfef:7848> init ballot box's lastCommittedIndex=9.
+
+2026-10-28 17:09:44,253 INFO Node <lock_acquire_service_v2/51ed86cddfef:7848> init, term=9, lastLogId=LogId [index=9, term=9], conf=51ed86cddfef:7848, oldConf=.
+
+2026-10-28 17:09:44,255 INFO Node <lock_acquire_service_v2/51ed86cddfef:7848> start vote and grant vote self, term=9.
+
+2026-10-28 17:09:44,259 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 9 to 9, cost 0 ms.
+
+2026-10-28 17:09:44,271 INFO Save raft meta, path=/home/nacos/data/protocol/raft/lock_acquire_service_v2/meta-data, term=10, votedFor=51ed86cddfef:7848, cost time=12 ms
+
+2026-10-28 17:09:44,271 INFO Node <lock_acquire_service_v2/51ed86cddfef:7848> become leader of group, term=10, conf=51ed86cddfef:7848, oldConf=.
+
+2026-10-28 17:09:44,272 INFO Start the RaftGroupService successfully.
+
+2026-10-28 17:09:44,278 INFO onLeaderStart: term=10.
+
+2026-10-28 17:09:44,436 INFO The number of active nodes increment to 6.
+
+2026-10-28 17:09:44,547 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 0 to 9, cost 2 ms.
+
+2026-10-28 17:09:44,548 INFO Starts FSMCaller successfully.
+
+2026-10-28 17:09:44,550 INFO Loading snapshot, meta=last_included_index: 9
+last_included_term: 9
+peers: "51ed86cddfef:7848"
+.
+
+2026-10-28 17:09:44,558 INFO Node <plugin_state/51ed86cddfef:7848> onSnapshotLoadDone, last_included_index: 9
+last_included_term: 9
+peers: "51ed86cddfef:7848"
+
+
+2026-10-28 17:09:44,558 INFO Node <plugin_state/51ed86cddfef:7848> target priority value has changed from: 0, to: -1.
+
+2026-10-28 17:09:44,558 INFO Node <plugin_state/51ed86cddfef:7848> init ballot box's lastCommittedIndex=9.
+
+2026-10-28 17:09:44,559 INFO Node <plugin_state/51ed86cddfef:7848> init, term=9, lastLogId=LogId [index=9, term=9], conf=51ed86cddfef:7848, oldConf=.
+
+2026-10-28 17:09:44,560 INFO Node <plugin_state/51ed86cddfef:7848> start vote and grant vote self, term=9.
+
+2026-10-28 17:09:44,573 INFO Save raft meta, path=/home/nacos/data/protocol/raft/plugin_state/meta-data, term=10, votedFor=51ed86cddfef:7848, cost time=13 ms
+
+2026-10-28 17:09:44,574 INFO Node <plugin_state/51ed86cddfef:7848> become leader of group, term=10, conf=51ed86cddfef:7848, oldConf=.
+
+2026-10-28 17:09:44,575 INFO Start the RaftGroupService successfully.
+
+2026-10-28 17:09:44,583 INFO onLeaderStart: term=10.
+
+2026-10-28 17:25:46,018 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/snapshot_10.
+
+2026-10-28 17:25:46,020 INFO Renaming /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/temp to /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/snapshot_10.
+
+2026-10-28 17:25:46,026 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_service_metadata/snapshot/snapshot_9.
+
+2026-10-28 17:25:46,042 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 9 to 10, cost 1 ms.
+
+2026-10-28 17:32:18,169 INFO Deleting snapshot /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/snapshot_10.
+
+2026-10-28 17:32:18,170 INFO Renaming /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/temp to /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/snapshot_10.
+
+2026-10-28 17:32:18,175 INFO Deleting snapshot /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/snapshot_8.
+
+2026-10-28 17:32:18,185 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 9 to 9, cost 0 ms.
+
+2026-10-28 17:34:22,949 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/snapshot_10.
+
+2026-10-28 17:34:22,950 INFO Renaming /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/temp to /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/snapshot_10.
+
+2026-10-28 17:34:22,956 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_instance_metadata/snapshot/snapshot_9.
+
+2026-10-28 17:34:22,968 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 9 to 10, cost 1 ms.
+
+2026-10-28 17:35:40,482 INFO Deleting snapshot /home/nacos/data/protocol/raft/plugin_state/snapshot/snapshot_10.
+
+2026-10-28 17:35:40,482 INFO Renaming /home/nacos/data/protocol/raft/plugin_state/snapshot/temp to /home/nacos/data/protocol/raft/plugin_state/snapshot/snapshot_10.
+
+2026-10-28 17:35:40,492 INFO Deleting snapshot /home/nacos/data/protocol/raft/plugin_state/snapshot/snapshot_9.
+
+2026-10-28 17:35:40,504 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 9 to 10, cost 1 ms.
+
+2026-10-28 17:37:43,678 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/snapshot_10.
+
+2026-10-28 17:37:43,678 INFO Renaming /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/temp to /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/snapshot_10.
+
+2026-10-28 17:37:43,683 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service/snapshot/snapshot_9.
+
+2026-10-28 17:37:43,693 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 9 to 10, cost 0 ms.
+
+2026-10-28 17:38:30,978 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_10.
+
+2026-10-28 17:38:30,978 INFO Renaming /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/temp to /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_10.
+
+2026-10-28 17:38:30,983 INFO Deleting snapshot /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_9.
+
+2026-10-28 17:38:30,991 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 9 to 10, cost 0 ms.
+
+2026-10-28 17:55:48,047 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 10 to 11, cost 0 ms.
+
+2026-10-28 18:02:20,419 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 9 to 11, cost 1 ms.
+
+2026-10-28 18:04:25,187 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 10 to 11, cost 1 ms.
+
+2026-10-28 18:05:42,663 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 10 to 11, cost 1 ms.
+
+2026-10-28 18:07:45,907 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 10 to 11, cost 0 ms.
+
+2026-10-28 18:08:33,225 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 10 to 11, cost 0 ms.
+
+2026-10-28 18:25:50,478 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 11 to 11, cost 0 ms.
+
+2026-10-28 18:32:22,909 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 11 to 11, cost 0 ms.
+
+2026-10-28 18:34:27,759 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 11 to 11, cost 0 ms.
+
+2026-10-28 18:35:45,315 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/plugin_state/log from log index 11 to 11, cost 0 ms.
+
+2026-10-28 18:37:48,519 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service/log from log index 11 to 11, cost 0 ms.
+
+2026-10-28 18:38:35,849 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log from log index 11 to 11, cost 0 ms.
+
+2026-10-28 18:55:53,437 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_service_metadata/log from log index 11 to 11, cost 0 ms.
+
+2026-10-28 19:02:25,815 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log from log index 11 to 11, cost 0 ms.
+
+2026-10-28 19:04:30,584 INFO Truncated prefix logs in data path: /home/nacos/data/protocol/raft/naming_instance_metadata/log from log index 11 to 11, cost 0 ms.
+
+2026-10-28 19:04:40,367 INFO Node <lock_acquire_service_v2/51ed86cddfef:7848> shutdown, currTerm=10 state=STATE_LEADER.
+
+2026-10-28 19:04:40,371 INFO Fail to find the next candidate, group lock_acquire_service_v2.
+
+2026-10-28 19:04:40,371 INFO onLeaderStop: status=Status[ESHUTDOWN<1007>: Raft node is going to quit.].
+
+2026-10-28 19:04:40,384 INFO Save raft meta, path=/home/nacos/data/protocol/raft/lock_acquire_service_v2/meta-data, term=10, votedFor=51ed86cddfef:7848, cost time=10 ms
+
+2026-10-28 19:04:40,384 INFO Shutting down FSMCaller...
+
+2026-10-28 19:04:40,385 INFO ThreadPool is terminated: JRaft-RPC-Processor, com.alipay.sofa.jraft.util.MetricThreadPoolExecutor@c2fc5ad[Shutting down, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0].
+
+2026-10-28 19:04:40,386 INFO onShutdown.
+
+2026-10-28 19:04:40,387 INFO ThreadPool is terminated: JRaft-Node-ScheduleThreadPool, com.alipay.sofa.jraft.util.MetricScheduledThreadPoolExecutor@25809b58[Shutting down, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0].
+
+2026-10-28 19:04:40,387 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=5000, name='JRaft-ElectionTimer-<lock_acquire_service_v2/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,387 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=5000, name='JRaft-VoteTimer-<lock_acquire_service_v2/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,387 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=2500, name='JRaft-StepDownTimer-<lock_acquire_service_v2/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,387 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=1800000, name='JRaft-SnapshotTimer-<lock_acquire_service_v2/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,388 INFO The number of active nodes decrement to 5.
+
+2026-10-28 19:04:40,389 INFO Node <lock_acquire_service_v2/51ed86cddfef:7848> shutdown, currTerm=10 state=STATE_SHUTTING.
+
+2026-10-28 19:04:40,390 INFO Stop the RaftGroupService successfully.
+
+2026-10-28 19:04:40,390 INFO Node <plugin_state/51ed86cddfef:7848> shutdown, currTerm=10 state=STATE_LEADER.
+
+2026-10-28 19:04:40,390 INFO Fail to find the next candidate, group plugin_state.
+
+2026-10-28 19:04:40,392 INFO onLeaderStop: status=Status[ESHUTDOWN<1007>: Raft node is going to quit.].
+
+2026-10-28 19:04:40,398 INFO Save raft meta, path=/home/nacos/data/protocol/raft/plugin_state/meta-data, term=10, votedFor=51ed86cddfef:7848, cost time=7 ms
+
+2026-10-28 19:04:40,398 INFO Shutting down FSMCaller...
+
+2026-10-28 19:04:40,398 INFO ThreadPool is terminated: JRaft-RPC-Processor, com.alipay.sofa.jraft.util.MetricThreadPoolExecutor@5f487126[Shutting down, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0].
+
+2026-10-28 19:04:40,398 INFO ThreadPool is terminated: JRaft-Node-ScheduleThreadPool, com.alipay.sofa.jraft.util.MetricScheduledThreadPoolExecutor@7eb37bcc[Shutting down, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0].
+
+2026-10-28 19:04:40,398 INFO onShutdown.
+
+2026-10-28 19:04:40,398 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=5000, name='JRaft-ElectionTimer-<plugin_state/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,398 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=5000, name='JRaft-VoteTimer-<plugin_state/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,398 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=2500, name='JRaft-StepDownTimer-<plugin_state/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,398 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=1800000, name='JRaft-SnapshotTimer-<plugin_state/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,398 INFO Node <plugin_state/51ed86cddfef:7848> shutdown, currTerm=10 state=STATE_SHUTTING.
+
+2026-10-28 19:04:40,399 INFO Stop the RaftGroupService successfully.
+
+2026-10-28 19:04:40,399 INFO Node <naming_service_metadata/51ed86cddfef:7848> shutdown, currTerm=10 state=STATE_LEADER.
+
+2026-10-28 19:04:40,399 INFO Fail to find the next candidate, group naming_service_metadata.
+
+2026-10-28 19:04:40,399 INFO The number of active nodes decrement to 4.
+
+2026-10-28 19:04:40,400 INFO onLeaderStop: status=Status[ESHUTDOWN<1007>: Raft node is going to quit.].
+
+2026-10-28 19:04:40,410 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_service_metadata/meta-data, term=10, votedFor=51ed86cddfef:7848, cost time=9 ms
+
+2026-10-28 19:04:40,410 INFO Shutting down FSMCaller...
+
+2026-10-28 19:04:40,410 INFO onShutdown.
+
+2026-10-28 19:04:40,410 INFO ThreadPool is terminated: JRaft-RPC-Processor, com.alipay.sofa.jraft.util.MetricThreadPoolExecutor@916e1e7[Shutting down, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0].
+
+2026-10-28 19:04:40,410 INFO ThreadPool is terminated: JRaft-Node-ScheduleThreadPool, com.alipay.sofa.jraft.util.MetricScheduledThreadPoolExecutor@15cb70a2[Shutting down, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0].
+
+2026-10-28 19:04:40,410 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=5000, name='JRaft-ElectionTimer-<naming_service_metadata/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,410 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=5000, name='JRaft-VoteTimer-<naming_service_metadata/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,410 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=2500, name='JRaft-StepDownTimer-<naming_service_metadata/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,410 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=1800000, name='JRaft-SnapshotTimer-<naming_service_metadata/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,410 INFO Node <naming_service_metadata/51ed86cddfef:7848> shutdown, currTerm=10 state=STATE_SHUTTING.
+
+2026-10-28 19:04:40,410 INFO Stop the RaftGroupService successfully.
+
+2026-10-28 19:04:40,410 INFO Node <naming_persistent_service/51ed86cddfef:7848> shutdown, currTerm=10 state=STATE_LEADER.
+
+2026-10-28 19:04:40,411 INFO Fail to find the next candidate, group naming_persistent_service.
+
+2026-10-28 19:04:40,411 INFO The number of active nodes decrement to 3.
+
+2026-10-28 19:04:40,412 INFO onLeaderStop: status=Status[ESHUTDOWN<1007>: Raft node is going to quit.].
+
+2026-10-28 19:04:40,416 INFO DB destroyed, the db path is: /home/nacos/data/protocol/raft/lock_acquire_service_v2/log.
+
+2026-10-28 19:04:40,416 INFO DB destroyed, the db path is: /home/nacos/data/protocol/raft/plugin_state/log.
+
+2026-10-28 19:04:40,418 INFO DB destroyed, the db path is: /home/nacos/data/protocol/raft/naming_service_metadata/log.
+
+2026-10-28 19:04:40,419 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_persistent_service/meta-data, term=10, votedFor=51ed86cddfef:7848, cost time=8 ms
+
+2026-10-28 19:04:40,419 INFO Shutting down FSMCaller...
+
+2026-10-28 19:04:40,419 INFO ThreadPool is terminated: JRaft-RPC-Processor, com.alipay.sofa.jraft.util.MetricThreadPoolExecutor@e4ddbe6[Shutting down, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0].
+
+2026-10-28 19:04:40,419 INFO ThreadPool is terminated: JRaft-Node-ScheduleThreadPool, com.alipay.sofa.jraft.util.MetricScheduledThreadPoolExecutor@306a1a11[Shutting down, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0].
+
+2026-10-28 19:04:40,419 INFO onShutdown.
+
+2026-10-28 19:04:40,419 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=5000, name='JRaft-ElectionTimer-<naming_persistent_service/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,419 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=5000, name='JRaft-VoteTimer-<naming_persistent_service/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,419 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=2500, name='JRaft-StepDownTimer-<naming_persistent_service/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,419 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=1800000, name='JRaft-SnapshotTimer-<naming_persistent_service/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,419 INFO Node <naming_persistent_service/51ed86cddfef:7848> shutdown, currTerm=10 state=STATE_SHUTTING.
+
+2026-10-28 19:04:40,420 INFO Stop the RaftGroupService successfully.
+
+2026-10-28 19:04:40,420 INFO Node <naming_instance_metadata/51ed86cddfef:7848> shutdown, currTerm=10 state=STATE_LEADER.
+
+2026-10-28 19:04:40,420 INFO Fail to find the next candidate, group naming_instance_metadata.
+
+2026-10-28 19:04:40,420 INFO The number of active nodes decrement to 2.
+
+2026-10-28 19:04:40,420 INFO onLeaderStop: status=Status[ESHUTDOWN<1007>: Raft node is going to quit.].
+
+2026-10-28 19:04:40,428 INFO DB destroyed, the db path is: /home/nacos/data/protocol/raft/naming_persistent_service/log.
+
+2026-10-28 19:04:40,428 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_instance_metadata/meta-data, term=10, votedFor=51ed86cddfef:7848, cost time=8 ms
+
+2026-10-28 19:04:40,428 INFO Shutting down FSMCaller...
+
+2026-10-28 19:04:40,428 INFO ThreadPool is terminated: JRaft-RPC-Processor, com.alipay.sofa.jraft.util.MetricThreadPoolExecutor@16673cbb[Shutting down, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0].
+
+2026-10-28 19:04:40,428 INFO ThreadPool is terminated: JRaft-Node-ScheduleThreadPool, com.alipay.sofa.jraft.util.MetricScheduledThreadPoolExecutor@7695477a[Shutting down, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0].
+
+2026-10-28 19:04:40,428 INFO onShutdown.
+
+2026-10-28 19:04:40,428 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=5000, name='JRaft-ElectionTimer-<naming_instance_metadata/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,428 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=5000, name='JRaft-VoteTimer-<naming_instance_metadata/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,428 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=2500, name='JRaft-StepDownTimer-<naming_instance_metadata/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,428 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=1800000, name='JRaft-SnapshotTimer-<naming_instance_metadata/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,428 INFO Node <naming_instance_metadata/51ed86cddfef:7848> shutdown, currTerm=10 state=STATE_SHUTTING.
+
+2026-10-28 19:04:40,429 INFO Stop the RaftGroupService successfully.
+
+2026-10-28 19:04:40,429 INFO Node <naming_persistent_service_v2/51ed86cddfef:7848> shutdown, currTerm=10 state=STATE_LEADER.
+
+2026-10-28 19:04:40,429 INFO Fail to find the next candidate, group naming_persistent_service_v2.
+
+2026-10-28 19:04:40,429 INFO The number of active nodes decrement to 1.
+
+2026-10-28 19:04:40,429 INFO onLeaderStop: status=Status[ESHUTDOWN<1007>: Raft node is going to quit.].
+
+2026-10-28 19:04:40,434 INFO DB destroyed, the db path is: /home/nacos/data/protocol/raft/naming_instance_metadata/log.
+
+2026-10-28 19:04:40,437 INFO Save raft meta, path=/home/nacos/data/protocol/raft/naming_persistent_service_v2/meta-data, term=10, votedFor=51ed86cddfef:7848, cost time=7 ms
+
+2026-10-28 19:04:40,437 INFO Shutting down FSMCaller...
+
+2026-10-28 19:04:40,437 INFO onShutdown.
+
+2026-10-28 19:04:40,438 INFO ThreadPool is terminated: JRaft-RPC-Processor, com.alipay.sofa.jraft.util.MetricThreadPoolExecutor@399cddfe[Shutting down, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0].
+
+2026-10-28 19:04:40,438 INFO ThreadPool is terminated: JRaft-Node-ScheduleThreadPool, com.alipay.sofa.jraft.util.MetricScheduledThreadPoolExecutor@1631ac92[Shutting down, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0].
+
+2026-10-28 19:04:40,439 INFO The number of active nodes decrement to 0.
+
+2026-10-28 19:04:40,447 INFO ThreadPool is terminated: JRaft-Global-ElectionTimer, com.alipay.sofa.jraft.util.MetricScheduledThreadPoolExecutor@370fbf26[Shutting down, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 6].
+
+2026-10-28 19:04:40,447 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=5000, name='JRaft-ElectionTimer-<naming_persistent_service_v2/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,452 INFO ThreadPool is terminated: JRaft-Global-VoteTimer, com.alipay.sofa.jraft.util.MetricScheduledThreadPoolExecutor@706f6211[Shutting down, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 6].
+
+2026-10-28 19:04:40,453 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=5000, name='JRaft-VoteTimer-<naming_persistent_service_v2/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,462 INFO ThreadPool is terminated: JRaft-Global-StepDownTimer, com.alipay.sofa.jraft.util.MetricScheduledThreadPoolExecutor@4f77ec35[Shutting down, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 16527].
+
+2026-10-28 19:04:40,462 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=2500, name='JRaft-StepDownTimer-<naming_persistent_service_v2/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,480 INFO ThreadPool is terminated: JRaft-Global-SnapshotTimer, com.alipay.sofa.jraft.util.MetricScheduledThreadPoolExecutor@252d5b2b[Shutting down, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 21].
+
+2026-10-28 19:04:40,481 INFO Destroy timer: RepeatedTimer{timeout=null, stopped=true, running=false, destroyed=true, invoking=false, timeoutMs=1800000, name='JRaft-SnapshotTimer-<naming_persistent_service_v2/51ed86cddfef:7848>'}.
+
+2026-10-28 19:04:40,481 INFO Node <naming_persistent_service_v2/51ed86cddfef:7848> shutdown, currTerm=10 state=STATE_SHUTTING.
+
+2026-10-28 19:04:40,482 INFO Stop the RaftGroupService successfully.
+
+2026-10-28 19:04:40,490 INFO DB destroyed, the db path is: /home/nacos/data/protocol/raft/naming_persistent_service_v2/log.
+
+2026-10-28 19:04:40,509 INFO Connection disconnected: /172.22.0.2:59342
+
+2026-10-28 19:04:40,522 INFO ThreadPool is terminated: JRaft-RPC-Processor, com.alipay.sofa.jraft.util.MetricThreadPoolExecutor@9545d22[Shutting down, pool size = 3, active threads = 0, queued tasks = 0, completed tasks = 11166].
+
