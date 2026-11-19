@@ -1,8 +1,0 @@
-2026-11-01 19:35:05,555 INFO Current addressing mode selection : StandaloneMemberLookup
-
-2026-11-01 19:35:05,568 INFO [ClusterRpcClientProxy] success to refresh cluster rpc client on start up,members =[] 
-
-2026-11-01 19:35:12,525 INFO All Nacos server upgrade to upper 3.x, enabled inner api auth identity check
-
-2026-11-01 19:35:15,350 INFO This node is ready to provide external services
-

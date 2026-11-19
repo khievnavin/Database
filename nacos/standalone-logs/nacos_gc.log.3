@@ -1,266 +1,261 @@
-[2026-10-18T19:22:33.073+0800][gc] Using G1
-[2026-10-18T19:22:33.080+0800][gc,init] Version: 17.0.20+8-1-26.04-Ubuntu (release)
-[2026-10-18T19:22:33.080+0800][gc,init] CPUs: 22 total, 22 available
-[2026-10-18T19:22:33.080+0800][gc,init] Memory: 15740M
-[2026-10-18T19:22:33.080+0800][gc,init] Large Page Support: Disabled
-[2026-10-18T19:22:33.080+0800][gc,init] NUMA Support: Disabled
-[2026-10-18T19:22:33.080+0800][gc,init] Compressed Oops: Enabled (32-bit)
-[2026-10-18T19:22:33.080+0800][gc,init] Heap Region Size: 1M
-[2026-10-18T19:22:33.080+0800][gc,init] Heap Min Capacity: 1G
-[2026-10-18T19:22:33.080+0800][gc,init] Heap Initial Capacity: 1G
-[2026-10-18T19:22:33.080+0800][gc,init] Heap Max Capacity: 1G
-[2026-10-18T19:22:33.080+0800][gc,init] Pre-touch: Disabled
-[2026-10-18T19:22:33.080+0800][gc,init] Parallel Workers: 16
-[2026-10-18T19:22:33.080+0800][gc,init] Concurrent Workers: 4
-[2026-10-18T19:22:33.080+0800][gc,init] Concurrent Refinement Workers: 16
-[2026-10-18T19:22:33.080+0800][gc,init] Periodic GC: Disabled
-[2026-10-18T19:22:33.089+0800][gc,metaspace] CDS archive(s) mapped at: [0x000076237f000000-0x000076237fbca000-0x000076237fbca000), size 12361728, SharedBaseAddress: 0x000076237f000000, ArchiveRelocationMode: 1.
-[2026-10-18T19:22:33.089+0800][gc,metaspace] Compressed class space mapped at: 0x0000762380000000-0x00007623c0000000, reserved size: 1073741824
-[2026-10-18T19:22:33.089+0800][gc,metaspace] Narrow klass base: 0x000076237f000000, Narrow klass shift: 0, Narrow klass range: 0x100000000
-[2026-10-18T19:22:35.179+0800][gc,start    ] GC(0) Pause Young (Concurrent Start) (Metadata GC Threshold)
-[2026-10-18T19:22:35.181+0800][gc,task     ] GC(0) Using 16 workers of 16 for evacuation
-[2026-10-18T19:22:35.189+0800][gc,phases   ] GC(0)   Pre Evacuate Collection Set: 0.23ms
-[2026-10-18T19:22:35.189+0800][gc,phases   ] GC(0)   Merge Heap Roots: 0.32ms
-[2026-10-18T19:22:35.189+0800][gc,phases   ] GC(0)   Evacuate Collection Set: 4.74ms
-[2026-10-18T19:22:35.189+0800][gc,phases   ] GC(0)   Post Evacuate Collection Set: 1.99ms
-[2026-10-18T19:22:35.189+0800][gc,phases   ] GC(0)   Other: 2.61ms
-[2026-10-18T19:22:35.189+0800][gc,heap     ] GC(0) Eden regions: 333->0(499)
-[2026-10-18T19:22:35.189+0800][gc,heap     ] GC(0) Survivor regions: 0->13(64)
-[2026-10-18T19:22:35.189+0800][gc,heap     ] GC(0) Old regions: 0->0
-[2026-10-18T19:22:35.189+0800][gc,heap     ] GC(0) Archive regions: 2->2
-[2026-10-18T19:22:35.189+0800][gc,heap     ] GC(0) Humongous regions: 1->0
-[2026-10-18T19:22:35.189+0800][gc,metaspace] GC(0) Metaspace: 21162K(21504K)->21162K(21504K) NonClass: 18637K(18816K)->18637K(18816K) Class: 2525K(2688K)->2525K(2688K)
-[2026-10-18T19:22:35.189+0800][gc          ] GC(0) Pause Young (Concurrent Start) (Metadata GC Threshold) 334M->13M(1024M) 9.982ms
-[2026-10-18T19:22:35.189+0800][gc,cpu      ] GC(0) User=0.06s Sys=0.02s Real=0.01s
-[2026-10-18T19:22:35.189+0800][gc          ] GC(1) Concurrent Mark Cycle
-[2026-10-18T19:22:35.189+0800][gc,marking  ] GC(1) Concurrent Clear Claimed Marks
-[2026-10-18T19:22:35.189+0800][gc,marking  ] GC(1) Concurrent Clear Claimed Marks 0.111ms
-[2026-10-18T19:22:35.189+0800][gc,marking  ] GC(1) Concurrent Scan Root Regions
-[2026-10-18T19:22:35.193+0800][gc,marking  ] GC(1) Concurrent Scan Root Regions 3.117ms
-[2026-10-18T19:22:35.193+0800][gc,marking  ] GC(1) Concurrent Mark
-[2026-10-18T19:22:35.193+0800][gc,marking  ] GC(1) Concurrent Mark From Roots
-[2026-10-18T19:22:35.193+0800][gc,task     ] GC(1) Using 4 workers of 4 for marking
-[2026-10-18T19:22:35.194+0800][gc,marking  ] GC(1) Concurrent Mark From Roots 1.175ms
-[2026-10-18T19:22:35.194+0800][gc,marking  ] GC(1) Concurrent Preclean
-[2026-10-18T19:22:35.194+0800][gc,marking  ] GC(1) Concurrent Preclean 0.065ms
-[2026-10-18T19:22:35.194+0800][gc,start    ] GC(1) Pause Remark
-[2026-10-18T19:22:35.198+0800][gc          ] GC(1) Pause Remark 14M->14M(1024M) 3.439ms
-[2026-10-18T19:22:35.198+0800][gc,cpu      ] GC(1) User=0.03s Sys=0.01s Real=0.01s
-[2026-10-18T19:22:35.198+0800][gc,marking  ] GC(1) Concurrent Mark 5.269ms
-[2026-10-18T19:22:35.198+0800][gc,marking  ] GC(1) Concurrent Rebuild Remembered Sets
-[2026-10-18T19:22:35.198+0800][gc,marking  ] GC(1) Concurrent Rebuild Remembered Sets 0.011ms
-[2026-10-18T19:22:35.198+0800][gc,start    ] GC(1) Pause Cleanup
-[2026-10-18T19:22:35.198+0800][gc          ] GC(1) Pause Cleanup 14M->14M(1024M) 0.008ms
-[2026-10-18T19:22:35.198+0800][gc,cpu      ] GC(1) User=0.00s Sys=0.00s Real=0.00s
-[2026-10-18T19:22:35.198+0800][gc,marking  ] GC(1) Concurrent Cleanup for Next Mark
-[2026-10-18T19:22:35.203+0800][gc,marking  ] GC(1) Concurrent Cleanup for Next Mark 4.652ms
-[2026-10-18T19:22:35.203+0800][gc          ] GC(1) Concurrent Mark Cycle 13.618ms
-[2026-10-18T19:22:36.955+0800][gc,start    ] GC(2) Pause Young (Normal) (G1 Evacuation Pause)
-[2026-10-18T19:22:36.956+0800][gc,task     ] GC(2) Using 16 workers of 16 for evacuation
-[2026-10-18T19:22:36.976+0800][gc,phases   ] GC(2)   Pre Evacuate Collection Set: 0.52ms
-[2026-10-18T19:22:36.976+0800][gc,phases   ] GC(2)   Merge Heap Roots: 0.36ms
-[2026-10-18T19:22:36.976+0800][gc,phases   ] GC(2)   Evacuate Collection Set: 16.70ms
-[2026-10-18T19:22:36.976+0800][gc,phases   ] GC(2)   Post Evacuate Collection Set: 3.04ms
-[2026-10-18T19:22:36.976+0800][gc,phases   ] GC(2)   Other: 0.28ms
-[2026-10-18T19:22:36.976+0800][gc,heap     ] GC(2) Eden regions: 499->0(476)
-[2026-10-18T19:22:36.976+0800][gc,heap     ] GC(2) Survivor regions: 13->36(64)
-[2026-10-18T19:22:36.976+0800][gc,heap     ] GC(2) Old regions: 0->0
-[2026-10-18T19:22:36.976+0800][gc,heap     ] GC(2) Archive regions: 2->2
-[2026-10-18T19:22:36.976+0800][gc,heap     ] GC(2) Humongous regions: 0->0
-[2026-10-18T19:22:36.976+0800][gc,metaspace] GC(2) Metaspace: 30537K(31040K)->30537K(31040K) NonClass: 26863K(27136K)->26863K(27136K) Class: 3673K(3904K)->3673K(3904K)
-[2026-10-18T19:22:36.976+0800][gc          ] GC(2) Pause Young (Normal) (G1 Evacuation Pause) 512M->36M(1024M) 21.009ms
-[2026-10-18T19:22:36.976+0800][gc,cpu      ] GC(2) User=0.13s Sys=0.06s Real=0.02s
-[2026-10-18T19:22:38.071+0800][gc,start    ] GC(3) Pause Young (Concurrent Start) (Metadata GC Threshold)
-[2026-10-18T19:22:38.071+0800][gc,task     ] GC(3) Using 16 workers of 16 for evacuation
-[2026-10-18T19:22:38.087+0800][gc,phases   ] GC(3)   Pre Evacuate Collection Set: 0.51ms
-[2026-10-18T19:22:38.087+0800][gc,phases   ] GC(3)   Merge Heap Roots: 0.46ms
-[2026-10-18T19:22:38.087+0800][gc,phases   ] GC(3)   Evacuate Collection Set: 12.37ms
-[2026-10-18T19:22:38.087+0800][gc,phases   ] GC(3)   Post Evacuate Collection Set: 2.06ms
-[2026-10-18T19:22:38.087+0800][gc,phases   ] GC(3)   Other: 0.32ms
-[2026-10-18T19:22:38.087+0800][gc,heap     ] GC(3) Eden regions: 143->0(485)
-[2026-10-18T19:22:38.087+0800][gc,heap     ] GC(3) Survivor regions: 36->27(64)
-[2026-10-18T19:22:38.087+0800][gc,heap     ] GC(3) Old regions: 0->12
-[2026-10-18T19:22:38.087+0800][gc,heap     ] GC(3) Archive regions: 2->2
-[2026-10-18T19:22:38.087+0800][gc,heap     ] GC(3) Humongous regions: 0->0
-[2026-10-18T19:22:38.087+0800][gc,metaspace] GC(3) Metaspace: 35685K(36096K)->35685K(36096K) NonClass: 31381K(31552K)->31381K(31552K) Class: 4304K(4544K)->4304K(4544K)
-[2026-10-18T19:22:38.087+0800][gc          ] GC(3) Pause Young (Concurrent Start) (Metadata GC Threshold) 179M->39M(1024M) 15.750ms
-[2026-10-18T19:22:38.087+0800][gc,cpu      ] GC(3) User=0.12s Sys=0.07s Real=0.02s
-[2026-10-18T19:22:38.087+0800][gc          ] GC(4) Concurrent Mark Cycle
-[2026-10-18T19:22:38.087+0800][gc,marking  ] GC(4) Concurrent Clear Claimed Marks
-[2026-10-18T19:22:38.087+0800][gc,marking  ] GC(4) Concurrent Clear Claimed Marks 0.061ms
-[2026-10-18T19:22:38.087+0800][gc,marking  ] GC(4) Concurrent Scan Root Regions
-[2026-10-18T19:22:38.092+0800][gc,marking  ] GC(4) Concurrent Scan Root Regions 4.694ms
-[2026-10-18T19:22:38.092+0800][gc,marking  ] GC(4) Concurrent Mark
-[2026-10-18T19:22:38.092+0800][gc,marking  ] GC(4) Concurrent Mark From Roots
-[2026-10-18T19:22:38.092+0800][gc,task     ] GC(4) Using 4 workers of 4 for marking
-[2026-10-18T19:22:38.093+0800][gc,marking  ] GC(4) Concurrent Mark From Roots 1.318ms
-[2026-10-18T19:22:38.093+0800][gc,marking  ] GC(4) Concurrent Preclean
-[2026-10-18T19:22:38.093+0800][gc,marking  ] GC(4) Concurrent Preclean 0.078ms
-[2026-10-18T19:22:38.093+0800][gc,start    ] GC(4) Pause Remark
-[2026-10-18T19:22:38.096+0800][gc          ] GC(4) Pause Remark 40M->40M(1024M) 2.761ms
-[2026-10-18T19:22:38.096+0800][gc,cpu      ] GC(4) User=0.02s Sys=0.00s Real=0.01s
-[2026-10-18T19:22:38.096+0800][gc,marking  ] GC(4) Concurrent Mark 4.691ms
-[2026-10-18T19:22:38.096+0800][gc,marking  ] GC(4) Concurrent Rebuild Remembered Sets
-[2026-10-18T19:22:38.099+0800][gc,marking  ] GC(4) Concurrent Rebuild Remembered Sets 2.286ms
-[2026-10-18T19:22:38.099+0800][gc,start    ] GC(4) Pause Cleanup
-[2026-10-18T19:22:38.099+0800][gc          ] GC(4) Pause Cleanup 40M->40M(1024M) 0.335ms
-[2026-10-18T19:22:38.099+0800][gc,cpu      ] GC(4) User=0.00s Sys=0.00s Real=0.00s
-[2026-10-18T19:22:38.099+0800][gc,marking  ] GC(4) Concurrent Cleanup for Next Mark
-[2026-10-18T19:22:38.105+0800][gc,marking  ] GC(4) Concurrent Cleanup for Next Mark 5.502ms
-[2026-10-18T19:22:38.105+0800][gc          ] GC(4) Concurrent Mark Cycle 18.055ms
-[2026-10-18T19:22:41.277+0800][gc,start    ] GC(5) Pause Young (Normal) (G1 Evacuation Pause)
-[2026-10-18T19:22:41.277+0800][gc,task     ] GC(5) Using 16 workers of 16 for evacuation
-[2026-10-18T19:22:41.289+0800][gc,phases   ] GC(5)   Pre Evacuate Collection Set: 0.28ms
-[2026-10-18T19:22:41.289+0800][gc,phases   ] GC(5)   Merge Heap Roots: 0.18ms
-[2026-10-18T19:22:41.289+0800][gc,phases   ] GC(5)   Evacuate Collection Set: 9.23ms
-[2026-10-18T19:22:41.289+0800][gc,phases   ] GC(5)   Post Evacuate Collection Set: 2.45ms
-[2026-10-18T19:22:41.289+0800][gc,phases   ] GC(5)   Other: 0.18ms
-[2026-10-18T19:22:41.289+0800][gc,heap     ] GC(5) Eden regions: 485->0(448)
-[2026-10-18T19:22:41.289+0800][gc,heap     ] GC(5) Survivor regions: 27->64(64)
-[2026-10-18T19:22:41.289+0800][gc,heap     ] GC(5) Old regions: 12->18
-[2026-10-18T19:22:41.289+0800][gc,heap     ] GC(5) Archive regions: 2->2
-[2026-10-18T19:22:41.289+0800][gc,heap     ] GC(5) Humongous regions: 0->0
-[2026-10-18T19:22:41.289+0800][gc,metaspace] GC(5) Metaspace: 58103K(58688K)->58103K(58688K) NonClass: 51076K(51392K)->51076K(51392K) Class: 7026K(7296K)->7026K(7296K)
-[2026-10-18T19:22:41.289+0800][gc          ] GC(5) Pause Young (Normal) (G1 Evacuation Pause) 524M->82M(1024M) 12.471ms
-[2026-10-18T19:22:41.289+0800][gc,cpu      ] GC(5) User=0.10s Sys=0.07s Real=0.01s
-[2026-10-18T19:22:42.905+0800][gc,start    ] GC(6) Pause Young (Concurrent Start) (Metadata GC Threshold)
-[2026-10-18T19:22:42.905+0800][gc,task     ] GC(6) Using 16 workers of 16 for evacuation
-[2026-10-18T19:22:42.921+0800][gc,phases   ] GC(6)   Pre Evacuate Collection Set: 0.43ms
-[2026-10-18T19:22:42.921+0800][gc,phases   ] GC(6)   Merge Heap Roots: 0.18ms
-[2026-10-18T19:22:42.921+0800][gc,phases   ] GC(6)   Evacuate Collection Set: 13.26ms
-[2026-10-18T19:22:42.921+0800][gc,phases   ] GC(6)   Post Evacuate Collection Set: 1.95ms
-[2026-10-18T19:22:42.921+0800][gc,phases   ] GC(6)   Other: 0.22ms
-[2026-10-18T19:22:42.921+0800][gc,heap     ] GC(6) Eden regions: 284->0(499)
-[2026-10-18T19:22:42.921+0800][gc,heap     ] GC(6) Survivor regions: 64->13(64)
-[2026-10-18T19:22:42.921+0800][gc,heap     ] GC(6) Old regions: 18->74
-[2026-10-18T19:22:42.921+0800][gc,heap     ] GC(6) Archive regions: 2->2
-[2026-10-18T19:22:42.921+0800][gc,heap     ] GC(6) Humongous regions: 18->0
-[2026-10-18T19:22:42.921+0800][gc,metaspace] GC(6) Metaspace: 59783K(60288K)->59783K(60288K) NonClass: 52546K(52800K)->52546K(52800K) Class: 7237K(7488K)->7237K(7488K)
-[2026-10-18T19:22:42.921+0800][gc          ] GC(6) Pause Young (Concurrent Start) (Metadata GC Threshold) 383M->87M(1024M) 16.073ms
-[2026-10-18T19:22:42.922+0800][gc,cpu      ] GC(6) User=0.13s Sys=0.11s Real=0.01s
-[2026-10-18T19:22:42.922+0800][gc          ] GC(7) Concurrent Mark Cycle
-[2026-10-18T19:22:42.922+0800][gc,marking  ] GC(7) Concurrent Clear Claimed Marks
-[2026-10-18T19:22:42.922+0800][gc,marking  ] GC(7) Concurrent Clear Claimed Marks 0.092ms
-[2026-10-18T19:22:42.922+0800][gc,marking  ] GC(7) Concurrent Scan Root Regions
-[2026-10-18T19:22:42.927+0800][gc,marking  ] GC(7) Concurrent Scan Root Regions 5.405ms
-[2026-10-18T19:22:42.927+0800][gc,marking  ] GC(7) Concurrent Mark
-[2026-10-18T19:22:42.927+0800][gc,marking  ] GC(7) Concurrent Mark From Roots
-[2026-10-18T19:22:42.927+0800][gc,task     ] GC(7) Using 4 workers of 4 for marking
-[2026-10-18T19:22:42.935+0800][gc,marking  ] GC(7) Concurrent Mark From Roots 7.516ms
-[2026-10-18T19:22:42.935+0800][gc,marking  ] GC(7) Concurrent Preclean
-[2026-10-18T19:22:42.935+0800][gc,marking  ] GC(7) Concurrent Preclean 0.192ms
-[2026-10-18T19:22:42.935+0800][gc,start    ] GC(7) Pause Remark
-[2026-10-18T19:22:42.938+0800][gc          ] GC(7) Pause Remark 89M->89M(1024M) 3.121ms
-[2026-10-18T19:22:42.938+0800][gc,cpu      ] GC(7) User=0.02s Sys=0.00s Real=0.00s
-[2026-10-18T19:22:42.938+0800][gc,marking  ] GC(7) Concurrent Mark 11.337ms
-[2026-10-18T19:22:42.939+0800][gc,marking  ] GC(7) Concurrent Rebuild Remembered Sets
-[2026-10-18T19:22:42.946+0800][gc,marking  ] GC(7) Concurrent Rebuild Remembered Sets 7.593ms
-[2026-10-18T19:22:42.946+0800][gc,start    ] GC(7) Pause Cleanup
-[2026-10-18T19:22:42.947+0800][gc          ] GC(7) Pause Cleanup 89M->89M(1024M) 0.328ms
-[2026-10-18T19:22:42.947+0800][gc,cpu      ] GC(7) User=0.01s Sys=0.00s Real=0.00s
-[2026-10-18T19:22:42.947+0800][gc,marking  ] GC(7) Concurrent Cleanup for Next Mark
-[2026-10-18T19:22:42.948+0800][gc,marking  ] GC(7) Concurrent Cleanup for Next Mark 0.750ms
-[2026-10-18T19:22:42.948+0800][gc          ] GC(7) Concurrent Mark Cycle 26.031ms
-[2026-10-18T19:22:48.384+0800][gc,start    ] GC(8) Pause Young (Prepare Mixed) (G1 Evacuation Pause)
-[2026-10-18T19:22:48.384+0800][gc,task     ] GC(8) Using 16 workers of 16 for evacuation
-[2026-10-18T19:22:48.392+0800][gc,phases   ] GC(8)   Pre Evacuate Collection Set: 0.29ms
-[2026-10-18T19:22:48.392+0800][gc,phases   ] GC(8)   Merge Heap Roots: 0.23ms
-[2026-10-18T19:22:48.392+0800][gc,phases   ] GC(8)   Evacuate Collection Set: 5.94ms
-[2026-10-18T19:22:48.392+0800][gc,phases   ] GC(8)   Post Evacuate Collection Set: 1.63ms
-[2026-10-18T19:22:48.392+0800][gc,phases   ] GC(8)   Other: 0.18ms
-[2026-10-18T19:22:48.392+0800][gc,heap     ] GC(8) Eden regions: 499->0(474)
-[2026-10-18T19:22:48.392+0800][gc,heap     ] GC(8) Survivor regions: 13->38(64)
-[2026-10-18T19:22:48.392+0800][gc,heap     ] GC(8) Old regions: 74->74
-[2026-10-18T19:22:48.392+0800][gc,heap     ] GC(8) Archive regions: 2->2
-[2026-10-18T19:22:48.392+0800][gc,heap     ] GC(8) Humongous regions: 0->0
-[2026-10-18T19:22:48.392+0800][gc,metaspace] GC(8) Metaspace: 83386K(84032K)->83386K(84032K) NonClass: 73125K(73472K)->73125K(73472K) Class: 10260K(10560K)->10260K(10560K)
-[2026-10-18T19:22:48.392+0800][gc          ] GC(8) Pause Young (Prepare Mixed) (G1 Evacuation Pause) 586M->111M(1024M) 8.275ms
-[2026-10-18T19:22:48.393+0800][gc,cpu      ] GC(8) User=0.09s Sys=0.00s Real=0.01s
-[2026-10-18T19:22:49.748+0800][gc,start    ] GC(9) Pause Young (Mixed) (G1 Evacuation Pause)
-[2026-10-18T19:22:49.748+0800][gc,task     ] GC(9) Using 16 workers of 16 for evacuation
-[2026-10-18T19:22:49.762+0800][gc,phases   ] GC(9)   Pre Evacuate Collection Set: 0.32ms
-[2026-10-18T19:22:49.762+0800][gc,phases   ] GC(9)   Merge Heap Roots: 0.20ms
-[2026-10-18T19:22:49.762+0800][gc,phases   ] GC(9)   Evacuate Collection Set: 10.81ms
-[2026-10-18T19:22:49.762+0800][gc,phases   ] GC(9)   Post Evacuate Collection Set: 2.60ms
-[2026-10-18T19:22:49.762+0800][gc,phases   ] GC(9)   Other: 0.32ms
-[2026-10-18T19:22:49.762+0800][gc,heap     ] GC(9) Eden regions: 474->0(448)
-[2026-10-18T19:22:49.762+0800][gc,heap     ] GC(9) Survivor regions: 38->64(64)
-[2026-10-18T19:22:49.762+0800][gc,heap     ] GC(9) Old regions: 74->85
-[2026-10-18T19:22:49.762+0800][gc,heap     ] GC(9) Archive regions: 2->2
-[2026-10-18T19:22:49.762+0800][gc,heap     ] GC(9) Humongous regions: 14->3
-[2026-10-18T19:22:49.762+0800][gc,metaspace] GC(9) Metaspace: 88081K(88768K)->88081K(88768K) NonClass: 77122K(77440K)->77122K(77440K) Class: 10959K(11328K)->10959K(11328K)
-[2026-10-18T19:22:49.762+0800][gc          ] GC(9) Pause Young (Mixed) (G1 Evacuation Pause) 599M->152M(1024M) 14.286ms
-[2026-10-18T19:22:49.762+0800][gc,cpu      ] GC(9) User=0.21s Sys=0.03s Real=0.01s
-[2026-10-18T19:22:51.159+0800][gc,start    ] GC(10) Pause Young (Normal) (G1 Evacuation Pause)
-[2026-10-18T19:22:51.159+0800][gc,task     ] GC(10) Using 16 workers of 16 for evacuation
-[2026-10-18T19:22:51.174+0800][gc,phases   ] GC(10)   Pre Evacuate Collection Set: 0.30ms
-[2026-10-18T19:22:51.174+0800][gc,phases   ] GC(10)   Merge Heap Roots: 0.25ms
-[2026-10-18T19:22:51.174+0800][gc,phases   ] GC(10)   Evacuate Collection Set: 11.25ms
-[2026-10-18T19:22:51.174+0800][gc,phases   ] GC(10)   Post Evacuate Collection Set: 2.85ms
-[2026-10-18T19:22:51.174+0800][gc,phases   ] GC(10)   Other: 0.21ms
-[2026-10-18T19:22:51.174+0800][gc,heap     ] GC(10) Eden regions: 448->0(499)
-[2026-10-18T19:22:51.174+0800][gc,heap     ] GC(10) Survivor regions: 64->13(64)
-[2026-10-18T19:22:51.174+0800][gc,heap     ] GC(10) Old regions: 85->128
-[2026-10-18T19:22:51.174+0800][gc,heap     ] GC(10) Archive regions: 2->2
-[2026-10-18T19:22:51.174+0800][gc,heap     ] GC(10) Humongous regions: 17->0
-[2026-10-18T19:22:51.174+0800][gc,metaspace] GC(10) Metaspace: 94197K(94976K)->94197K(94976K) NonClass: 82541K(82944K)->82541K(82944K) Class: 11656K(12032K)->11656K(12032K)
-[2026-10-18T19:22:51.175+0800][gc          ] GC(10) Pause Young (Normal) (G1 Evacuation Pause) 614M->141M(1024M) 15.089ms
-[2026-10-18T19:22:51.175+0800][gc,cpu      ] GC(10) User=0.12s Sys=0.07s Real=0.02s
-[2026-10-18T19:23:07.079+0800][gc,start    ] GC(11) Pause Young (Concurrent Start) (Metadata GC Threshold)
-[2026-10-18T19:23:07.079+0800][gc,task     ] GC(11) Using 16 workers of 16 for evacuation
-[2026-10-18T19:23:07.088+0800][gc,phases   ] GC(11)   Pre Evacuate Collection Set: 0.77ms
-[2026-10-18T19:23:07.088+0800][gc,phases   ] GC(11)   Merge Heap Roots: 0.30ms
-[2026-10-18T19:23:07.088+0800][gc,phases   ] GC(11)   Evacuate Collection Set: 5.69ms
-[2026-10-18T19:23:07.088+0800][gc,phases   ] GC(11)   Post Evacuate Collection Set: 2.15ms
-[2026-10-18T19:23:07.088+0800][gc,phases   ] GC(11)   Other: 0.52ms
-[2026-10-18T19:23:07.088+0800][gc,heap     ] GC(11) Eden regions: 404->0(493)
-[2026-10-18T19:23:07.088+0800][gc,heap     ] GC(11) Survivor regions: 13->19(64)
-[2026-10-18T19:23:07.088+0800][gc,heap     ] GC(11) Old regions: 128->128
-[2026-10-18T19:23:07.088+0800][gc,heap     ] GC(11) Archive regions: 2->2
-[2026-10-18T19:23:07.088+0800][gc,heap     ] GC(11) Humongous regions: 1->1
-[2026-10-18T19:23:07.088+0800][gc,metaspace] GC(11) Metaspace: 99841K(100736K)->99841K(100736K) NonClass: 87507K(87936K)->87507K(87936K) Class: 12334K(12800K)->12334K(12800K)
-[2026-10-18T19:23:07.088+0800][gc          ] GC(11) Pause Young (Concurrent Start) (Metadata GC Threshold) 545M->147M(1024M) 9.363ms
-[2026-10-18T19:23:07.088+0800][gc,cpu      ] GC(11) User=0.09s Sys=0.01s Real=0.02s
-[2026-10-18T19:23:07.088+0800][gc          ] GC(12) Concurrent Mark Cycle
-[2026-10-18T19:23:07.088+0800][gc,marking  ] GC(12) Concurrent Clear Claimed Marks
-[2026-10-18T19:23:07.089+0800][gc,marking  ] GC(12) Concurrent Clear Claimed Marks 0.101ms
-[2026-10-18T19:23:07.089+0800][gc,marking  ] GC(12) Concurrent Scan Root Regions
-[2026-10-18T19:23:07.092+0800][gc,marking  ] GC(12) Concurrent Scan Root Regions 3.297ms
-[2026-10-18T19:23:07.092+0800][gc,marking  ] GC(12) Concurrent Mark
-[2026-10-18T19:23:07.092+0800][gc,marking  ] GC(12) Concurrent Mark From Roots
-[2026-10-18T19:23:07.092+0800][gc,task     ] GC(12) Using 4 workers of 4 for marking
-[2026-10-18T19:23:07.111+0800][gc,marking  ] GC(12) Concurrent Mark From Roots 18.655ms
-[2026-10-18T19:23:07.111+0800][gc,marking  ] GC(12) Concurrent Preclean
-[2026-10-18T19:23:07.111+0800][gc,marking  ] GC(12) Concurrent Preclean 0.185ms
-[2026-10-18T19:23:07.111+0800][gc,start    ] GC(12) Pause Remark
-[2026-10-18T19:23:07.122+0800][gc          ] GC(12) Pause Remark 152M->151M(1024M) 10.523ms
-[2026-10-18T19:23:07.122+0800][gc,cpu      ] GC(12) User=0.13s Sys=0.00s Real=0.01s
-[2026-10-18T19:23:07.122+0800][gc,marking  ] GC(12) Concurrent Mark 29.888ms
-[2026-10-18T19:23:07.122+0800][gc,marking  ] GC(12) Concurrent Rebuild Remembered Sets
-[2026-10-18T19:23:07.133+0800][gc,marking  ] GC(12) Concurrent Rebuild Remembered Sets 11.295ms
-[2026-10-18T19:23:07.137+0800][gc,start    ] GC(12) Pause Cleanup
-[2026-10-18T19:23:07.137+0800][gc          ] GC(12) Pause Cleanup 153M->153M(1024M) 0.266ms
-[2026-10-18T19:23:07.137+0800][gc,cpu      ] GC(12) User=0.00s Sys=0.00s Real=0.00s
-[2026-10-18T19:23:07.137+0800][gc,marking  ] GC(12) Concurrent Cleanup for Next Mark
-[2026-10-18T19:23:07.138+0800][gc,marking  ] GC(12) Concurrent Cleanup for Next Mark 0.786ms
-[2026-10-18T19:23:07.138+0800][gc          ] GC(12) Concurrent Mark Cycle 49.434ms
-[2026-10-18T20:22:09.592+0800][gc,start    ] GC(13) Pause Young (Prepare Mixed) (G1 Evacuation Pause)
-[2026-10-18T20:22:09.594+0800][gc,task     ] GC(13) Using 16 workers of 16 for evacuation
-[2026-10-18T20:22:09.662+0800][gc,phases   ] GC(13)   Pre Evacuate Collection Set: 3.51ms
-[2026-10-18T20:22:09.662+0800][gc,phases   ] GC(13)   Merge Heap Roots: 0.82ms
-[2026-10-18T20:22:09.662+0800][gc,phases   ] GC(13)   Evacuate Collection Set: 57.04ms
-[2026-10-18T20:22:09.662+0800][gc,phases   ] GC(13)   Post Evacuate Collection Set: 5.10ms
-[2026-10-18T20:22:09.662+0800][gc,phases   ] GC(13)   Other: 6.07ms
-[2026-10-18T20:22:09.662+0800][gc,heap     ] GC(13) Eden regions: 493->0(461)
-[2026-10-18T20:22:09.662+0800][gc,heap     ] GC(13) Survivor regions: 19->51(64)
-[2026-10-18T20:22:09.662+0800][gc,heap     ] GC(13) Old regions: 127->127
-[2026-10-18T20:22:09.662+0800][gc,heap     ] GC(13) Archive regions: 2->2
-[2026-10-18T20:22:09.662+0800][gc,heap     ] GC(13) Humongous regions: 7->7
-[2026-10-18T20:22:09.662+0800][gc,metaspace] GC(13) Metaspace: 109513K(110592K)->109513K(110592K) NonClass: 96301K(96832K)->96301K(96832K) Class: 13212K(13760K)->13212K(13760K)
-[2026-10-18T20:22:09.662+0800][gc          ] GC(13) Pause Young (Prepare Mixed) (G1 Evacuation Pause) 645M->184M(1024M) 70.662ms
-[2026-10-18T20:22:09.662+0800][gc,cpu      ] GC(13) User=0.93s Sys=0.01s Real=0.07s
-[2026-10-18T20:25:54.197+0800][gc,heap,exit] Heap
-[2026-10-18T20:25:54.198+0800][gc,heap,exit]  garbage-first heap   total 1048576K, used 252654K [0x00000000c0000000, 0x0000000100000000)
-[2026-10-18T20:25:54.198+0800][gc,heap,exit]   region size 1024K, 113 young (115712K), 51 survivors (52224K)
-[2026-10-18T20:25:54.198+0800][gc,heap,exit]  Metaspace       used 109801K, committed 110912K, reserved 1179648K
-[2026-10-18T20:25:54.198+0800][gc,heap,exit]   class space    used 13261K, committed 13824K, reserved 1048576K
+[2026-11-04T17:09:58.279+0800][gc] Using G1
+[2026-11-04T17:09:58.301+0800][gc,init] Version: 17.0.20+8-1-26.04-Ubuntu (release)
+[2026-11-04T17:09:58.301+0800][gc,init] CPUs: 22 total, 22 available
+[2026-11-04T17:09:58.301+0800][gc,init] Memory: 15740M
+[2026-11-04T17:09:58.301+0800][gc,init] Large Page Support: Disabled
+[2026-11-04T17:09:58.301+0800][gc,init] NUMA Support: Disabled
+[2026-11-04T17:09:58.301+0800][gc,init] Compressed Oops: Enabled (32-bit)
+[2026-11-04T17:09:58.301+0800][gc,init] Heap Region Size: 1M
+[2026-11-04T17:09:58.301+0800][gc,init] Heap Min Capacity: 1G
+[2026-11-04T17:09:58.301+0800][gc,init] Heap Initial Capacity: 1G
+[2026-11-04T17:09:58.301+0800][gc,init] Heap Max Capacity: 1G
+[2026-11-04T17:09:58.301+0800][gc,init] Pre-touch: Disabled
+[2026-11-04T17:09:58.301+0800][gc,init] Parallel Workers: 16
+[2026-11-04T17:09:58.301+0800][gc,init] Concurrent Workers: 4
+[2026-11-04T17:09:58.301+0800][gc,init] Concurrent Refinement Workers: 16
+[2026-11-04T17:09:58.301+0800][gc,init] Periodic GC: Disabled
+[2026-11-04T17:09:58.320+0800][gc,metaspace] CDS archive(s) mapped at: [0x0000758eeb000000-0x0000758eebbca000-0x0000758eebbca000), size 12361728, SharedBaseAddress: 0x0000758eeb000000, ArchiveRelocationMode: 1.
+[2026-11-04T17:09:58.320+0800][gc,metaspace] Compressed class space mapped at: 0x0000758eec000000-0x0000758f2c000000, reserved size: 1073741824
+[2026-11-04T17:09:58.320+0800][gc,metaspace] Narrow klass base: 0x0000758eeb000000, Narrow klass shift: 0, Narrow klass range: 0x100000000
+[2026-11-04T17:10:02.232+0800][gc,start    ] GC(0) Pause Young (Concurrent Start) (Metadata GC Threshold)
+[2026-11-04T17:10:02.236+0800][gc,task     ] GC(0) Using 16 workers of 16 for evacuation
+[2026-11-04T17:10:02.247+0800][gc,phases   ] GC(0)   Pre Evacuate Collection Set: 0.51ms
+[2026-11-04T17:10:02.247+0800][gc,phases   ] GC(0)   Merge Heap Roots: 0.29ms
+[2026-11-04T17:10:02.247+0800][gc,phases   ] GC(0)   Evacuate Collection Set: 7.49ms
+[2026-11-04T17:10:02.247+0800][gc,phases   ] GC(0)   Post Evacuate Collection Set: 2.11ms
+[2026-11-04T17:10:02.247+0800][gc,phases   ] GC(0)   Other: 4.45ms
+[2026-11-04T17:10:02.247+0800][gc,heap     ] GC(0) Eden regions: 340->0(499)
+[2026-11-04T17:10:02.247+0800][gc,heap     ] GC(0) Survivor regions: 0->13(64)
+[2026-11-04T17:10:02.247+0800][gc,heap     ] GC(0) Old regions: 0->0
+[2026-11-04T17:10:02.247+0800][gc,heap     ] GC(0) Archive regions: 2->2
+[2026-11-04T17:10:02.247+0800][gc,heap     ] GC(0) Humongous regions: 1->0
+[2026-11-04T17:10:02.247+0800][gc,metaspace] GC(0) Metaspace: 21173K(21504K)->21173K(21504K) NonClass: 18653K(18816K)->18653K(18816K) Class: 2520K(2688K)->2520K(2688K)
+[2026-11-04T17:10:02.247+0800][gc          ] GC(0) Pause Young (Concurrent Start) (Metadata GC Threshold) 341M->13M(1024M) 14.991ms
+[2026-11-04T17:10:02.247+0800][gc,cpu      ] GC(0) User=0.08s Sys=0.02s Real=0.01s
+[2026-11-04T17:10:02.247+0800][gc          ] GC(1) Concurrent Mark Cycle
+[2026-11-04T17:10:02.247+0800][gc,marking  ] GC(1) Concurrent Clear Claimed Marks
+[2026-11-04T17:10:02.247+0800][gc,marking  ] GC(1) Concurrent Clear Claimed Marks 0.053ms
+[2026-11-04T17:10:02.247+0800][gc,marking  ] GC(1) Concurrent Scan Root Regions
+[2026-11-04T17:10:02.250+0800][gc,marking  ] GC(1) Concurrent Scan Root Regions 2.843ms
+[2026-11-04T17:10:02.250+0800][gc,marking  ] GC(1) Concurrent Mark
+[2026-11-04T17:10:02.250+0800][gc,marking  ] GC(1) Concurrent Mark From Roots
+[2026-11-04T17:10:02.250+0800][gc,task     ] GC(1) Using 4 workers of 4 for marking
+[2026-11-04T17:10:02.252+0800][gc,marking  ] GC(1) Concurrent Mark From Roots 1.430ms
+[2026-11-04T17:10:02.252+0800][gc,marking  ] GC(1) Concurrent Preclean
+[2026-11-04T17:10:02.252+0800][gc,marking  ] GC(1) Concurrent Preclean 0.098ms
+[2026-11-04T17:10:02.252+0800][gc,start    ] GC(1) Pause Remark
+[2026-11-04T17:10:02.255+0800][gc          ] GC(1) Pause Remark 15M->15M(1024M) 2.990ms
+[2026-11-04T17:10:02.255+0800][gc,cpu      ] GC(1) User=0.01s Sys=0.00s Real=0.00s
+[2026-11-04T17:10:02.255+0800][gc,marking  ] GC(1) Concurrent Mark 5.059ms
+[2026-11-04T17:10:02.255+0800][gc,marking  ] GC(1) Concurrent Rebuild Remembered Sets
+[2026-11-04T17:10:02.255+0800][gc,marking  ] GC(1) Concurrent Rebuild Remembered Sets 0.025ms
+[2026-11-04T17:10:02.255+0800][gc,start    ] GC(1) Pause Cleanup
+[2026-11-04T17:10:02.256+0800][gc          ] GC(1) Pause Cleanup 15M->15M(1024M) 0.049ms
+[2026-11-04T17:10:02.256+0800][gc,cpu      ] GC(1) User=0.00s Sys=0.00s Real=0.00s
+[2026-11-04T17:10:02.256+0800][gc,marking  ] GC(1) Concurrent Cleanup for Next Mark
+[2026-11-04T17:10:02.260+0800][gc,marking  ] GC(1) Concurrent Cleanup for Next Mark 4.442ms
+[2026-11-04T17:10:02.260+0800][gc          ] GC(1) Concurrent Mark Cycle 13.116ms
+[2026-11-04T17:10:04.713+0800][gc,start    ] GC(2) Pause Young (Normal) (G1 Evacuation Pause)
+[2026-11-04T17:10:04.713+0800][gc,task     ] GC(2) Using 16 workers of 16 for evacuation
+[2026-11-04T17:10:04.727+0800][gc,phases   ] GC(2)   Pre Evacuate Collection Set: 0.20ms
+[2026-11-04T17:10:04.727+0800][gc,phases   ] GC(2)   Merge Heap Roots: 0.28ms
+[2026-11-04T17:10:04.727+0800][gc,phases   ] GC(2)   Evacuate Collection Set: 10.92ms
+[2026-11-04T17:10:04.727+0800][gc,phases   ] GC(2)   Post Evacuate Collection Set: 2.34ms
+[2026-11-04T17:10:04.727+0800][gc,phases   ] GC(2)   Other: 0.22ms
+[2026-11-04T17:10:04.727+0800][gc,heap     ] GC(2) Eden regions: 499->0(476)
+[2026-11-04T17:10:04.727+0800][gc,heap     ] GC(2) Survivor regions: 13->36(64)
+[2026-11-04T17:10:04.727+0800][gc,heap     ] GC(2) Old regions: 0->0
+[2026-11-04T17:10:04.727+0800][gc,heap     ] GC(2) Archive regions: 2->2
+[2026-11-04T17:10:04.727+0800][gc,heap     ] GC(2) Humongous regions: 0->0
+[2026-11-04T17:10:04.727+0800][gc,metaspace] GC(2) Metaspace: 30561K(30976K)->30561K(30976K) NonClass: 26892K(27136K)->26892K(27136K) Class: 3669K(3840K)->3669K(3840K)
+[2026-11-04T17:10:04.727+0800][gc          ] GC(2) Pause Young (Normal) (G1 Evacuation Pause) 512M->36M(1024M) 14.024ms
+[2026-11-04T17:10:04.727+0800][gc,cpu      ] GC(2) User=0.09s Sys=0.10s Real=0.01s
+[2026-11-04T17:10:05.670+0800][gc,start    ] GC(3) Pause Young (Concurrent Start) (Metadata GC Threshold)
+[2026-11-04T17:10:05.670+0800][gc,task     ] GC(3) Using 16 workers of 16 for evacuation
+[2026-11-04T17:10:05.681+0800][gc,phases   ] GC(3)   Pre Evacuate Collection Set: 0.30ms
+[2026-11-04T17:10:05.681+0800][gc,phases   ] GC(3)   Merge Heap Roots: 0.17ms
+[2026-11-04T17:10:05.681+0800][gc,phases   ] GC(3)   Evacuate Collection Set: 8.23ms
+[2026-11-04T17:10:05.681+0800][gc,phases   ] GC(3)   Post Evacuate Collection Set: 1.88ms
+[2026-11-04T17:10:05.681+0800][gc,phases   ] GC(3)   Other: 0.19ms
+[2026-11-04T17:10:05.681+0800][gc,heap     ] GC(3) Eden regions: 142->0(485)
+[2026-11-04T17:10:05.681+0800][gc,heap     ] GC(3) Survivor regions: 36->27(64)
+[2026-11-04T17:10:05.681+0800][gc,heap     ] GC(3) Old regions: 0->12
+[2026-11-04T17:10:05.681+0800][gc,heap     ] GC(3) Archive regions: 2->2
+[2026-11-04T17:10:05.681+0800][gc,heap     ] GC(3) Humongous regions: 0->0
+[2026-11-04T17:10:05.681+0800][gc,metaspace] GC(3) Metaspace: 35602K(35968K)->35602K(35968K) NonClass: 31314K(31488K)->31314K(31488K) Class: 4288K(4480K)->4288K(4480K)
+[2026-11-04T17:10:05.681+0800][gc          ] GC(3) Pause Young (Concurrent Start) (Metadata GC Threshold) 178M->39M(1024M) 10.842ms
+[2026-11-04T17:10:05.681+0800][gc,cpu      ] GC(3) User=0.10s Sys=0.04s Real=0.01s
+[2026-11-04T17:10:05.681+0800][gc          ] GC(4) Concurrent Mark Cycle
+[2026-11-04T17:10:05.681+0800][gc,marking  ] GC(4) Concurrent Clear Claimed Marks
+[2026-11-04T17:10:05.681+0800][gc,marking  ] GC(4) Concurrent Clear Claimed Marks 0.058ms
+[2026-11-04T17:10:05.681+0800][gc,marking  ] GC(4) Concurrent Scan Root Regions
+[2026-11-04T17:10:05.686+0800][gc,marking  ] GC(4) Concurrent Scan Root Regions 4.278ms
+[2026-11-04T17:10:05.686+0800][gc,marking  ] GC(4) Concurrent Mark
+[2026-11-04T17:10:05.686+0800][gc,marking  ] GC(4) Concurrent Mark From Roots
+[2026-11-04T17:10:05.686+0800][gc,task     ] GC(4) Using 4 workers of 4 for marking
+[2026-11-04T17:10:05.687+0800][gc,marking  ] GC(4) Concurrent Mark From Roots 1.237ms
+[2026-11-04T17:10:05.687+0800][gc,marking  ] GC(4) Concurrent Preclean
+[2026-11-04T17:10:05.687+0800][gc,marking  ] GC(4) Concurrent Preclean 0.115ms
+[2026-11-04T17:10:05.687+0800][gc,start    ] GC(4) Pause Remark
+[2026-11-04T17:10:05.690+0800][gc          ] GC(4) Pause Remark 39M->39M(1024M) 2.401ms
+[2026-11-04T17:10:05.690+0800][gc,cpu      ] GC(4) User=0.00s Sys=0.01s Real=0.01s
+[2026-11-04T17:10:05.690+0800][gc,marking  ] GC(4) Concurrent Mark 4.222ms
+[2026-11-04T17:10:05.690+0800][gc,marking  ] GC(4) Concurrent Rebuild Remembered Sets
+[2026-11-04T17:10:05.692+0800][gc,marking  ] GC(4) Concurrent Rebuild Remembered Sets 2.221ms
+[2026-11-04T17:10:05.692+0800][gc,start    ] GC(4) Pause Cleanup
+[2026-11-04T17:10:05.693+0800][gc          ] GC(4) Pause Cleanup 40M->40M(1024M) 0.358ms
+[2026-11-04T17:10:05.693+0800][gc,cpu      ] GC(4) User=0.01s Sys=0.00s Real=0.00s
+[2026-11-04T17:10:05.693+0800][gc,marking  ] GC(4) Concurrent Cleanup for Next Mark
+[2026-11-04T17:10:05.697+0800][gc,marking  ] GC(4) Concurrent Cleanup for Next Mark 4.435ms
+[2026-11-04T17:10:05.697+0800][gc          ] GC(4) Concurrent Mark Cycle 16.171ms
+[2026-11-04T17:10:11.279+0800][gc,start    ] GC(5) Pause Young (Normal) (G1 Evacuation Pause)
+[2026-11-04T17:10:11.279+0800][gc,task     ] GC(5) Using 16 workers of 16 for evacuation
+[2026-11-04T17:10:11.305+0800][gc,phases   ] GC(5)   Pre Evacuate Collection Set: 0.59ms
+[2026-11-04T17:10:11.305+0800][gc,phases   ] GC(5)   Merge Heap Roots: 0.34ms
+[2026-11-04T17:10:11.305+0800][gc,phases   ] GC(5)   Evacuate Collection Set: 20.89ms
+[2026-11-04T17:10:11.305+0800][gc,phases   ] GC(5)   Post Evacuate Collection Set: 3.97ms
+[2026-11-04T17:10:11.305+0800][gc,phases   ] GC(5)   Other: 0.26ms
+[2026-11-04T17:10:11.305+0800][gc,heap     ] GC(5) Eden regions: 485->0(448)
+[2026-11-04T17:10:11.305+0800][gc,heap     ] GC(5) Survivor regions: 27->64(64)
+[2026-11-04T17:10:11.305+0800][gc,heap     ] GC(5) Old regions: 12->14
+[2026-11-04T17:10:11.305+0800][gc,heap     ] GC(5) Archive regions: 2->2
+[2026-11-04T17:10:11.305+0800][gc,heap     ] GC(5) Humongous regions: 0->0
+[2026-11-04T17:10:11.305+0800][gc,metaspace] GC(5) Metaspace: 58161K(58688K)->58161K(58688K) NonClass: 51132K(51392K)->51132K(51392K) Class: 7028K(7296K)->7028K(7296K)
+[2026-11-04T17:10:11.305+0800][gc          ] GC(5) Pause Young (Normal) (G1 Evacuation Pause) 524M->78M(1024M) 26.199ms
+[2026-11-04T17:10:11.305+0800][gc,cpu      ] GC(5) User=0.21s Sys=0.12s Real=0.03s
+[2026-11-04T17:10:13.752+0800][gc,start    ] GC(6) Pause Young (Concurrent Start) (Metadata GC Threshold)
+[2026-11-04T17:10:13.752+0800][gc,task     ] GC(6) Using 16 workers of 16 for evacuation
+[2026-11-04T17:10:13.778+0800][gc,phases   ] GC(6)   Pre Evacuate Collection Set: 0.52ms
+[2026-11-04T17:10:13.778+0800][gc,phases   ] GC(6)   Merge Heap Roots: 0.30ms
+[2026-11-04T17:10:13.778+0800][gc,phases   ] GC(6)   Evacuate Collection Set: 22.15ms
+[2026-11-04T17:10:13.778+0800][gc,phases   ] GC(6)   Post Evacuate Collection Set: 2.78ms
+[2026-11-04T17:10:13.778+0800][gc,phases   ] GC(6)   Other: 0.45ms
+[2026-11-04T17:10:13.778+0800][gc,heap     ] GC(6) Eden regions: 284->0(500)
+[2026-11-04T17:10:13.778+0800][gc,heap     ] GC(6) Survivor regions: 64->12(64)
+[2026-11-04T17:10:13.778+0800][gc,heap     ] GC(6) Old regions: 14->75
+[2026-11-04T17:10:13.778+0800][gc,heap     ] GC(6) Archive regions: 2->2
+[2026-11-04T17:10:13.778+0800][gc,heap     ] GC(6) Humongous regions: 18->0
+[2026-11-04T17:10:13.778+0800][gc,metaspace] GC(6) Metaspace: 59576K(60096K)->59576K(60096K) NonClass: 52376K(52672K)->52376K(52672K) Class: 7199K(7424K)->7199K(7424K)
+[2026-11-04T17:10:13.778+0800][gc          ] GC(6) Pause Young (Concurrent Start) (Metadata GC Threshold) 380M->86M(1024M) 26.233ms
+[2026-11-04T17:10:13.778+0800][gc,cpu      ] GC(6) User=0.16s Sys=0.19s Real=0.02s
+[2026-11-04T17:10:13.778+0800][gc          ] GC(7) Concurrent Mark Cycle
+[2026-11-04T17:10:13.778+0800][gc,marking  ] GC(7) Concurrent Clear Claimed Marks
+[2026-11-04T17:10:13.778+0800][gc,marking  ] GC(7) Concurrent Clear Claimed Marks 0.106ms
+[2026-11-04T17:10:13.778+0800][gc,marking  ] GC(7) Concurrent Scan Root Regions
+[2026-11-04T17:10:13.786+0800][gc,marking  ] GC(7) Concurrent Scan Root Regions 7.578ms
+[2026-11-04T17:10:13.786+0800][gc,marking  ] GC(7) Concurrent Mark
+[2026-11-04T17:10:13.786+0800][gc,marking  ] GC(7) Concurrent Mark From Roots
+[2026-11-04T17:10:13.786+0800][gc,task     ] GC(7) Using 4 workers of 4 for marking
+[2026-11-04T17:10:13.796+0800][gc,marking  ] GC(7) Concurrent Mark From Roots 9.589ms
+[2026-11-04T17:10:13.796+0800][gc,marking  ] GC(7) Concurrent Preclean
+[2026-11-04T17:10:13.796+0800][gc,marking  ] GC(7) Concurrent Preclean 0.266ms
+[2026-11-04T17:10:13.796+0800][gc,start    ] GC(7) Pause Remark
+[2026-11-04T17:10:13.802+0800][gc          ] GC(7) Pause Remark 88M->88M(1024M) 5.787ms
+[2026-11-04T17:10:13.802+0800][gc,cpu      ] GC(7) User=0.03s Sys=0.01s Real=0.01s
+[2026-11-04T17:10:13.802+0800][gc,marking  ] GC(7) Concurrent Mark 16.484ms
+[2026-11-04T17:10:13.802+0800][gc,marking  ] GC(7) Concurrent Rebuild Remembered Sets
+[2026-11-04T17:10:13.813+0800][gc,marking  ] GC(7) Concurrent Rebuild Remembered Sets 10.107ms
+[2026-11-04T17:10:13.813+0800][gc,start    ] GC(7) Pause Cleanup
+[2026-11-04T17:10:13.813+0800][gc          ] GC(7) Pause Cleanup 89M->89M(1024M) 0.472ms
+[2026-11-04T17:10:13.813+0800][gc,cpu      ] GC(7) User=0.00s Sys=0.00s Real=0.00s
+[2026-11-04T17:10:13.814+0800][gc,marking  ] GC(7) Concurrent Cleanup for Next Mark
+[2026-11-04T17:10:13.815+0800][gc,marking  ] GC(7) Concurrent Cleanup for Next Mark 1.108ms
+[2026-11-04T17:10:13.815+0800][gc          ] GC(7) Concurrent Mark Cycle 36.683ms
+[2026-11-04T17:10:18.432+0800][gc,start    ] GC(8) Pause Young (Prepare Mixed) (G1 Evacuation Pause)
+[2026-11-04T17:10:18.432+0800][gc,task     ] GC(8) Using 16 workers of 16 for evacuation
+[2026-11-04T17:10:18.444+0800][gc,phases   ] GC(8)   Pre Evacuate Collection Set: 0.47ms
+[2026-11-04T17:10:18.444+0800][gc,phases   ] GC(8)   Merge Heap Roots: 0.34ms
+[2026-11-04T17:10:18.444+0800][gc,phases   ] GC(8)   Evacuate Collection Set: 8.07ms
+[2026-11-04T17:10:18.444+0800][gc,phases   ] GC(8)   Post Evacuate Collection Set: 2.67ms
+[2026-11-04T17:10:18.444+0800][gc,phases   ] GC(8)   Other: 0.40ms
+[2026-11-04T17:10:18.444+0800][gc,heap     ] GC(8) Eden regions: 500->0(475)
+[2026-11-04T17:10:18.444+0800][gc,heap     ] GC(8) Survivor regions: 12->37(64)
+[2026-11-04T17:10:18.444+0800][gc,heap     ] GC(8) Old regions: 75->75
+[2026-11-04T17:10:18.444+0800][gc,heap     ] GC(8) Archive regions: 2->2
+[2026-11-04T17:10:18.444+0800][gc,heap     ] GC(8) Humongous regions: 0->0
+[2026-11-04T17:10:18.444+0800][gc,metaspace] GC(8) Metaspace: 83164K(83840K)->83164K(83840K) NonClass: 72950K(73344K)->72950K(73344K) Class: 10213K(10496K)->10213K(10496K)
+[2026-11-04T17:10:18.444+0800][gc          ] GC(8) Pause Young (Prepare Mixed) (G1 Evacuation Pause) 586M->111M(1024M) 12.065ms
+[2026-11-04T17:10:18.444+0800][gc,cpu      ] GC(8) User=0.09s Sys=0.00s Real=0.01s
+[2026-11-04T17:10:20.152+0800][gc,start    ] GC(9) Pause Young (Mixed) (G1 Evacuation Pause)
+[2026-11-04T17:10:20.153+0800][gc,task     ] GC(9) Using 16 workers of 16 for evacuation
+[2026-11-04T17:10:20.170+0800][gc,phases   ] GC(9)   Pre Evacuate Collection Set: 0.31ms
+[2026-11-04T17:10:20.170+0800][gc,phases   ] GC(9)   Merge Heap Roots: 0.27ms
+[2026-11-04T17:10:20.170+0800][gc,phases   ] GC(9)   Evacuate Collection Set: 13.82ms
+[2026-11-04T17:10:20.170+0800][gc,phases   ] GC(9)   Post Evacuate Collection Set: 3.04ms
+[2026-11-04T17:10:20.170+0800][gc,phases   ] GC(9)   Other: 0.32ms
+[2026-11-04T17:10:20.170+0800][gc,heap     ] GC(9) Eden regions: 475->0(448)
+[2026-11-04T17:10:20.170+0800][gc,heap     ] GC(9) Survivor regions: 37->64(64)
+[2026-11-04T17:10:20.170+0800][gc,heap     ] GC(9) Old regions: 75->85
+[2026-11-04T17:10:20.170+0800][gc,heap     ] GC(9) Archive regions: 2->2
+[2026-11-04T17:10:20.170+0800][gc,heap     ] GC(9) Humongous regions: 14->3
+[2026-11-04T17:10:20.170+0800][gc,metaspace] GC(9) Metaspace: 88067K(88832K)->88067K(88832K) NonClass: 77116K(77504K)->77116K(77504K) Class: 10951K(11328K)->10951K(11328K)
+[2026-11-04T17:10:20.170+0800][gc          ] GC(9) Pause Young (Mixed) (G1 Evacuation Pause) 600M->152M(1024M) 17.812ms
+[2026-11-04T17:10:20.170+0800][gc,cpu      ] GC(9) User=0.23s Sys=0.02s Real=0.02s
+[2026-11-04T17:10:22.003+0800][gc,start    ] GC(10) Pause Young (Normal) (G1 Evacuation Pause)
+[2026-11-04T17:10:22.003+0800][gc,task     ] GC(10) Using 16 workers of 16 for evacuation
+[2026-11-04T17:10:22.037+0800][gc,phases   ] GC(10)   Pre Evacuate Collection Set: 0.39ms
+[2026-11-04T17:10:22.037+0800][gc,phases   ] GC(10)   Merge Heap Roots: 0.38ms
+[2026-11-04T17:10:22.037+0800][gc,phases   ] GC(10)   Evacuate Collection Set: 29.19ms
+[2026-11-04T17:10:22.037+0800][gc,phases   ] GC(10)   Post Evacuate Collection Set: 3.72ms
+[2026-11-04T17:10:22.037+0800][gc,phases   ] GC(10)   Other: 0.36ms
+[2026-11-04T17:10:22.037+0800][gc,heap     ] GC(10) Eden regions: 448->0(497)
+[2026-11-04T17:10:22.037+0800][gc,heap     ] GC(10) Survivor regions: 64->15(64)
+[2026-11-04T17:10:22.037+0800][gc,heap     ] GC(10) Old regions: 85->129
+[2026-11-04T17:10:22.037+0800][gc,heap     ] GC(10) Archive regions: 2->2
+[2026-11-04T17:10:22.037+0800][gc,heap     ] GC(10) Humongous regions: 17->0
+[2026-11-04T17:10:22.037+0800][gc,metaspace] GC(10) Metaspace: 93912K(94656K)->93912K(94656K) NonClass: 82303K(82688K)->82303K(82688K) Class: 11609K(11968K)->11609K(11968K)
+[2026-11-04T17:10:22.037+0800][gc          ] GC(10) Pause Young (Normal) (G1 Evacuation Pause) 614M->144M(1024M) 34.125ms
+[2026-11-04T17:10:22.037+0800][gc,cpu      ] GC(10) User=0.33s Sys=0.20s Real=0.03s
+[2026-11-04T17:11:50.612+0800][gc,start    ] GC(11) Pause Young (Concurrent Start) (Metadata GC Threshold)
+[2026-11-04T17:11:50.612+0800][gc,task     ] GC(11) Using 16 workers of 16 for evacuation
+[2026-11-04T17:11:50.652+0800][gc,phases   ] GC(11)   Pre Evacuate Collection Set: 1.10ms
+[2026-11-04T17:11:50.652+0800][gc,phases   ] GC(11)   Merge Heap Roots: 0.65ms
+[2026-11-04T17:11:50.652+0800][gc,phases   ] GC(11)   Evacuate Collection Set: 31.15ms
+[2026-11-04T17:11:50.652+0800][gc,phases   ] GC(11)   Post Evacuate Collection Set: 6.17ms
+[2026-11-04T17:11:50.652+0800][gc,phases   ] GC(11)   Other: 0.74ms
+[2026-11-04T17:11:50.652+0800][gc,heap     ] GC(11) Eden regions: 414->0(488)
+[2026-11-04T17:11:50.652+0800][gc,heap     ] GC(11) Survivor regions: 15->24(64)
+[2026-11-04T17:11:50.652+0800][gc,heap     ] GC(11) Old regions: 129->129
+[2026-11-04T17:11:50.652+0800][gc,heap     ] GC(11) Archive regions: 2->2
+[2026-11-04T17:11:50.652+0800][gc,heap     ] GC(11) Humongous regions: 0->0
+[2026-11-04T17:11:50.652+0800][gc,metaspace] GC(11) Metaspace: 99559K(100416K)->99559K(100416K) NonClass: 87310K(87680K)->87310K(87680K) Class: 12249K(12736K)->12249K(12736K)
+[2026-11-04T17:11:50.652+0800][gc          ] GC(11) Pause Young (Concurrent Start) (Metadata GC Threshold) 557M->153M(1024M) 39.793ms
+[2026-11-04T17:11:50.652+0800][gc,cpu      ] GC(11) User=0.16s Sys=0.02s Real=0.04s
+[2026-11-04T17:11:50.652+0800][gc          ] GC(12) Concurrent Mark Cycle
+[2026-11-04T17:11:50.652+0800][gc,marking  ] GC(12) Concurrent Clear Claimed Marks
+[2026-11-04T17:11:50.653+0800][gc,marking  ] GC(12) Concurrent Clear Claimed Marks 0.214ms
+[2026-11-04T17:11:50.653+0800][gc,marking  ] GC(12) Concurrent Scan Root Regions
+[2026-11-04T17:11:50.666+0800][gc,marking  ] GC(12) Concurrent Scan Root Regions 12.931ms
+[2026-11-04T17:11:50.666+0800][gc,marking  ] GC(12) Concurrent Mark
+[2026-11-04T17:11:50.666+0800][gc,marking  ] GC(12) Concurrent Mark From Roots
+[2026-11-04T17:11:50.666+0800][gc,task     ] GC(12) Using 4 workers of 4 for marking
+[2026-11-04T17:11:50.703+0800][gc,marking  ] GC(12) Concurrent Mark From Roots 37.253ms
+[2026-11-04T17:11:50.703+0800][gc,marking  ] GC(12) Concurrent Preclean
+[2026-11-04T17:11:50.703+0800][gc,marking  ] GC(12) Concurrent Preclean 0.237ms
+[2026-11-04T17:11:50.704+0800][gc,start    ] GC(12) Pause Remark
+[2026-11-04T17:11:50.722+0800][gc          ] GC(12) Pause Remark 154M->154M(1024M) 18.350ms
+[2026-11-04T17:11:50.722+0800][gc,cpu      ] GC(12) User=0.15s Sys=0.01s Real=0.02s
+[2026-11-04T17:11:50.722+0800][gc,marking  ] GC(12) Concurrent Mark 56.624ms
+[2026-11-04T17:11:50.722+0800][gc,marking  ] GC(12) Concurrent Rebuild Remembered Sets
+[2026-11-04T17:11:50.742+0800][gc,marking  ] GC(12) Concurrent Rebuild Remembered Sets 19.713ms
+[2026-11-04T17:11:50.743+0800][gc,start    ] GC(12) Pause Cleanup
+[2026-11-04T17:11:50.744+0800][gc          ] GC(12) Pause Cleanup 154M->154M(1024M) 0.486ms
+[2026-11-04T17:11:50.744+0800][gc,cpu      ] GC(12) User=0.00s Sys=0.00s Real=0.01s
+[2026-11-04T17:11:50.744+0800][gc,marking  ] GC(12) Concurrent Cleanup for Next Mark
+[2026-11-04T17:11:50.745+0800][gc,marking  ] GC(12) Concurrent Cleanup for Next Mark 1.276ms
+[2026-11-04T17:11:50.745+0800][gc          ] GC(12) Concurrent Mark Cycle 92.956ms
+[2026-11-04T18:02:42.686+0800][gc,start    ] GC(13) Pause Young (Prepare Mixed) (G1 Evacuation Pause)
+[2026-11-04T18:02:42.702+0800][gc,task     ] GC(13) Using 16 workers of 16 for evacuation
+[2026-11-04T18:02:42.762+0800][gc,phases   ] GC(13)   Pre Evacuate Collection Set: 2.33ms
+[2026-11-04T18:02:42.762+0800][gc,phases   ] GC(13)   Merge Heap Roots: 0.72ms
+[2026-11-04T18:02:42.762+0800][gc,phases   ] GC(13)   Evacuate Collection Set: 51.24ms
+[2026-11-04T18:02:42.762+0800][gc,phases   ] GC(13)   Post Evacuate Collection Set: 4.72ms
+[2026-11-04T18:02:42.762+0800][gc,phases   ] GC(13)   Other: 17.94ms
+[2026-11-04T18:02:42.762+0800][gc,heap     ] GC(13) Eden regions: 488->0(455)
+[2026-11-04T18:02:42.762+0800][gc,heap     ] GC(13) Survivor regions: 24->57(64)
+[2026-11-04T18:02:42.762+0800][gc,heap     ] GC(13) Old regions: 129->129
+[2026-11-04T18:02:42.762+0800][gc,heap     ] GC(13) Archive regions: 2->2
+[2026-11-04T18:02:42.762+0800][gc,heap     ] GC(13) Humongous regions: 8->8
+[2026-11-04T18:02:42.762+0800][gc,metaspace] GC(13) Metaspace: 110255K(111488K)->110255K(111488K) NonClass: 96973K(97600K)->96973K(97600K) Class: 13282K(13888K)->13282K(13888K)
+[2026-11-04T18:02:42.762+0800][gc          ] GC(13) Pause Young (Prepare Mixed) (G1 Evacuation Pause) 649M->194M(1024M) 76.408ms
+[2026-11-04T18:02:42.763+0800][gc,cpu      ] GC(13) User=0.82s Sys=0.01s Real=0.08s

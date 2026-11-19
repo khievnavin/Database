@@ -1,288 +1,288 @@
-2026-11-02 10:36:46,004 INFO notifyConnectTimeout:100
+2026-11-18 14:23:09,836 INFO notifyConnectTimeout:100
 
-2026-11-02 10:36:46,007 INFO notifySocketTimeout:200
+2026-11-18 14:23:09,842 INFO notifySocketTimeout:200
 
-2026-11-02 10:36:46,008 INFO isHealthCheck:true
+2026-11-18 14:23:09,843 INFO isHealthCheck:true
 
-2026-11-02 10:36:46,008 INFO maxHealthCheckFailCount:12
+2026-11-18 14:23:09,843 INFO maxHealthCheckFailCount:12
 
-2026-11-02 10:36:46,008 INFO maxContent:10485760
+2026-11-18 14:23:09,843 INFO maxContent:10485760
 
-2026-11-02 10:36:51,602 INFO All dump page size is set to 100 according to mem limit 1024 MB
+2026-11-18 14:23:18,739 INFO All dump page size is set to 100 according to mem limit 1024 MB
 
-2026-11-02 10:36:51,608 WARN DumpService start
+2026-11-18 14:23:18,746 WARN DumpService start
 
-2026-11-02 10:36:51,608 INFO start clear all config-info.
+2026-11-18 14:23:18,746 INFO start clear all config-info.
 
-2026-11-02 10:36:51,613 INFO clear all config-info success.
+2026-11-18 14:23:18,748 INFO clear all config-info success.
 
-2026-11-02 10:36:52,012 INFO clear all config-info-tenant success.
+2026-11-18 14:23:19,028 INFO clear all config-info-tenant success.
 
-2026-11-02 10:36:52,020 INFO start dump all config-info...
+2026-11-18 14:23:19,042 INFO start dump all config-info...
 
-2026-11-02 10:36:52,082 INFO [all-dump] submit all task for 1084395557776007168 / 1084804670716649472, dbTime=55,diskTime=7
+2026-11-18 14:23:19,147 INFO [all-dump] submit all task for 1084395557776007168 / 1092010675045146624, dbTime=89,diskTime=15
 
-2026-11-02 10:36:52,146 INFO [all-dump] submit all task for 1084395561752207360 / 1084804670716649472, dbTime=61,diskTime=2
+2026-11-18 14:23:19,259 INFO [all-dump] submit all task for 1084395561752207360 / 1092010675045146624, dbTime=107,diskTime=4
 
-2026-11-02 10:36:52,224 INFO [all-dump] submit all task for 1084395568085606401 / 1084804670716649472, dbTime=76,diskTime=1
+2026-11-18 14:23:19,341 INFO [all-dump] submit all task for 1084395568085606401 / 1092010675045146624, dbTime=81,diskTime=1
 
-2026-11-02 10:36:52,252 INFO [all-dump] submit all task for 1084395573370429440 / 1084804670716649472, dbTime=28,diskTime=0
+2026-11-18 14:23:19,415 INFO [all-dump] submit all task for 1084395573370429440 / 1092010675045146624, dbTime=74,diskTime=0
 
-2026-11-02 10:36:52,275 INFO [all-dump] submit all task for 1084395574972653569 / 1084804670716649472, dbTime=21,diskTime=1
+2026-11-18 14:23:19,446 INFO [all-dump] submit all task for 1084395574972653569 / 1092010675045146624, dbTime=31,diskTime=0
 
-2026-11-02 10:36:52,297 INFO [all-dump] submit all task for 1084395577241772034 / 1084804670716649472, dbTime=22,diskTime=0
+2026-11-18 14:23:19,481 INFO [all-dump] submit all task for 1084395577241772034 / 1092010675045146624, dbTime=34,diskTime=1
 
-2026-11-02 10:36:52,320 INFO [all-dump] submit all task for 1084395578894327808 / 1084804670716649472, dbTime=23,diskTime=0
+2026-11-18 14:23:19,523 INFO [all-dump] submit all task for 1084395578894327808 / 1092010675045146624, dbTime=42,diskTime=0
 
-2026-11-02 10:36:52,332 INFO [all-dump] submit all task for 1084395580798541824 / 1084804670716649472, dbTime=11,diskTime=1
+2026-11-18 14:23:19,536 INFO [all-dump] submit all task for 1084395580798541824 / 1092010675045146624, dbTime=13,diskTime=0
 
-2026-11-02 10:36:52,341 INFO [all-dump] submit all task for 1084395582274936832 / 1084804670716649472, dbTime=9,diskTime=0
+2026-11-18 14:23:19,545 INFO [all-dump] submit all task for 1084395582274936832 / 1092010675045146624, dbTime=9,diskTime=0
 
-2026-11-02 10:36:52,370 INFO [all-dump] submit all task for 1084395584594386944 / 1084804670716649472, dbTime=29,diskTime=0
+2026-11-18 14:23:19,585 INFO [all-dump] submit all task for 1084395584594386944 / 1092010675045146624, dbTime=40,diskTime=0
 
-2026-11-02 10:36:52,380 INFO [all-dump] submit all task for 1084395586066587648 / 1084804670716649472, dbTime=9,diskTime=0
+2026-11-18 14:23:19,602 INFO [all-dump] submit all task for 1084395586066587648 / 1092010675045146624, dbTime=17,diskTime=0
 
-2026-11-02 10:36:52,391 INFO [all-dump] submit all task for 1084395587190661120 / 1084804670716649472, dbTime=11,diskTime=0
+2026-11-18 14:23:19,631 INFO [all-dump] submit all task for 1084395587190661120 / 1092010675045146624, dbTime=28,diskTime=0
 
-2026-11-02 10:36:52,402 INFO [all-dump] submit all task for 1084395589015183361 / 1084804670716649472, dbTime=11,diskTime=0
+2026-11-18 14:23:19,647 INFO [all-dump] submit all task for 1084395589015183361 / 1092010675045146624, dbTime=16,diskTime=0
 
-2026-11-02 10:36:52,413 INFO [all-dump] submit all task for 1084395590797762560 / 1084804670716649472, dbTime=11,diskTime=0
+2026-11-18 14:23:19,663 INFO [all-dump] submit all task for 1084395590797762560 / 1092010675045146624, dbTime=16,diskTime=0
 
-2026-11-02 10:36:52,428 INFO [all-dump] submit all task for 1084395592928468995 / 1084804670716649472, dbTime=15,diskTime=0
+2026-11-18 14:23:19,695 INFO [all-dump] submit all task for 1084395592928468995 / 1092010675045146624, dbTime=32,diskTime=0
 
-2026-11-02 10:36:52,436 INFO [all-dump] submit all task for 1084395594346143744 / 1084804670716649472, dbTime=8,diskTime=0
+2026-11-18 14:23:19,709 INFO [all-dump] submit all task for 1084395594346143744 / 1092010675045146624, dbTime=14,diskTime=0
 
-2026-11-02 10:36:52,441 INFO [all-dump] submit all task for 1084395595776401408 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,721 INFO [all-dump] submit all task for 1084395595776401408 / 1092010675045146624, dbTime=11,diskTime=1
 
-2026-11-02 10:36:52,446 INFO [all-dump] submit all task for 1084395597609312256 / 1084804670716649472, dbTime=5,diskTime=0
+2026-11-18 14:23:19,734 INFO [all-dump] submit all task for 1084395597609312256 / 1092010675045146624, dbTime=12,diskTime=1
 
-2026-11-02 10:36:52,450 INFO [all-dump] submit all task for 1084395599043764224 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,743 INFO [all-dump] submit all task for 1084395599043764224 / 1092010675045146624, dbTime=9,diskTime=0
 
-2026-11-02 10:36:52,455 INFO [all-dump] submit all task for 1084395600696320000 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,753 INFO [all-dump] submit all task for 1084395600696320000 / 1092010675045146624, dbTime=10,diskTime=0
 
-2026-11-02 10:36:52,459 INFO [all-dump] submit all task for 1084395602097217536 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,761 INFO [all-dump] submit all task for 1084395602097217536 / 1092010675045146624, dbTime=8,diskTime=0
 
-2026-11-02 10:36:52,463 INFO [all-dump] submit all task for 1084395603808493568 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,769 INFO [all-dump] submit all task for 1084395603808493568 / 1092010675045146624, dbTime=8,diskTime=0
 
-2026-11-02 10:36:52,467 INFO [all-dump] submit all task for 1084395605586878464 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,777 INFO [all-dump] submit all task for 1084395605586878464 / 1092010675045146624, dbTime=8,diskTime=0
 
-2026-11-02 10:36:52,471 INFO [all-dump] submit all task for 1084395607000358912 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,783 INFO [all-dump] submit all task for 1084395607000358912 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 10:36:52,475 INFO [all-dump] submit all task for 1084395609131065344 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,790 INFO [all-dump] submit all task for 1084395609131065344 / 1092010675045146624, dbTime=7,diskTime=0
 
-2026-11-02 10:36:52,478 INFO [all-dump] submit all task for 1084395610867507200 / 1084804670716649472, dbTime=3,diskTime=0
+2026-11-18 14:23:19,797 INFO [all-dump] submit all task for 1084395610867507200 / 1092010675045146624, dbTime=7,diskTime=0
 
-2026-11-02 10:36:52,482 INFO [all-dump] submit all task for 1084395612847218688 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,804 INFO [all-dump] submit all task for 1084395612847218688 / 1092010675045146624, dbTime=7,diskTime=0
 
-2026-11-02 10:36:52,487 INFO [all-dump] submit all task for 1084395615250554880 / 1084804670716649472, dbTime=5,diskTime=0
+2026-11-18 14:23:19,810 INFO [all-dump] submit all task for 1084395615250554880 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 10:36:52,490 INFO [all-dump] submit all task for 1084395617729388544 / 1084804670716649472, dbTime=3,diskTime=0
+2026-11-18 14:23:19,816 INFO [all-dump] submit all task for 1084395617729388544 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 10:36:52,494 INFO [all-dump] submit all task for 1084395620761870336 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,822 INFO [all-dump] submit all task for 1084395620761870336 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 10:36:52,497 INFO [all-dump] submit all task for 1084395622737387520 / 1084804670716649472, dbTime=3,diskTime=0
+2026-11-18 14:23:19,826 INFO [all-dump] submit all task for 1084395622737387520 / 1092010675045146624, dbTime=4,diskTime=0
 
-2026-11-02 10:36:52,501 INFO [all-dump] submit all task for 1084395624679350272 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,830 INFO [all-dump] submit all task for 1084395624679350272 / 1092010675045146624, dbTime=4,diskTime=0
 
-2026-11-02 10:36:52,506 INFO [all-dump] submit all task for 1084395626638090240 / 1084804670716649472, dbTime=4,diskTime=1
+2026-11-18 14:23:19,838 INFO [all-dump] submit all task for 1084395626638090240 / 1092010675045146624, dbTime=6,diskTime=1
 
-2026-11-02 10:36:52,509 INFO [all-dump] submit all task for 1084395628324200448 / 1084804670716649472, dbTime=3,diskTime=0
+2026-11-18 14:23:19,846 INFO [all-dump] submit all task for 1084395628324200448 / 1092010675045146624, dbTime=8,diskTime=0
 
-2026-11-02 10:36:52,513 INFO [all-dump] submit all task for 1084395630148722688 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,853 INFO [all-dump] submit all task for 1084395630148722688 / 1092010675045146624, dbTime=7,diskTime=0
 
-2026-11-02 10:36:52,516 INFO [all-dump] submit all task for 1084395632891797504 / 1084804670716649472, dbTime=3,diskTime=0
+2026-11-18 14:23:19,863 INFO [all-dump] submit all task for 1084395632891797504 / 1092010675045146624, dbTime=10,diskTime=0
 
-2026-11-02 10:36:52,520 INFO [all-dump] submit all task for 1084395634863120384 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,868 INFO [all-dump] submit all task for 1084395634863120384 / 1092010675045146624, dbTime=4,diskTime=1
 
-2026-11-02 10:36:52,523 INFO [all-dump] submit all task for 1084395636440178688 / 1084804670716649472, dbTime=3,diskTime=0
+2026-11-18 14:23:19,874 INFO [all-dump] submit all task for 1084395636440178688 / 1092010675045146624, dbTime=5,diskTime=1
 
-2026-11-02 10:36:52,527 INFO [all-dump] submit all task for 1084395638600245248 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,880 INFO [all-dump] submit all task for 1084395638600245248 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 10:36:52,531 INFO [all-dump] submit all task for 1084395641913745408 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,886 INFO [all-dump] submit all task for 1084395641913745408 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 10:36:52,536 INFO [all-dump] submit all task for 1084395652869267456 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,892 INFO [all-dump] submit all task for 1084395652869267456 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 10:36:52,543 INFO [all-dump] submit all task for 1084395661983490048 / 1084804670716649472, dbTime=6,diskTime=0
+2026-11-18 14:23:19,898 INFO [all-dump] submit all task for 1084395661983490048 / 1092010675045146624, dbTime=5,diskTime=1
 
-2026-11-02 10:36:52,548 INFO [all-dump] submit all task for 1084395669164138496 / 1084804670716649472, dbTime=5,diskTime=0
+2026-11-18 14:23:19,904 INFO [all-dump] submit all task for 1084395669164138496 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 10:36:52,552 INFO [all-dump] submit all task for 1084395676508364800 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 14:23:19,910 INFO [all-dump] submit all task for 1084395676508364800 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 10:36:52,558 INFO [all-dump] submit all task for 1084395679008169984 / 1084804670716649472, dbTime=6,diskTime=0
+2026-11-18 14:23:19,914 INFO [all-dump] submit all task for 1084395679008169984 / 1092010675045146624, dbTime=4,diskTime=0
 
-2026-11-02 10:36:52,559 INFO [all-dump] submit all task for 1084804670716649472 / 1084804670716649472, dbTime=1,diskTime=0
+2026-11-18 14:23:19,919 INFO [all-dump] submit all task for 1092010675045146624 / 1092010675045146624, dbTime=3,diskTime=2
 
-2026-11-02 10:36:52,559 INFO [all-dump] wait 215 dump tasks to be finished
+2026-11-18 14:23:19,920 INFO [all-dump] wait 221 dump tasks to be finished
 
-2026-11-02 10:36:53,560 INFO success to  dump all config-info。
+2026-11-18 14:23:20,920 INFO success to  dump all config-info。
 
-2026-11-02 10:36:53,561 INFO start to clear all gray-config-info on startup.
+2026-11-18 14:23:20,921 INFO start to clear all gray-config-info on startup.
 
-2026-11-02 10:36:53,561 INFO clear all config-info-gray success.
+2026-11-18 14:23:20,921 INFO clear all config-info-gray success.
 
-2026-11-02 10:36:53,561 INFO clear all config-info-gray-tenant success.
+2026-11-18 14:23:20,921 INFO clear all config-info-gray-tenant success.
 
-2026-11-02 10:36:57,250 INFO notifyConnectTimeout:100
+2026-11-18 14:23:27,945 INFO notifyConnectTimeout:100
 
-2026-11-02 10:36:57,250 INFO notifySocketTimeout:200
+2026-11-18 14:23:27,945 INFO notifySocketTimeout:200
 
-2026-11-02 10:36:57,250 INFO isHealthCheck:true
+2026-11-18 14:23:27,945 INFO isHealthCheck:true
 
-2026-11-02 10:36:57,250 INFO maxHealthCheckFailCount:12
+2026-11-18 14:23:27,945 INFO maxHealthCheckFailCount:12
 
-2026-11-02 10:36:57,250 INFO maxContent:10485760
+2026-11-18 14:23:27,945 INFO maxContent:10485760
 
-2026-11-02 10:37:00,704 INFO notifyConnectTimeout:100
+2026-11-18 14:23:31,656 INFO notifyConnectTimeout:100
 
-2026-11-02 10:37:00,704 INFO notifySocketTimeout:200
+2026-11-18 14:23:31,656 INFO notifySocketTimeout:200
 
-2026-11-02 10:37:00,704 INFO isHealthCheck:true
+2026-11-18 14:23:31,656 INFO isHealthCheck:true
 
-2026-11-02 10:37:00,704 INFO maxHealthCheckFailCount:12
+2026-11-18 14:23:31,656 INFO maxHealthCheckFailCount:12
 
-2026-11-02 10:37:00,704 INFO maxContent:10485760
+2026-11-18 14:23:31,656 INFO maxContent:10485760
 
-2026-11-02 17:13:34,709 INFO notifyConnectTimeout:100
+2026-11-18 17:04:32,145 INFO notifyConnectTimeout:100
 
-2026-11-02 17:13:34,713 INFO notifySocketTimeout:200
+2026-11-18 17:04:32,149 INFO notifySocketTimeout:200
 
-2026-11-02 17:13:34,713 INFO isHealthCheck:true
+2026-11-18 17:04:32,149 INFO isHealthCheck:true
 
-2026-11-02 17:13:34,713 INFO maxHealthCheckFailCount:12
+2026-11-18 17:04:32,149 INFO maxHealthCheckFailCount:12
 
-2026-11-02 17:13:34,713 INFO maxContent:10485760
+2026-11-18 17:04:32,149 INFO maxContent:10485760
 
-2026-11-02 17:13:40,281 INFO All dump page size is set to 100 according to mem limit 1024 MB
+2026-11-18 17:04:40,778 INFO All dump page size is set to 100 according to mem limit 1024 MB
 
-2026-11-02 17:13:40,289 WARN DumpService start
+2026-11-18 17:04:40,787 WARN DumpService start
 
-2026-11-02 17:13:40,289 INFO start clear all config-info.
+2026-11-18 17:04:40,787 INFO start clear all config-info.
 
-2026-11-02 17:13:40,297 INFO clear all config-info success.
+2026-11-18 17:04:40,790 INFO clear all config-info success.
 
-2026-11-02 17:13:40,793 INFO clear all config-info-tenant success.
+2026-11-18 17:04:41,431 INFO clear all config-info-tenant success.
 
-2026-11-02 17:13:40,802 INFO start dump all config-info...
+2026-11-18 17:04:41,445 INFO start dump all config-info...
 
-2026-11-02 17:13:40,864 INFO [all-dump] submit all task for 1084395557776007168 / 1084804670716649472, dbTime=53,diskTime=9
+2026-11-18 17:04:41,559 INFO [all-dump] submit all task for 1084395557776007168 / 1092010675045146624, dbTime=93,diskTime=20
 
-2026-11-02 17:13:40,917 INFO [all-dump] submit all task for 1084395561752207360 / 1084804670716649472, dbTime=53,diskTime=0
+2026-11-18 17:04:41,653 INFO [all-dump] submit all task for 1084395561752207360 / 1092010675045146624, dbTime=93,diskTime=0
 
-2026-11-02 17:13:40,986 INFO [all-dump] submit all task for 1084395568085606401 / 1084804670716649472, dbTime=69,diskTime=0
+2026-11-18 17:04:41,732 INFO [all-dump] submit all task for 1084395568085606401 / 1092010675045146624, dbTime=79,diskTime=0
 
-2026-11-02 17:13:41,021 INFO [all-dump] submit all task for 1084395573370429440 / 1084804670716649472, dbTime=35,diskTime=0
+2026-11-18 17:04:41,781 INFO [all-dump] submit all task for 1084395573370429440 / 1092010675045146624, dbTime=47,diskTime=1
 
-2026-11-02 17:13:41,043 INFO [all-dump] submit all task for 1084395574972653569 / 1084804670716649472, dbTime=21,diskTime=1
+2026-11-18 17:04:41,821 INFO [all-dump] submit all task for 1084395574972653569 / 1092010675045146624, dbTime=38,diskTime=2
 
-2026-11-02 17:13:41,076 INFO [all-dump] submit all task for 1084395577241772034 / 1084804670716649472, dbTime=32,diskTime=1
+2026-11-18 17:04:41,879 INFO [all-dump] submit all task for 1084395577241772034 / 1092010675045146624, dbTime=56,diskTime=1
 
-2026-11-02 17:13:41,094 INFO [all-dump] submit all task for 1084395578894327808 / 1084804670716649472, dbTime=18,diskTime=0
+2026-11-18 17:04:41,900 INFO [all-dump] submit all task for 1084395578894327808 / 1092010675045146624, dbTime=21,diskTime=0
 
-2026-11-02 17:13:41,111 INFO [all-dump] submit all task for 1084395580798541824 / 1084804670716649472, dbTime=16,diskTime=0
+2026-11-18 17:04:41,915 INFO [all-dump] submit all task for 1084395580798541824 / 1092010675045146624, dbTime=15,diskTime=0
 
-2026-11-02 17:13:41,118 INFO [all-dump] submit all task for 1084395582274936832 / 1084804670716649472, dbTime=7,diskTime=0
+2026-11-18 17:04:41,927 INFO [all-dump] submit all task for 1084395582274936832 / 1092010675045146624, dbTime=11,diskTime=1
 
-2026-11-02 17:13:41,147 INFO [all-dump] submit all task for 1084395584594386944 / 1084804670716649472, dbTime=28,diskTime=0
+2026-11-18 17:04:41,966 INFO [all-dump] submit all task for 1084395584594386944 / 1092010675045146624, dbTime=39,diskTime=0
 
-2026-11-02 17:13:41,158 INFO [all-dump] submit all task for 1084395586066587648 / 1084804670716649472, dbTime=11,diskTime=0
+2026-11-18 17:04:41,981 INFO [all-dump] submit all task for 1084395586066587648 / 1092010675045146624, dbTime=15,diskTime=0
 
-2026-11-02 17:13:41,170 INFO [all-dump] submit all task for 1084395587190661120 / 1084804670716649472, dbTime=12,diskTime=0
+2026-11-18 17:04:41,997 INFO [all-dump] submit all task for 1084395587190661120 / 1092010675045146624, dbTime=16,diskTime=0
 
-2026-11-02 17:13:41,180 INFO [all-dump] submit all task for 1084395589015183361 / 1084804670716649472, dbTime=10,diskTime=0
+2026-11-18 17:04:42,008 INFO [all-dump] submit all task for 1084395589015183361 / 1092010675045146624, dbTime=11,diskTime=0
 
-2026-11-02 17:13:41,191 INFO [all-dump] submit all task for 1084395590797762560 / 1084804670716649472, dbTime=11,diskTime=0
+2026-11-18 17:04:42,023 INFO [all-dump] submit all task for 1084395590797762560 / 1092010675045146624, dbTime=14,diskTime=0
 
-2026-11-02 17:13:41,219 INFO [all-dump] submit all task for 1084395592928468995 / 1084804670716649472, dbTime=28,diskTime=0
+2026-11-18 17:04:42,046 INFO [all-dump] submit all task for 1084395592928468995 / 1092010675045146624, dbTime=23,diskTime=0
 
-2026-11-02 17:13:41,231 INFO [all-dump] submit all task for 1084395594346143744 / 1084804670716649472, dbTime=12,diskTime=0
+2026-11-18 17:04:42,062 INFO [all-dump] submit all task for 1084395594346143744 / 1092010675045146624, dbTime=16,diskTime=0
 
-2026-11-02 17:13:41,238 INFO [all-dump] submit all task for 1084395595776401408 / 1084804670716649472, dbTime=6,diskTime=1
+2026-11-18 17:04:42,069 INFO [all-dump] submit all task for 1084395595776401408 / 1092010675045146624, dbTime=7,diskTime=0
 
-2026-11-02 17:13:41,245 INFO [all-dump] submit all task for 1084395597609312256 / 1084804670716649472, dbTime=7,diskTime=0
+2026-11-18 17:04:42,076 INFO [all-dump] submit all task for 1084395597609312256 / 1092010675045146624, dbTime=7,diskTime=0
 
-2026-11-02 17:13:41,251 INFO [all-dump] submit all task for 1084395599043764224 / 1084804670716649472, dbTime=5,diskTime=1
+2026-11-18 17:04:42,082 INFO [all-dump] submit all task for 1084395599043764224 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 17:13:41,257 INFO [all-dump] submit all task for 1084395600696320000 / 1084804670716649472, dbTime=6,diskTime=0
+2026-11-18 17:04:42,089 INFO [all-dump] submit all task for 1084395600696320000 / 1092010675045146624, dbTime=7,diskTime=0
 
-2026-11-02 17:13:41,263 INFO [all-dump] submit all task for 1084395602097217536 / 1084804670716649472, dbTime=5,diskTime=0
+2026-11-18 17:04:42,096 INFO [all-dump] submit all task for 1084395602097217536 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 17:13:41,270 INFO [all-dump] submit all task for 1084395603808493568 / 1084804670716649472, dbTime=7,diskTime=0
+2026-11-18 17:04:42,103 INFO [all-dump] submit all task for 1084395603808493568 / 1092010675045146624, dbTime=6,diskTime=1
 
-2026-11-02 17:13:41,276 INFO [all-dump] submit all task for 1084395605586878464 / 1084804670716649472, dbTime=6,diskTime=0
+2026-11-18 17:04:42,108 INFO [all-dump] submit all task for 1084395605586878464 / 1092010675045146624, dbTime=5,diskTime=0
 
-2026-11-02 17:13:41,281 INFO [all-dump] submit all task for 1084395607000358912 / 1084804670716649472, dbTime=5,diskTime=0
+2026-11-18 17:04:42,114 INFO [all-dump] submit all task for 1084395607000358912 / 1092010675045146624, dbTime=5,diskTime=1
 
-2026-11-02 17:13:41,288 INFO [all-dump] submit all task for 1084395609131065344 / 1084804670716649472, dbTime=6,diskTime=1
+2026-11-18 17:04:42,120 INFO [all-dump] submit all task for 1084395609131065344 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 17:13:41,292 INFO [all-dump] submit all task for 1084395610867507200 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 17:04:42,128 INFO [all-dump] submit all task for 1084395610867507200 / 1092010675045146624, dbTime=8,diskTime=0
 
-2026-11-02 17:13:41,298 INFO [all-dump] submit all task for 1084395612847218688 / 1084804670716649472, dbTime=6,diskTime=0
+2026-11-18 17:04:42,135 INFO [all-dump] submit all task for 1084395612847218688 / 1092010675045146624, dbTime=7,diskTime=0
 
-2026-11-02 17:13:41,303 INFO [all-dump] submit all task for 1084395615250554880 / 1084804670716649472, dbTime=5,diskTime=0
+2026-11-18 17:04:42,143 INFO [all-dump] submit all task for 1084395615250554880 / 1092010675045146624, dbTime=8,diskTime=0
 
-2026-11-02 17:13:41,308 INFO [all-dump] submit all task for 1084395617729388544 / 1084804670716649472, dbTime=5,diskTime=0
+2026-11-18 17:04:42,149 INFO [all-dump] submit all task for 1084395617729388544 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 17:13:41,312 INFO [all-dump] submit all task for 1084395620761870336 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 17:04:42,155 INFO [all-dump] submit all task for 1084395620761870336 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 17:13:41,318 INFO [all-dump] submit all task for 1084395622737387520 / 1084804670716649472, dbTime=6,diskTime=0
+2026-11-18 17:04:42,160 INFO [all-dump] submit all task for 1084395622737387520 / 1092010675045146624, dbTime=5,diskTime=0
 
-2026-11-02 17:13:41,323 INFO [all-dump] submit all task for 1084395624679350272 / 1084804670716649472, dbTime=5,diskTime=0
+2026-11-18 17:04:42,165 INFO [all-dump] submit all task for 1084395624679350272 / 1092010675045146624, dbTime=5,diskTime=0
 
-2026-11-02 17:13:41,327 INFO [all-dump] submit all task for 1084395626638090240 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 17:04:42,175 INFO [all-dump] submit all task for 1084395626638090240 / 1092010675045146624, dbTime=9,diskTime=0
 
-2026-11-02 17:13:41,331 INFO [all-dump] submit all task for 1084395628324200448 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 17:04:42,180 INFO [all-dump] submit all task for 1084395628324200448 / 1092010675045146624, dbTime=5,diskTime=0
 
-2026-11-02 17:13:41,336 INFO [all-dump] submit all task for 1084395630148722688 / 1084804670716649472, dbTime=4,diskTime=1
+2026-11-18 17:04:42,186 INFO [all-dump] submit all task for 1084395630148722688 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 17:13:41,341 INFO [all-dump] submit all task for 1084395632891797504 / 1084804670716649472, dbTime=5,diskTime=0
+2026-11-18 17:04:42,191 INFO [all-dump] submit all task for 1084395632891797504 / 1092010675045146624, dbTime=5,diskTime=0
 
-2026-11-02 17:13:41,345 INFO [all-dump] submit all task for 1084395634863120384 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 17:04:42,195 INFO [all-dump] submit all task for 1084395634863120384 / 1092010675045146624, dbTime=3,diskTime=1
 
-2026-11-02 17:13:41,351 INFO [all-dump] submit all task for 1084395636440178688 / 1084804670716649472, dbTime=6,diskTime=0
+2026-11-18 17:04:42,199 INFO [all-dump] submit all task for 1084395636440178688 / 1092010675045146624, dbTime=4,diskTime=0
 
-2026-11-02 17:13:41,356 INFO [all-dump] submit all task for 1084395638600245248 / 1084804670716649472, dbTime=5,diskTime=0
+2026-11-18 17:04:42,207 INFO [all-dump] submit all task for 1084395638600245248 / 1092010675045146624, dbTime=8,diskTime=0
 
-2026-11-02 17:13:41,361 INFO [all-dump] submit all task for 1084395641913745408 / 1084804670716649472, dbTime=5,diskTime=0
+2026-11-18 17:04:42,213 INFO [all-dump] submit all task for 1084395641913745408 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 17:13:41,365 INFO [all-dump] submit all task for 1084395652869267456 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 17:04:42,219 INFO [all-dump] submit all task for 1084395652869267456 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 17:13:41,371 INFO [all-dump] submit all task for 1084395661983490048 / 1084804670716649472, dbTime=6,diskTime=0
+2026-11-18 17:04:42,227 INFO [all-dump] submit all task for 1084395661983490048 / 1092010675045146624, dbTime=8,diskTime=0
 
-2026-11-02 17:13:41,380 INFO [all-dump] submit all task for 1084395669164138496 / 1084804670716649472, dbTime=9,diskTime=0
+2026-11-18 17:04:42,232 INFO [all-dump] submit all task for 1084395669164138496 / 1092010675045146624, dbTime=5,diskTime=0
 
-2026-11-02 17:13:41,384 INFO [all-dump] submit all task for 1084395676508364800 / 1084804670716649472, dbTime=4,diskTime=0
+2026-11-18 17:04:42,237 INFO [all-dump] submit all task for 1084395676508364800 / 1092010675045146624, dbTime=5,diskTime=0
 
-2026-11-02 17:13:41,388 INFO [all-dump] submit all task for 1084395679008169984 / 1084804670716649472, dbTime=3,diskTime=1
+2026-11-18 17:04:42,243 INFO [all-dump] submit all task for 1084395679008169984 / 1092010675045146624, dbTime=6,diskTime=0
 
-2026-11-02 17:13:41,389 INFO [all-dump] submit all task for 1084804670716649472 / 1084804670716649472, dbTime=1,diskTime=0
+2026-11-18 17:04:42,245 INFO [all-dump] submit all task for 1092010675045146624 / 1092010675045146624, dbTime=2,diskTime=0
 
-2026-11-02 17:13:41,389 INFO [all-dump] wait 200 dump tasks to be finished
+2026-11-18 17:04:42,245 INFO [all-dump] wait 203 dump tasks to be finished
 
-2026-11-02 17:13:42,391 INFO success to  dump all config-info。
+2026-11-18 17:04:43,246 INFO success to  dump all config-info。
 
-2026-11-02 17:13:42,391 INFO start to clear all gray-config-info on startup.
+2026-11-18 17:04:43,246 INFO start to clear all gray-config-info on startup.
 
-2026-11-02 17:13:42,391 INFO clear all config-info-gray success.
+2026-11-18 17:04:43,246 INFO clear all config-info-gray success.
 
-2026-11-02 17:13:42,391 INFO clear all config-info-gray-tenant success.
+2026-11-18 17:04:43,246 INFO clear all config-info-gray-tenant success.
 
-2026-11-02 17:13:46,098 INFO notifyConnectTimeout:100
+2026-11-18 17:04:48,839 INFO notifyConnectTimeout:100
 
-2026-11-02 17:13:46,098 INFO notifySocketTimeout:200
+2026-11-18 17:04:48,839 INFO notifySocketTimeout:200
 
-2026-11-02 17:13:46,098 INFO isHealthCheck:true
+2026-11-18 17:04:48,839 INFO isHealthCheck:true
 
-2026-11-02 17:13:46,098 INFO maxHealthCheckFailCount:12
+2026-11-18 17:04:48,839 INFO maxHealthCheckFailCount:12
 
-2026-11-02 17:13:46,098 INFO maxContent:10485760
+2026-11-18 17:04:48,839 INFO maxContent:10485760
 
-2026-11-02 17:13:48,896 INFO notifyConnectTimeout:100
+2026-11-18 17:04:52,044 INFO notifyConnectTimeout:100
 
-2026-11-02 17:13:48,896 INFO notifySocketTimeout:200
+2026-11-18 17:04:52,044 INFO notifySocketTimeout:200
 
-2026-11-02 17:13:48,896 INFO isHealthCheck:true
+2026-11-18 17:04:52,044 INFO isHealthCheck:true
 
-2026-11-02 17:13:48,896 INFO maxHealthCheckFailCount:12
+2026-11-18 17:04:52,044 INFO maxHealthCheckFailCount:12
 
-2026-11-02 17:13:48,896 INFO maxContent:10485760
+2026-11-18 17:04:52,044 INFO maxContent:10485760
 
