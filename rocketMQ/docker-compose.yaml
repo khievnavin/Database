@@ -1,0 +1,160 @@
+# version: '3.8'
+# services:
+#   namesrv:
+#     image: apache/rocketmq:5.3.2
+#     container_name: rmqnamesrv
+#     ports:
+#       - 9876:9876
+#     networks:
+#       - rocketmq
+#     command: sh mqnamesrv
+#   broker:
+#     image: apache/rocketmq:5.3.2
+#     container_name: rmqbroker
+#     ports:
+#       - 10909:10909
+#       - 10911:10911
+#       - 10912:10912
+#     environment:
+#       - NAMESRV_ADDR=rmqnamesrv:9876
+#     depends_on:
+#       - namesrv
+#     networks:
+#       - rocketmq
+#     # command: sh mqbroker
+#     command: sh mqbroker -c /opt/rocketmq-5.3.2/conf/broker.conf
+#   proxy:
+#     image: apache/rocketmq:5.3.2
+#     container_name: rmqproxy
+#     networks:
+#       - rocketmq
+#     depends_on:
+#       - broker
+#       - namesrv
+#     ports:
+#       - 48080:8080
+#       - 48081:8081
+#     restart: on-failure
+#     environment:
+#       - NAMESRV_ADDR=rmqnamesrv:9876
+#     command: sh mqproxy
+#   dashboard:
+#     image: apacherocketmq/rocketmq-dashboard:2.1.0
+#     container_name: rmqdashboard
+#     ports:
+#       - 8088:8082
+#     environment:
+#       - JAVA_OPTS=-Drocketmq.namesrv.addr=rmqnamesrv:9876
+#     depends_on:
+#       - namesrv
+#       - broker
+#     restart: on-failure
+#     networks:
+#       - rocketmq
+# networks:
+#   rocketmq:
+#     driver: bridge
+
+
+# services:
+#   dashboard:
+#     image: apacherocketmq/rocketmq-dashboard:latest
+#     container_name: rmqdashboard
+#     environment:
+#       JAVA_OPTS: "-Drocketmq.namesrv.addr=namesrv:9876"
+#     ports:
+#       - "48082:8082"
+#     depends_on:
+#       - namesrv
+#     networks:
+#       - rocketmq
+#   namesrv:
+#     image: apache/rocketmq:5.3.2
+#     container_name: rmqnamesrv
+#     ports:
+#       - "9876:9876"
+#     networks:
+#       - rocketmq
+#     command: sh mqnamesrv
+#   broker:
+#     image: apache/rocketmq:5.3.2
+#     container_name: rmqbroker
+#     ports:
+#       - 10909:10909
+#       - 10911:10911
+#       - 10912:10912
+#     environment:
+#       - NAMESRV_ADDR=rmqnamesrv:9876
+#     depends_on:
+#       - namesrv
+#     networks:
+#       - rocketmq
+#     # need volume when custom config
+#     volumes:
+#       - ./broker.conf:/home/rocketmq/rocketmq-5.3.2/conf/broker.conf
+#     # with default config
+#     #command: sh mqbroker
+#     # with custom config
+#     command: sh mqbroker -c /home/rocketmq/rocketmq-5.3.2/conf/broker.conf
+#   proxy:
+#     image: apache/rocketmq:5.3.2
+#     container_name: rmqproxy
+#     networks:
+#       - rocketmq
+#     depends_on:
+#       - broker
+#       - namesrv
+#     ports:
+#       - 48080:8080
+#       - 48081:8081
+#     restart: on-failure
+#     environment:
+#       - NAMESRV_ADDR=rmqnamesrv:9876
+#     command: sh mqproxy
+# networks:
+#   rocketmq:
+#     driver: bridge
+
+
+
+services:
+  namesrv:
+    image: apache/rocketmq:5.3.2
+    container_name: rmqnamesrv
+    ports:
+      - "9876:9876"
+    networks:
+      - rocketmq
+    command: sh mqnamesrv
+
+  broker:
+    image: apache/rocketmq:5.3.2
+    container_name: rmqbroker
+    ports:
+      - "10909:10909"
+      - "10911:10911"
+      - "10912:10912"
+      - "48081:8081"      # gRPC proxy (only if you use the 5.x gRPC SDK)
+      - "48082:8082"     # dashboard, which shares this container's network
+    environment:
+      - NAMESRV_ADDR=rmqnamesrv:9876
+    depends_on:
+      - namesrv
+    networks:
+      - rocketmq
+    volumes:
+      - ./broker.conf:/home/rocketmq/rocketmq-5.3.2/conf/broker.conf
+    command: sh mqbroker --enable-proxy -c /home/rocketmq/rocketmq-5.3.2/conf/broker.conf
+
+  dashboard:
+    image: apacherocketmq/rocketmq-dashboard:latest
+    container_name: rmqdashboard
+    network_mode: "service:broker"
+    environment:
+      JAVA_OPTS: "-Drocketmq.namesrv.addr=rmqnamesrv:9876"
+    depends_on:
+      - broker
+
+networks:
+  rocketmq:
+    driver: bridge

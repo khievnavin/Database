@@ -1,112 +1,56 @@
-2026-11-18 14:23:14,703 INFO use local db service for init
+2026-11-30 17:06:28,030 INFO use local db service for init
 
-2026-11-18 14:23:15,633 WARN Lexical error at line 4, column 66.  Encountered: <EOF> after : "".
+2026-11-30 17:06:29,609 WARN Lexical error at line 4, column 66.  Encountered: <EOF> after : "".
 
-2026-11-18 14:23:15,637 WARN Syntax error: Encountered "*" at line 1, column 1.
+2026-11-30 17:06:29,616 WARN Syntax error: Encountered "*" at line 1, column 1.
 
-2026-11-18 14:23:15,719 WARN Table/View 'CONFIG_INFO' already exists in Schema 'NACOS'.
+2026-11-30 17:06:29,759 WARN Table/View 'CONFIG_INFO' already exists in Schema 'NACOS'.
 
-2026-11-18 14:23:15,824 WARN Table/View 'HIS_CONFIG_INFO' already exists in Schema 'NACOS'.
+2026-11-30 17:06:29,911 WARN Table/View 'HIS_CONFIG_INFO' already exists in Schema 'NACOS'.
 
-2026-11-18 14:23:15,879 WARN Table/View 'CONFIG_INFO_GRAY' already exists in Schema 'NACOS'.
+2026-11-30 17:06:29,981 WARN Table/View 'CONFIG_INFO_GRAY' already exists in Schema 'NACOS'.
 
-2026-11-18 14:23:15,930 WARN Table/View 'APP_LIST' already exists in Schema 'NACOS'.
+2026-11-30 17:06:30,041 WARN Table/View 'APP_LIST' already exists in Schema 'NACOS'.
 
-2026-11-18 14:23:15,965 WARN Table/View 'APP_CONFIGDATA_RELATION_SUBS' already exists in Schema 'NACOS'.
+2026-11-30 17:06:30,078 WARN Table/View 'APP_CONFIGDATA_RELATION_SUBS' already exists in Schema 'NACOS'.
 
-2026-11-18 14:23:16,006 WARN Table/View 'APP_CONFIGDATA_RELATION_PUBS' already exists in Schema 'NACOS'.
+2026-11-30 17:06:30,112 WARN Table/View 'APP_CONFIGDATA_RELATION_PUBS' already exists in Schema 'NACOS'.
 
-2026-11-18 14:23:16,048 WARN Table/View 'CONFIG_TAGS_RELATION' already exists in Schema 'NACOS'.
+2026-11-30 17:06:30,137 WARN Table/View 'CONFIG_TAGS_RELATION' already exists in Schema 'NACOS'.
 
-2026-11-18 14:23:16,112 WARN Table/View 'GROUP_CAPACITY' already exists in Schema 'NACOS'.
+2026-11-30 17:06:30,250 WARN Table/View 'GROUP_CAPACITY' already exists in Schema 'NACOS'.
 
-2026-11-18 14:23:16,155 WARN Table/View 'TENANT_CAPACITY' already exists in Schema 'NACOS'.
+2026-11-30 17:06:30,302 WARN Table/View 'TENANT_CAPACITY' already exists in Schema 'NACOS'.
 
-2026-11-18 14:23:16,199 WARN Table/View 'TENANT_INFO' already exists in Schema 'NACOS'.
+2026-11-30 17:06:30,352 WARN Table/View 'TENANT_INFO' already exists in Schema 'NACOS'.
 
-2026-11-18 14:23:16,241 WARN Table/View 'USERS' already exists in Schema 'NACOS'.
+2026-11-30 17:06:30,420 WARN Table/View 'USERS' already exists in Schema 'NACOS'.
 
-2026-11-18 14:23:16,276 WARN Table/View 'ROLES' already exists in Schema 'NACOS'.
+2026-11-30 17:06:30,480 WARN Table/View 'ROLES' already exists in Schema 'NACOS'.
 
-2026-11-18 14:23:16,309 WARN Table/View 'PERMISSIONS' already exists in Schema 'NACOS'.
+2026-11-30 17:06:30,532 WARN Table/View 'PERMISSIONS' already exists in Schema 'NACOS'.
 
-2026-11-18 14:23:16,326 WARN Column 'SRC_IP' already exists in Table/View '"NACOS"."HIS_CONFIG_INFO"'.
+2026-11-30 17:06:30,568 WARN Column 'SRC_IP' already exists in Table/View '"NACOS"."HIS_CONFIG_INFO"'.
 
-2026-11-18 14:23:16,331 WARN Column 'SRC_IP' already exists in Table/View '"NACOS"."CONFIG_INFO"'.
+2026-11-30 17:06:30,577 WARN Column 'SRC_IP' already exists in Table/View '"NACOS"."CONFIG_INFO"'.
 
-2026-11-18 14:23:16,336 WARN Column 'PUBLISH_TYPE' already exists in Table/View '"NACOS"."HIS_CONFIG_INFO"'.
+2026-11-30 17:06:30,587 WARN Column 'PUBLISH_TYPE' already exists in Table/View '"NACOS"."HIS_CONFIG_INFO"'.
 
-2026-11-18 14:23:16,342 WARN Column 'EXT_INFO' already exists in Table/View '"NACOS"."HIS_CONFIG_INFO"'.
+2026-11-30 17:06:30,594 WARN Column 'EXT_INFO' already exists in Table/View '"NACOS"."HIS_CONFIG_INFO"'.
 
-2026-11-18 14:23:16,346 WARN Column 'GRAY_NAME' already exists in Table/View '"NACOS"."HIS_CONFIG_INFO"'.
+2026-11-30 17:06:30,598 WARN Column 'GRAY_NAME' already exists in Table/View '"NACOS"."HIS_CONFIG_INFO"'.
 
-2026-11-18 14:23:16,378 WARN Table/View 'PIPELINE_EXECUTION' already exists in Schema 'NACOS'.
+2026-11-30 17:06:30,640 WARN Table/View 'PIPELINE_EXECUTION' already exists in Schema 'NACOS'.
 
-2026-11-18 14:23:16,411 WARN Table/View 'AI_RESOURCE' already exists in Schema 'NACOS'.
+2026-11-30 17:06:30,668 WARN Table/View 'AI_RESOURCE' already exists in Schema 'NACOS'.
 
-2026-11-18 14:23:16,460 WARN Table/View 'AI_RESOURCE_VERSION' already exists in Schema 'NACOS'.
+2026-11-30 17:06:30,715 WARN Table/View 'AI_RESOURCE_VERSION' already exists in Schema 'NACOS'.
 
-2026-11-18 14:23:16,472 INFO use StandaloneDatabaseOperateImpl
+2026-11-30 17:06:30,730 INFO use StandaloneDatabaseOperateImpl
 
-2026-11-18 14:23:17,456 ERROR [db-error] DataAccessException : caused: StatementCallback; bad SQL grammar [SELECT COUNT(*) FROM config_info_beta ];caused: Table/View 'CONFIG_INFO_BETA' does not exist.;caused: Table/View 'CONFIG_INFO_BETA' does not exist.;
+2026-11-30 17:06:32,340 ERROR [db-error] DataAccessException : caused: StatementCallback; bad SQL grammar [SELECT COUNT(*) FROM config_info_beta ];caused: Table/View 'CONFIG_INFO_BETA' does not exist.;caused: Table/View 'CONFIG_INFO_BETA' does not exist.;
 
-2026-11-18 14:23:30,673 ERROR [db-error] DataAccessException : caused: StatementCallback; bad SQL grammar [SELECT COUNT(*) FROM config_info_beta ];caused: Table/View 'CONFIG_INFO_BETA' does not exist.;caused: Table/View 'CONFIG_INFO_BETA' does not exist.;
+2026-11-30 17:06:49,837 ERROR [db-error] DataAccessException : caused: StatementCallback; bad SQL grammar [SELECT COUNT(*) FROM config_info_beta ];caused: Table/View 'CONFIG_INFO_BETA' does not exist.;caused: Table/View 'CONFIG_INFO_BETA' does not exist.;
 
-2026-11-18 14:23:32,467 ERROR [db-error] DataAccessException : caused: StatementCallback; bad SQL grammar [SELECT COUNT(*) FROM config_info_beta ];caused: Table/View 'CONFIG_INFO_BETA' does not exist.;caused: Table/View 'CONFIG_INFO_BETA' does not exist.;
-
-2026-11-18 17:04:37,560 INFO use local db service for init
-
-2026-11-18 17:04:38,477 WARN Lexical error at line 4, column 66.  Encountered: <EOF> after : "".
-
-2026-11-18 17:04:38,482 WARN Syntax error: Encountered "*" at line 1, column 1.
-
-2026-11-18 17:04:38,566 WARN Table/View 'CONFIG_INFO' already exists in Schema 'NACOS'.
-
-2026-11-18 17:04:38,672 WARN Table/View 'HIS_CONFIG_INFO' already exists in Schema 'NACOS'.
-
-2026-11-18 17:04:38,731 WARN Table/View 'CONFIG_INFO_GRAY' already exists in Schema 'NACOS'.
-
-2026-11-18 17:04:38,775 WARN Table/View 'APP_LIST' already exists in Schema 'NACOS'.
-
-2026-11-18 17:04:38,804 WARN Table/View 'APP_CONFIGDATA_RELATION_SUBS' already exists in Schema 'NACOS'.
-
-2026-11-18 17:04:38,832 WARN Table/View 'APP_CONFIGDATA_RELATION_PUBS' already exists in Schema 'NACOS'.
-
-2026-11-18 17:04:38,858 WARN Table/View 'CONFIG_TAGS_RELATION' already exists in Schema 'NACOS'.
-
-2026-11-18 17:04:38,888 WARN Table/View 'GROUP_CAPACITY' already exists in Schema 'NACOS'.
-
-2026-11-18 17:04:38,916 WARN Table/View 'TENANT_CAPACITY' already exists in Schema 'NACOS'.
-
-2026-11-18 17:04:38,944 WARN Table/View 'TENANT_INFO' already exists in Schema 'NACOS'.
-
-2026-11-18 17:04:38,973 WARN Table/View 'USERS' already exists in Schema 'NACOS'.
-
-2026-11-18 17:04:38,996 WARN Table/View 'ROLES' already exists in Schema 'NACOS'.
-
-2026-11-18 17:04:39,017 WARN Table/View 'PERMISSIONS' already exists in Schema 'NACOS'.
-
-2026-11-18 17:04:39,036 WARN Column 'SRC_IP' already exists in Table/View '"NACOS"."HIS_CONFIG_INFO"'.
-
-2026-11-18 17:04:39,042 WARN Column 'SRC_IP' already exists in Table/View '"NACOS"."CONFIG_INFO"'.
-
-2026-11-18 17:04:39,045 WARN Column 'PUBLISH_TYPE' already exists in Table/View '"NACOS"."HIS_CONFIG_INFO"'.
-
-2026-11-18 17:04:39,050 WARN Column 'EXT_INFO' already exists in Table/View '"NACOS"."HIS_CONFIG_INFO"'.
-
-2026-11-18 17:04:39,054 WARN Column 'GRAY_NAME' already exists in Table/View '"NACOS"."HIS_CONFIG_INFO"'.
-
-2026-11-18 17:04:39,077 WARN Table/View 'PIPELINE_EXECUTION' already exists in Schema 'NACOS'.
-
-2026-11-18 17:04:39,110 WARN Table/View 'AI_RESOURCE' already exists in Schema 'NACOS'.
-
-2026-11-18 17:04:39,159 WARN Table/View 'AI_RESOURCE_VERSION' already exists in Schema 'NACOS'.
-
-2026-11-18 17:04:39,176 INFO use StandaloneDatabaseOperateImpl
-
-2026-11-18 17:04:40,110 ERROR [db-error] DataAccessException : caused: StatementCallback; bad SQL grammar [SELECT COUNT(*) FROM config_info_beta ];caused: Table/View 'CONFIG_INFO_BETA' does not exist.;caused: Table/View 'CONFIG_INFO_BETA' does not exist.;
-
-2026-11-18 17:04:51,223 ERROR [db-error] DataAccessException : caused: StatementCallback; bad SQL grammar [SELECT COUNT(*) FROM config_info_beta ];caused: Table/View 'CONFIG_INFO_BETA' does not exist.;caused: Table/View 'CONFIG_INFO_BETA' does not exist.;
-
-2026-11-18 17:04:52,815 ERROR [db-error] DataAccessException : caused: StatementCallback; bad SQL grammar [SELECT COUNT(*) FROM config_info_beta ];caused: Table/View 'CONFIG_INFO_BETA' does not exist.;caused: Table/View 'CONFIG_INFO_BETA' does not exist.;
+2026-11-30 17:06:52,285 ERROR [db-error] DataAccessException : caused: StatementCallback; bad SQL grammar [SELECT COUNT(*) FROM config_info_beta ];caused: Table/View 'CONFIG_INFO_BETA' does not exist.;caused: Table/View 'CONFIG_INFO_BETA' does not exist.;
 

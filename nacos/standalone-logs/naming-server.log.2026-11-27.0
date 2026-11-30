@@ -1,0 +1,66 @@
+2026-11-27 17:06:12,655 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.CmdbSelectorContextBuilder) contextType(CMDB) successfully.
+
+2026-11-27 17:06:12,655 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.NoneSelectorContextBuilder) contextType(NONE) successfully.
+
+2026-11-27 17:06:12,655 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.LabelSelector) type(label) contextType(CMDB) successfully.
+
+2026-11-27 17:06:12,656 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.NoneSelector) type(none) contextType(NONE) successfully.
+
+2026-11-27 17:17:02,303 INFO Client connection 1795771022280_172.22.0.1_48448 connect
+
+2026-11-27 17:17:02,350 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=0}, 1795771022280_172.22.0.1_48448
+
+2026-11-27 17:17:02,359 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type ADD_SERVICE 
+
+2026-11-27 17:17:06,062 INFO Client connection 1795771026049_172.22.0.1_48464 connect
+
+2026-11-27 17:17:06,091 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=0}, 1795771026049_172.22.0.1_48464
+
+2026-11-27 17:17:06,091 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type ADD_SERVICE 
+
+2026-11-27 17:17:10,111 INFO Client connection 1795771030094_172.22.0.1_48466 connect
+
+2026-11-27 17:17:10,146 INFO Client change for service Service{namespace='dev', group='DEFAULT_GROUP', name='customer-service', ephemeral=true, revision=0}, 1795771030094_172.22.0.1_48466
+
+2026-11-27 17:17:10,147 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@customer-service,changed type ADD_SERVICE 
+
+2026-11-27 17:17:53,674 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}, 1795771022280_172.22.0.1_48448
+
+2026-11-27 17:17:53,675 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@gateway-service,changed type DELETE_SERVICE 
+
+2026-11-27 17:17:53,696 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='customer-service', ephemeral=true, revision=1}, 1795771030094_172.22.0.1_48466
+
+2026-11-27 17:17:53,696 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@customer-service,changed type DELETE_SERVICE 
+
+2026-11-27 17:17:53,697 INFO Client remove for service Service{namespace='dev', group='DEFAULT_GROUP', name='user-service', ephemeral=true, revision=1}, 1795771026049_172.22.0.1_48464
+
+2026-11-27 17:17:53,698 WARN [fuzzy-watch] service change matched,service key dev@@DEFAULT_GROUP@@user-service,changed type DELETE_SERVICE 
+
+2026-11-27 17:17:53,698 INFO Client connection 1795771022280_172.22.0.1_48448 disconnect, remove instances and subscribers
+
+2026-11-27 17:17:53,717 INFO Client connection 1795771026049_172.22.0.1_48464 disconnect, remove instances and subscribers
+
+2026-11-27 17:17:53,718 INFO Client connection 1795771030094_172.22.0.1_48466 disconnect, remove instances and subscribers
+
+2026-11-27 17:19:10,578 WARN namespace : dev, [DEFAULT_GROUP@@customer-service] services are automatically cleaned
+
+2026-11-27 17:19:10,579 WARN namespace : dev, [DEFAULT_GROUP@@user-service] services are automatically cleaned
+
+2026-11-27 17:19:10,579 WARN namespace : dev, [DEFAULT_GROUP@@gateway-service] services are automatically cleaned
+
+2026-11-27 19:07:44,632 INFO [NamingServerHttpClientManager] Start destroying HTTP-Client
+
+2026-11-27 19:07:44,664 INFO [NamingServerHttpClientManager] Completed destruction of HTTP-Client
+
+2026-11-27 19:07:45,306 ERROR [HEALTH-CHECK-V2] error while processing NIO task
+
+java.lang.InterruptedException
+	at java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1686)
+	at java.base/java.util.concurrent.LinkedBlockingQueue.poll(LinkedBlockingQueue.java:460)
+	at com.alibaba.nacos.naming.healthcheck.v2.processor.TcpHealthCheckProcessor.processTask(TcpHealthCheckProcessor.java:126)
+	at com.alibaba.nacos.naming.healthcheck.v2.processor.TcpHealthCheckProcessor.run(TcpHealthCheckProcessor.java:143)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)

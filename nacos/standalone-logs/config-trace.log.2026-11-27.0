@@ -1,0 +1,11 @@
+2026-11-27 17:06:17,927|51ed86cddfef|nacos.ai.skills.bootstrap|nacos_internal|public|null|1795770377904|51ed86cddfef|persist|pub|-1|00d15c32015fb366868124fdf831f06d
+2026-11-27 17:06:18,048|51ed86cddfef|nacos.ai.skills.bootstrap|nacos_internal|public|null|1795770377904|172.22.0.2|dump|ok|143|13
+2026-11-27 17:06:18,174|51ed86cddfef|nacos.ai.skills.bootstrap|nacos_internal|public|null|1795770378174|null|persist|remove|-1|null
+2026-11-27 17:06:18,251|51ed86cddfef|nacos.ai.skills.bootstrap|nacos_internal|public|null|1795770378174|172.22.0.2|dump|remove-ok|77|0
+2026-11-27 17:16:54,392|51ed86cddfef|gateway-service.yaml|DEFAULT_GROUP|dev|null|-1|pull|not-found|-1|172.23.112.1|false|grpc
+2026-11-27 17:16:54,478|51ed86cddfef|user-service.yaml|DEFAULT_GROUP|dev|null|-1|pull|not-found|-1|172.23.112.1|false|grpc
+2026-11-27 17:16:54,714|51ed86cddfef|customer-service|DEFAULT_GROUP|dev|null|1791971641473|pull|ok|3799373241|172.23.112.1|false|grpc
+2026-11-27 17:17:01,578|51ed86cddfef|sentinel-degrade|DEFAULT_GROUP|dev|null|1793786395039|pull|ok|1984626539|172.23.112.1|false|grpc
+2026-11-27 17:17:01,693|51ed86cddfef|sentinel-flow|DEFAULT_GROUP|dev|null|1793786770986|pull|ok|1984250707|172.23.112.1|false|grpc
+2026-11-27 17:17:02,909|51ed86cddfef|sentinel-degrade|DEFAULT_GROUP|dev|null|1793786395039|pull|ok|1984627870|172.23.112.1|false|grpc
+2026-11-27 17:17:02,930|51ed86cddfef|sentinel-flow|DEFAULT_GROUP|dev|null|1793786770986|pull|ok|1984251944|172.23.112.1|false|grpc
