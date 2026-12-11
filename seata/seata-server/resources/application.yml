@@ -1,0 +1,34 @@
+server:
+  port: 8091
+
+spring:
+  application:
+    name: seata-server
+  main:
+    web-application-type: none
+
+logging:
+  config: classpath:logback-spring.xml
+  file:
+    path: ${log.home:${user.home}/logs/seata}
+
+seata:
+  config:
+    type: file
+  registry:
+    type: seata
+    seata:
+      server-addr: seata-naming-server:8081
+      cluster: default
+      namespace: public
+      username: admin          # must match the console credentials below
+      password: qwer
+  store:
+    mode: db
+    db:
+      datasource: druid
+      db-type: postgresql
+      driver-class-name: org.postgresql.Driver
+      url: jdbc:postgresql://ecommerce_pg:5432/db_order
+      user: ecommerce_usr
+      password: qwerqwer

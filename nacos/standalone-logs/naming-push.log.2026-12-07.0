@@ -1,0 +1,180 @@
+2026-12-07 15:33:20,585 INFO [PUSH] Task merge for Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}
+
+2026-12-07 15:33:20,983 INFO [PUSH-SUCC] 17ms, all delay time 523ms, SLA 529ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 15:33:51,231 INFO [PUSH-SUCC] 7ms, all delay time 563ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=1}, originalSize=1, DataSize=1
+
+2026-12-07 15:36:21,220 INFO [PUSH-SUCC] 4ms, all delay time 554ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=1}, originalSize=1, DataSize=1
+
+2026-12-07 15:39:21,370 INFO [PUSH-SUCC] 5ms, all delay time 601ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=2}, originalSize=0, DataSize=0
+
+2026-12-07 15:39:21,374 INFO [PUSH-SUCC] 9ms, all delay time 605ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=2}, originalSize=0, DataSize=0
+
+2026-12-07 15:39:26,385 ERROR [PUSH-FAIL] 5020ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=2}, reason=Timeout After 5000 milliseconds, requestId=6, connectionId=1796629160753_172.22.0.1_44502, target=172.26.192.1
+
+2026-12-07 15:39:26,386 ERROR Reason detail: 
+
+java.util.concurrent.TimeoutException: Timeout After 5000 milliseconds, requestId=6, connectionId=1796629160753_172.22.0.1_44502
+	at com.alibaba.nacos.api.remote.DefaultRequestFuture$TimeoutHandler.run(DefaultRequestFuture.java:198)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-07 15:39:27,397 INFO [PUSH-SUCC] 5ms, all delay time 1011ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=2}, originalSize=0, DataSize=0
+
+2026-12-07 15:39:40,742 INFO [PUSH] Task merge for Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=3}
+
+2026-12-07 15:39:41,240 INFO [PUSH-SUCC] 24ms, all delay time 563ms, SLA 563ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=3}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 15:39:41,321 INFO [PUSH-SUCC] 5ms, all delay time 579ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=2}, originalSize=0, DataSize=0
+
+2026-12-07 15:39:41,323 INFO [PUSH-SUCC] 7ms, all delay time 581ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=2}, originalSize=0, DataSize=0
+
+2026-12-07 15:39:43,133 INFO [PUSH-SUCC] 15ms, all delay time 520ms, SLA 520ms, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=3}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 15:39:44,452 INFO [PUSH-SUCC] 32ms, all delay time 607ms, SLA 607ms, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=3}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 15:43:11,437 INFO [PUSH-SUCC] 5ms, all delay time 537ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=4}, originalSize=0, DataSize=0
+
+2026-12-07 15:43:11,439 INFO [PUSH-SUCC] 7ms, all delay time 539ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=4}, originalSize=0, DataSize=0
+
+2026-12-07 15:43:16,432 ERROR [PUSH-FAIL] 5000ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=4}, reason=Timeout After 5000 milliseconds, requestId=14, connectionId=1796629390887_172.22.0.1_43304, target=172.26.192.1
+
+2026-12-07 15:43:16,432 ERROR Reason detail: 
+
+java.util.concurrent.TimeoutException: Timeout After 5000 milliseconds, requestId=14, connectionId=1796629390887_172.22.0.1_43304
+	at com.alibaba.nacos.api.remote.DefaultRequestFuture$TimeoutHandler.run(DefaultRequestFuture.java:198)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-07 15:43:17,449 INFO [PUSH-SUCC] 10ms, all delay time 1017ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=4}, originalSize=0, DataSize=0
+
+2026-12-07 15:43:27,437 INFO [PUSH] Task merge for Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=5}
+
+2026-12-07 15:43:27,967 INFO [PUSH-SUCC] 10ms, all delay time 530ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=4}, originalSize=0, DataSize=0
+
+2026-12-07 15:43:27,972 INFO [PUSH-SUCC] 15ms, all delay time 535ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=4}, originalSize=0, DataSize=0
+
+2026-12-07 15:43:28,001 INFO [PUSH-SUCC] 43ms, all delay time 617ms, SLA 617ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=5}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 15:43:32,187 INFO [PUSH-SUCC] 21ms, all delay time 596ms, SLA 597ms, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=5}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 15:43:36,096 INFO [PUSH-SUCC] 25ms, all delay time 576ms, SLA 576ms, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=5}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 17:15:40,637 INFO [PUSH] Task merge for Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}
+
+2026-12-07 17:15:41,098 INFO [PUSH-SUCC] 29ms, all delay time 558ms, SLA 561ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 17:16:11,358 INFO [PUSH-SUCC] 8ms, all delay time 578ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=1}, originalSize=1, DataSize=1
+
+2026-12-07 17:16:11,363 INFO [PUSH-SUCC] 13ms, all delay time 581ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=1}, originalSize=1, DataSize=1
+
+2026-12-07 19:00:18,263 INFO [PUSH] Task merge for Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=3}
+
+2026-12-07 19:00:18,803 INFO [PUSH-SUCC] 8ms, all delay time 539ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=2}, originalSize=0, DataSize=0
+
+2026-12-07 19:00:18,805 INFO [PUSH-SUCC] 10ms, all delay time 541ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=3}, originalSize=1, DataSize=1
+
+2026-12-07 19:00:23,796 ERROR [PUSH-FAIL] 5001ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=3}, reason=Timeout After 5000 milliseconds, requestId=6, connectionId=1796641218178_172.22.0.1_60992, target=172.26.192.1
+
+2026-12-07 19:00:23,797 ERROR Reason detail: 
+
+java.util.concurrent.TimeoutException: Timeout After 5000 milliseconds, requestId=6, connectionId=1796641218178_172.22.0.1_60992
+	at com.alibaba.nacos.api.remote.DefaultRequestFuture$TimeoutHandler.run(DefaultRequestFuture.java:198)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-07 19:00:24,807 INFO [PUSH-SUCC] 5ms, all delay time 1005ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=3}, originalSize=1, DataSize=1
+
+2026-12-07 19:03:01,626 INFO [PUSH-SUCC] 17ms, all delay time 595ms, SLA 595ms, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=1}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:11:30,408 INFO [PUSH-SUCC] 16ms, all delay time 525ms, SLA 525ms, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=2}, originalSize=0, DataSize=0, target=172.26.192.1
+
+2026-12-07 19:11:50,331 INFO [PUSH-SUCC] 18ms, all delay time 604ms, SLA 604ms, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=3}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:19:42,827 INFO [PUSH] Task merge for Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=5}
+
+2026-12-07 19:19:43,311 INFO [PUSH-SUCC] 21ms, all delay time 531ms, SLA 531ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=5}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:19:43,395 INFO [PUSH-SUCC] 5ms, all delay time 568ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=4}, originalSize=0, DataSize=0
+
+2026-12-07 19:19:43,397 INFO [PUSH-SUCC] 7ms, all delay time 569ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=4}, originalSize=0, DataSize=0
+
+2026-12-07 19:19:46,198 INFO [PUSH-SUCC] 16ms, all delay time 586ms, SLA 586ms, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=5}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:21:02,830 INFO [PUSH-SUCC] 19ms, all delay time 539ms, SLA 539ms, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=5}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:24:43,953 INFO [PUSH] Task merge for Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=7}
+
+2026-12-07 19:24:44,450 INFO [PUSH-SUCC] 43ms, all delay time 544ms, SLA 544ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=7}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:24:44,513 INFO [PUSH-SUCC] 6ms, all delay time 559ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=6}, originalSize=0, DataSize=0
+
+2026-12-07 19:24:44,516 INFO [PUSH-SUCC] 9ms, all delay time 562ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=6}, originalSize=0, DataSize=0
+
+2026-12-07 19:24:53,348 INFO [PUSH-SUCC] 25ms, all delay time 595ms, SLA 595ms, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=7}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:24:58,343 INFO [PUSH-SUCC] 14ms, all delay time 540ms, SLA 540ms, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=7}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:36:34,987 INFO [PUSH] Task merge for Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=9}
+
+2026-12-07 19:36:35,541 INFO [PUSH-SUCC] 23ms, all delay time 554ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=8}, originalSize=0, DataSize=0
+
+2026-12-07 19:36:35,546 INFO [PUSH-SUCC] 28ms, all delay time 559ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=8}, originalSize=0, DataSize=0
+
+2026-12-07 19:36:35,570 INFO [PUSH-SUCC] 52ms, all delay time 626ms, SLA 626ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=9}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:36:38,840 INFO [PUSH-SUCC] 18ms, all delay time 559ms, SLA 560ms, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=9}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:36:40,236 INFO [PUSH-SUCC] 13ms, all delay time 592ms, SLA 592ms, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=9}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:48:03,706 INFO [PUSH] Task merge for Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=11}
+
+2026-12-07 19:48:04,170 INFO [PUSH-SUCC] 32ms, all delay time 543ms, SLA 543ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=11}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:48:04,248 INFO [PUSH-SUCC] 10ms, all delay time 542ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=10}, originalSize=0, DataSize=0
+
+2026-12-07 19:48:04,253 INFO [PUSH-SUCC] 15ms, all delay time 546ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=10}, originalSize=0, DataSize=0
+
+2026-12-07 19:48:07,364 INFO [PUSH-SUCC] 22ms, all delay time 526ms, SLA 527ms, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=11}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:48:08,058 INFO [PUSH-SUCC] 15ms, all delay time 600ms, SLA 601ms, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=11}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:56:28,448 INFO [PUSH] Task merge for Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=13}
+
+2026-12-07 19:56:28,964 INFO [PUSH-SUCC] 22ms, all delay time 573ms, SLA 573ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=13}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:56:29,047 INFO [PUSH-SUCC] 5ms, all delay time 599ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=12}, originalSize=0, DataSize=0
+
+2026-12-07 19:56:29,049 INFO [PUSH-SUCC] 7ms, all delay time 601ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=12}, originalSize=0, DataSize=0
+
+2026-12-07 19:56:31,764 INFO [PUSH-SUCC] 17ms, all delay time 568ms, SLA 568ms, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=13}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:56:34,967 INFO [PUSH-SUCC] 16ms, all delay time 541ms, SLA 541ms, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=13}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:59:48,829 INFO [PUSH] Task merge for Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=15}
+
+2026-12-07 19:59:49,301 INFO [PUSH-SUCC] 22ms, all delay time 535ms, SLA 535ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=15}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 19:59:49,387 INFO [PUSH-SUCC] 8ms, all delay time 561ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=14}, originalSize=0, DataSize=0
+
+2026-12-07 19:59:49,392 INFO [PUSH-SUCC] 12ms, all delay time 565ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=15}, originalSize=1, DataSize=1
+
+2026-12-07 19:59:52,801 INFO [PUSH-SUCC] 18ms, all delay time 547ms, SLA 547ms, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=15}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 23:50:47,782 INFO [PUSH] Task merge for Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}
+
+2026-12-07 23:50:48,261 INFO [PUSH-SUCC] 16ms, all delay time 556ms, SLA 560ms, Service{namespace='dev', group='DEFAULT_GROUP', name='gateway-service', ephemeral=true, revision=1}, originalSize=1, DataSize=1, target=172.26.192.1
+
+2026-12-07 23:51:18,463 INFO [PUSH-SUCC] 6ms, all delay time 584ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='payment-service', ephemeral=true, revision=1}, originalSize=1, DataSize=1
+
+2026-12-07 23:51:18,466 INFO [PUSH-SUCC] 9ms, all delay time 587ms for subscriber 172.26.192.1, Service{namespace='dev', group='DEFAULT_GROUP', name='order-service', ephemeral=true, revision=1}, originalSize=1, DataSize=1
+

@@ -1,0 +1,34 @@
+services:
+  seata-naming-server:
+    image: apache/seata-naming-server:2.6.0.jdk25
+    container_name: seata-naming-server
+    hostname: seata-naming-server
+    ports:
+      - "38081:8081"            # Web UI + registry
+    environment:
+      - SERVER_PORT=8081
+      - TZ=Asia/Shanghai
+      - CONSOLE_USER_USERNAME=admin
+      - CONSOLE_USER_PASSWORD=qwer
+    restart: unless-stopped
+    networks:
+      - ecommerce-net
+  seata-server:
+    image: apache/seata-server:2.6.0
+    container_name: seata-server
+    depends_on:
+      - seata-naming-server
+    ports:
+      - "8091:8091"
+    environment:
+      - STORE_MODE=db
+      - SEATA_PORT=8091
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./seata-server/resources:/seata-server/resources
+      - ./sessionStore:/seata-server/sessionStore
+    networks:
+      - ecommerce-net
+networks:
+  ecommerce-net:
+    external: true
