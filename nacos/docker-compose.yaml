@@ -17,3 +17,9 @@ services:
       - "8080:8080"
       - "8848:8848"
       - "9848:9848"
+    networks:
+      - ecommerce-net
+
+networks:
+  ecommerce-net:
+    external: true

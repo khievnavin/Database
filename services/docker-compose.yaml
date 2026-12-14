@@ -1,0 +1,149 @@
+# All ecommerce microservices.
+# Each service: ./<service>/Dockerfile + the jar copied in by ./copy-jars.sh
+# Host port == container port == server.port (so Prometheus / Nacos / you all use the same port).
+#
+# Infra (already running in other compose projects) is reached by:
+#   - container name on ecommerce-net : nacos-server, ecommerce_pg, seata-server, prometheus
+#   - host.docker.internal            : keycloak (8180), rocketmq namesrv (9876), redis (6379), sentinel dashboard (8081)
+
+x-common-env: &common-env
+  SPRING_PROFILES_ACTIVE: dev
+  SPRING_CLOUD_NACOS_SERVER-ADDR: nacos-server:8848
+  SPRING_CLOUD_SENTINEL_TRANSPORT_DASHBOARD: host.docker.internal:8081
+  # Tokens must be issued by this same URL (get tokens from http://host.docker.internal:8180 in Postman)
+  SPRING_SECURITY_OAUTH2_RESOURCESERVER_JWT_ISSUER-URI: http://host.docker.internal:8180/realms/ecommerce
+  ROCKETMQ_NAME-SERVER: host.docker.internal:9876
+
+x-service: &service
+  restart: unless-stopped
+  networks:
+    - ecommerce-net
+  extra_hosts:
+    - "host.docker.internal:host-gateway"
+
+x-healthcheck: &healthcheck
+  interval: 15s
+  timeout: 5s
+  retries: 10
+  start_period: 60s
+
+services:
+  gateway-service:
+    <<: *service
+    build:
+      context: ./gateway-service
+      dockerfile: Dockerfile
+    container_name: gateway-service
+    environment:
+      <<: *common-env
+      # SPRING_DATA_REDIS_HOST: host.docker.internal
+      SPRING_CLOUD_SENTINEL_DATASOURCE_SENTINEL-FLOW_NACOS_SERVER-ADDR: nacos-server:8848
+      SPRING_CLOUD_SENTINEL_DATASOURCE_SENTINEL-DEGRADE_NACOS_SERVER-ADDR: nacos-server:8848
+      SPRING_SECURITY_OAUTH2_CLIENT_PROVIDER_KEYCLOAK_ISSUER-URI: http://host.docker.internal:8180/realms/ecommerce
+      MANAGEMENT_ENDPOINTS_WEB_EXPOSURE_INCLUDE: health,info,gateway,prometheus
+    ports:
+      - "8585:8585"
+      - "8720:8720"   # sentinel client api
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "wget", "-qO-", "http://localhost:8585/actuator/health"]
+
+  user-service:
+    <<: *service
+    build:
+      context: ./user-service
+      dockerfile: Dockerfile
+    container_name: user-service
+    environment:
+      <<: *common-env
+      SPRING_DATASOURCE_URL: jdbc:postgresql://ecommerce_pg:5432/db_user
+    ports:
+      - "8554:8554"
+      - "8721:8721"
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "wget", "-qO-", "http://localhost:8554/actuator/health"]
+
+  customer-service:
+    <<: *service
+    build:
+      context: ./customer-service
+      dockerfile: Dockerfile
+    container_name: customer-service
+    environment:
+      <<: *common-env
+      SPRING_DATASOURCE_URL: jdbc:postgresql://ecommerce_pg:5432/db_customer
+    ports:
+      - "8584:8584"
+      - "8722:8722"
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "wget", "-qO-", "http://localhost:8584/actuator/health"]
+
+  order-service:
+    <<: *service
+    build:
+      context: ./order-service
+      dockerfile: Dockerfile
+    container_name: order-service
+    environment:
+      <<: *common-env
+      SPRING_DATASOURCE_URL: jdbc:postgresql://ecommerce_pg:5432/db_order
+      SEATA_SERVICE_GROUPLIST_DEFAULT: seata-server:8091
+    ports:
+      - "8550:8550"
+      - "8723:8723"
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "wget", "-qO-", "http://localhost:8550/actuator/health"]
+
+  payment-service:
+    <<: *service
+    build:
+      context: ./payment-service
+      dockerfile: Dockerfile
+    container_name: payment-service
+    environment:
+      <<: *common-env
+      SPRING_DATASOURCE_URL: jdbc:postgresql://ecommerce_pg:5432/db_payment
+    ports:
+      - "8551:8551"
+      - "8724:8724"
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "wget", "-qO-", "http://localhost:8551/actuator/health"]
+
+  business-service:
+    <<: *service
+    build:
+      context: ./business-service
+      dockerfile: Dockerfile
+    container_name: business-service
+    environment:
+      <<: *common-env
+      SERVER_PORT: "8552"   # application.yaml uses port 0 (random); Prometheus needs a fixed port
+      SPRING_DATASOURCE_URL: jdbc:postgresql://ecommerce_pg:5432/db_business
+    ports:
+      - "8552:8552"
+      - "8725:8725"
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "wget", "-qO-", "http://localhost:8552/actuator/health"]
+
+  notification-service:
+    <<: *service
+    build:
+      context: ./notification-service
+      dockerfile: Dockerfile
+    container_name: notification-service
+    environment:
+      ROCKETMQ_NAME-SERVER: host.docker.internal:9876
+    ports:
+      - "8555:8555"
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "wget", "-qO-", "http://localhost:8555/actuator/health"]
+
+networks:
+  ecommerce-net:
+    external: true

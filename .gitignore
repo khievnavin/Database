@@ -1,0 +1,2 @@
+# Built service JARs (too large for GitHub; build locally)
+services/*/*.jar

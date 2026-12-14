@@ -1,0 +1,32 @@
+2026-12-11 17:40:29,654 INFO Current addressing mode selection : StandaloneMemberLookup
+
+2026-12-11 17:40:29,674 INFO [ClusterRpcClientProxy] success to refresh cluster rpc client on start up,members =[] 
+
+2026-12-11 17:40:39,264 INFO All Nacos server upgrade to upper 3.x, enabled inner api auth identity check
+
+2026-12-11 17:40:42,619 INFO This node is ready to provide external services
+
+2026-12-11 18:14:45,842 INFO Current addressing mode selection : StandaloneMemberLookup
+
+2026-12-11 18:14:45,903 INFO [ClusterRpcClientProxy] success to refresh cluster rpc client on start up,members =[] 
+
+2026-12-11 18:15:04,186 INFO All Nacos server upgrade to upper 3.x, enabled inner api auth identity check
+
+2026-12-11 18:15:07,973 INFO This node is ready to provide external services
+
+2026-12-11 18:58:45,819 INFO Current addressing mode selection : StandaloneMemberLookup
+
+2026-12-11 18:58:45,844 INFO [ClusterRpcClientProxy] success to refresh cluster rpc client on start up,members =[] 
+
+2026-12-11 18:58:56,138 INFO All Nacos server upgrade to upper 3.x, enabled inner api auth identity check
+
+2026-12-11 18:58:59,503 INFO This node is ready to provide external services
+
+2026-12-11 18:59:37,977 INFO Current addressing mode selection : StandaloneMemberLookup
+
+2026-12-11 18:59:37,992 INFO [ClusterRpcClientProxy] success to refresh cluster rpc client on start up,members =[] 
+
+2026-12-11 18:59:44,064 INFO All Nacos server upgrade to upper 3.x, enabled inner api auth identity check
+
+2026-12-11 18:59:48,656 INFO This node is ready to provide external services
+
