@@ -1,0 +1,107 @@
+2026-12-14 10:41:53,055 INFO Restored enforced JRaft authentication state from persistent marker
+
+2026-12-14 10:41:53,178 INFO Initializes the Raft protocol, raft-config info : {"data":{},"members":["efe3a77bc5d9:7848"],"strictMode":false,"selfMember":"efe3a77bc5d9:7848"}
+
+2026-12-14 10:41:53,644 INFO ========= The raft protocol is starting... =========
+
+2026-12-14 10:41:54,306 INFO ========= The raft protocol start finished... =========
+
+2026-12-14 10:41:54,368 INFO create raft group : naming_persistent_service_v2
+
+2026-12-14 10:41:55,018 INFO create raft group : naming_persistent_service
+
+2026-12-14 10:41:55,035 INFO This Raft event changes : RaftEvent{groupId='naming_persistent_service_v2', leader='efe3a77bc5d9:7848', term=2, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 10:41:55,223 INFO This Raft event changes : RaftEvent{groupId='naming_persistent_service', leader='null', term=null, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 10:41:55,340 INFO create raft group : naming_instance_metadata
+
+2026-12-14 10:41:55,409 INFO This Raft event changes : RaftEvent{groupId='naming_persistent_service', leader='efe3a77bc5d9:7848', term=2, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 10:41:56,547 INFO create raft group : naming_service_metadata
+
+2026-12-14 10:41:56,703 INFO This Raft event changes : RaftEvent{groupId='naming_instance_metadata', leader='efe3a77bc5d9:7848', term=2, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 10:41:56,966 INFO This Raft event changes : RaftEvent{groupId='naming_service_metadata', leader='null', term=null, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 10:41:57,029 INFO This Raft event changes : RaftEvent{groupId='naming_service_metadata', leader='efe3a77bc5d9:7848', term=2, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 10:41:58,181 INFO create raft group : lock_acquire_service_v2
+
+2026-12-14 10:41:58,360 INFO This Raft event changes : RaftEvent{groupId='lock_acquire_service_v2', leader='efe3a77bc5d9:7848', term=2, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 10:41:58,449 INFO create raft group : plugin_state
+
+2026-12-14 10:41:58,660 INFO This Raft event changes : RaftEvent{groupId='plugin_state', leader='efe3a77bc5d9:7848', term=2, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 17:44:22,667 INFO Restored enforced JRaft authentication state from persistent marker
+
+2026-12-14 17:44:24,139 INFO Initializes the Raft protocol, raft-config info : {"data":{},"members":["efe3a77bc5d9:7848"],"strictMode":false,"selfMember":"efe3a77bc5d9:7848"}
+
+2026-12-14 17:44:26,450 INFO ========= The raft protocol is starting... =========
+
+2026-12-14 17:44:28,714 INFO ========= The raft protocol start finished... =========
+
+2026-12-14 17:44:28,922 INFO create raft group : naming_persistent_service_v2
+
+2026-12-14 17:44:30,948 INFO snapshot start to load from : /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_2
+
+2026-12-14 17:44:30,978 INFO snapshot success to load from : /home/nacos/data/protocol/raft/naming_persistent_service_v2/snapshot/snapshot_2
+
+2026-12-14 17:44:30,981 INFO This Raft event changes : RaftEvent{groupId='naming_persistent_service_v2', leader='null', term=null, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 17:44:31,359 INFO This Raft event changes : RaftEvent{groupId='naming_persistent_service_v2', leader='efe3a77bc5d9:7848', term=3, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 17:44:31,426 INFO create raft group : naming_persistent_service
+
+2026-12-14 17:44:31,668 INFO This Raft event changes : RaftEvent{groupId='naming_persistent_service', leader='null', term=null, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 17:44:31,840 INFO This Raft event changes : RaftEvent{groupId='naming_persistent_service', leader='efe3a77bc5d9:7848', term=3, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 17:44:31,899 INFO create raft group : naming_instance_metadata
+
+2026-12-14 17:44:32,754 INFO This Raft event changes : RaftEvent{groupId='naming_instance_metadata', leader='null', term=null, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 17:44:32,851 INFO This Raft event changes : RaftEvent{groupId='naming_instance_metadata', leader='efe3a77bc5d9:7848', term=3, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 17:44:32,867 INFO create raft group : naming_service_metadata
+
+2026-12-14 17:44:32,807 ERROR Failed to join the cluster, retry...
+
+java.lang.IllegalStateException: Fail to get leader of group naming_persistent_service_v2
+	at com.alipay.sofa.jraft.core.CliServiceImpl.getPeers(CliServiceImpl.java:605)
+	at com.alipay.sofa.jraft.core.CliServiceImpl.getPeers(CliServiceImpl.java:498)
+	at com.alibaba.nacos.core.distributed.raft.JRaftServer.registerSelfToCluster(JRaftServer.java:376)
+	at com.alibaba.nacos.core.distributed.raft.JRaftServer.lambda$createMultiRaftGroup$0(JRaftServer.java:280)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-14 17:44:33,095 INFO This Raft event changes : RaftEvent{groupId='naming_service_metadata', leader='null', term=null, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 17:44:33,153 INFO This Raft event changes : RaftEvent{groupId='naming_service_metadata', leader='efe3a77bc5d9:7848', term=3, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 17:44:36,953 INFO create raft group : lock_acquire_service_v2
+
+2026-12-14 17:44:37,273 INFO snapshot start to load from : /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/snapshot_2
+
+2026-12-14 17:44:37,274 INFO snapshot success to load from : /home/nacos/data/protocol/raft/lock_acquire_service_v2/snapshot/snapshot_2
+
+2026-12-14 17:44:37,275 INFO This Raft event changes : RaftEvent{groupId='lock_acquire_service_v2', leader='null', term=null, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 17:44:37,366 INFO This Raft event changes : RaftEvent{groupId='lock_acquire_service_v2', leader='efe3a77bc5d9:7848', term=3, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 17:44:37,707 INFO create raft group : plugin_state
+
+2026-12-14 17:44:37,969 INFO This Raft event changes : RaftEvent{groupId='plugin_state', leader='null', term=null, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 17:44:38,052 INFO This Raft event changes : RaftEvent{groupId='plugin_state', leader='efe3a77bc5d9:7848', term=3, raftClusterInfo=[efe3a77bc5d9:7848]}
+
+2026-12-14 19:02:32,229 INFO shutdown jraft server
+
+2026-12-14 19:02:32,230 INFO ========= The raft protocol is starting to close =========
+
+2026-12-14 19:02:32,482 INFO ========= The raft protocol has been closed =========
+

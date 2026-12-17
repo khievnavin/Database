@@ -1,0 +1,192 @@
+2026-12-14 17:54:48,525 DEBUG auth start, request: GET /v3/console/core/namespace/list
+
+2026-12-14 17:54:48,531 DEBUG access denied, request: GET /v3/console/core/namespace/list, reason: Code: 401, Message: token expired!.
+
+2026-12-14 17:54:58,016 DEBUG auth start, request: GET /v3/console/core/namespace/list
+
+2026-12-14 17:54:58,016 DEBUG API is identity only, skip validate authority, request: GET /v3/console/core/namespace/list
+
+2026-12-14 17:54:58,078 DEBUG auth start, request: GET /v3/console/ai/skills/list
+
+2026-12-14 17:54:58,079 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='DEFAULT_GROUP', name='', type='ai', properties={aiType=skill, action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 17:55:04,992 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-14 17:55:04,994 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 17:55:08,169 DEBUG auth start, request: GET /v3/console/ns/service/list
+
+2026-12-14 17:55:08,170 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='naming', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 17:55:13,506 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-14 17:55:13,507 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 17:55:16,884 DEBUG auth start, request: GET /v3/console/ns/service/list
+
+2026-12-14 17:55:16,885 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='naming', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:17:28,237 DEBUG auth start, request: GET /v3/console/core/namespace/list
+
+2026-12-14 18:17:28,238 DEBUG API is identity only, skip validate authority, request: GET /v3/console/core/namespace/list
+
+2026-12-14 18:17:28,656 DEBUG auth start, request: GET /v3/console/ai/skills/list
+
+2026-12-14 18:17:28,657 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='DEFAULT_GROUP', name='', type='ai', properties={aiType=skill, action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:17:33,651 DEBUG auth start, request: GET /v3/console/ns/service/list
+
+2026-12-14 18:17:33,652 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='naming', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:17:34,686 DEBUG auth start, request: GET /v3/console/ai/skills/list
+
+2026-12-14 18:17:34,686 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='DEFAULT_GROUP', name='', type='ai', properties={aiType=skill, action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:17:35,277 DEBUG auth start, request: GET /v3/console/ns/service/list
+
+2026-12-14 18:17:35,278 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='naming', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:17:36,245 DEBUG auth start, request: GET /v3/console/ns/service/selector/types
+
+2026-12-14 18:17:36,246 DEBUG API is identity only, skip validate authority, request: GET /v3/console/ns/service/selector/types
+
+2026-12-14 18:17:50,122 DEBUG auth start, request: POST /v3/console/ns/service
+
+2026-12-14 18:17:50,123 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='DEFAULT_GROUP', name='user-service', type='naming', properties={action=w}}', action='w'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:17:51,463 DEBUG auth start, request: GET /v3/console/ns/service/list
+
+2026-12-14 18:17:51,463 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='naming', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:17:55,083 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-14 18:17:55,085 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:18:00,024 DEBUG auth start, request: GET /v3/console/ns/service/list
+
+2026-12-14 18:18:00,024 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='naming', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:18:03,406 DEBUG auth start, request: GET /v3/console/ns/service/selector/types
+
+2026-12-14 18:18:03,406 DEBUG API is identity only, skip validate authority, request: GET /v3/console/ns/service/selector/types
+
+2026-12-14 18:18:18,841 DEBUG auth start, request: POST /v3/console/ns/service
+
+2026-12-14 18:18:18,841 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='DEFAULT_GROUP', name='user-service', type='naming', properties={action=w}}', action='w'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:18:20,723 DEBUG auth start, request: GET /v3/console/ns/service/list
+
+2026-12-14 18:18:20,723 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='naming', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:18:22,931 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-14 18:18:22,932 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:18:26,912 DEBUG auth start, request: GET /v3/console/ns/service/list
+
+2026-12-14 18:18:26,913 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='naming', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:18:28,869 DEBUG auth start, request: GET /v3/console/ai/skills/list
+
+2026-12-14 18:18:28,869 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='DEFAULT_GROUP', name='', type='ai', properties={aiType=skill, action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:18:30,156 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-14 18:18:30,157 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:18:32,027 DEBUG auth start, request: GET /v3/console/core/namespace/list
+
+2026-12-14 18:18:32,028 DEBUG API is identity only, skip validate authority, request: GET /v3/console/core/namespace/list
+
+2026-12-14 18:18:32,065 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-14 18:18:32,065 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:18:33,804 DEBUG auth start, request: GET /v3/console/core/namespace/list
+
+2026-12-14 18:18:33,804 DEBUG API is identity only, skip validate authority, request: GET /v3/console/core/namespace/list
+
+2026-12-14 18:18:56,719 DEBUG auth start, request: POST /v3/console/core/namespace
+
+2026-12-14 18:18:56,719 DEBUG auth permission: Permission{resource='Resource{namespaceId='null', group='null', name='console/namespaces', type='specified', properties={}}', action='w'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:18:56,786 DEBUG auth start, request: GET /v3/console/core/namespace/list
+
+2026-12-14 18:18:56,786 DEBUG API is identity only, skip validate authority, request: GET /v3/console/core/namespace/list
+
+2026-12-14 18:18:56,797 DEBUG auth start, request: GET /v3/console/core/namespace/list
+
+2026-12-14 18:18:56,798 DEBUG API is identity only, skip validate authority, request: GET /v3/console/core/namespace/list
+
+2026-12-14 18:19:02,872 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-14 18:19:02,873 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:19:04,631 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-14 18:19:04,632 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:22:17,970 DEBUG auth start, request: POST /v3/console/cs/config
+
+2026-12-14 18:22:17,971 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='DEFAULT_GROUP', name='user-service', type='config', properties={action=w}}', action='w'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:22:18,110 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-14 18:22:18,111 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:22:59,928 DEBUG auth start, request: POST /v3/console/cs/config
+
+2026-12-14 18:22:59,929 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='DEFAULT_GROUP', name='order-service.yaml', type='config', properties={action=w}}', action='w'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:23:00,018 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-14 18:23:00,018 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:23:20,781 DEBUG auth start, request: POST /v3/console/cs/config
+
+2026-12-14 18:23:20,781 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='DEFAULT_GROUP', name='customer-service.yaml', type='config', properties={action=w}}', action='w'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:23:20,890 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-14 18:23:20,890 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:23:25,616 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-14 18:23:25,617 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:23:46,549 DEBUG auth start, request: POST /v3/console/cs/config
+
+2026-12-14 18:23:46,550 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='DEFAULT_GROUP', name='business-service.yaml', type='config', properties={action=w}}', action='w'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:23:46,638 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-14 18:23:46,638 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:31:58,428 DEBUG auth start, request: GET /v3/console/cs/config
+
+2026-12-14 18:31:58,428 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='DEFAULT_GROUP', name='order-service.yaml', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:32:05,194 DEBUG auth start, request: GET /v3/console/cs/config/beta
+
+2026-12-14 18:32:05,195 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='DEFAULT_GROUP', name='order-service.yaml', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:32:10,340 DEBUG auth start, request: POST /v3/console/cs/config
+
+2026-12-14 18:32:10,341 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='DEFAULT_GROUP', name='order-service.yaml', type='config', properties={action=w}}', action='w'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:32:10,416 DEBUG auth start, request: GET /v3/console/cs/config
+
+2026-12-14 18:32:10,417 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='DEFAULT_GROUP', name='order-service.yaml', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:32:16,271 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-14 18:32:16,271 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:32:21,650 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-14 18:32:21,651 DEBUG auth permission: Permission{resource='Resource{namespaceId='public', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
+2026-12-14 18:32:22,595 DEBUG auth start, request: GET /v3/console/cs/config/list
+
+2026-12-14 18:32:22,597 DEBUG auth permission: Permission{resource='Resource{namespaceId='dev', group='', name='', type='config', properties={action=r}}', action='r'}, nacosUser: NacosUser{token='eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJuYWNvcyIsImV4cCI6MTc5NzI2MDA5N30.SgexvrrNVViOfrj28N_y-ojVhKiqRA4TzKScw47VM1E', globalAdmin=false}
+
